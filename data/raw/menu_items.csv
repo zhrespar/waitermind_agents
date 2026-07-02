@@ -1,0 +1,61 @@
+id,name,category,item_type,price,calories,protein,carbs,fat,stock_quantity,stock_status,allergens,tags
+1,Tavuklu Fit Makarna,pasta,main,280,620,35,70,18,22,active,gluten-lactose,chicken-pasta-protein
+2,Izgara Tavuk Salata,salad,main,260,410,38,25,12,18,active,,chicken-salad-protein-healthy
+3,Margarita Pizza,pizza,main,320,780,24,92,28,12,active,gluten-lactose,pizza-cheese
+4,Etli Burger,burger,main,390,890,36,75,42,9,active,gluten-lactose,beef-burger
+5,Somon Izgara,seafood,main,520,610,42,15,38,0,out_of_stock,seafood,fish-seafood-protein
+6,Sebzeli Bowl,vegan,main,240,480,16,72,14,25,active,,vegan-vegetable-healthy
+7,Tavuklu Wrap,wrap,main,250,560,32,60,20,15,active,gluten-lactose,chicken-wrap-protein
+8,Mantarlı Tavuk,chicken,main,310,650,40,28,34,7,active,lactose,chicken-mushroom-protein
+9,Köfte Tabak,grill,main,360,720,38,45,36,14,active,gluten,beef-grill-protein
+10,Mercimek Çorbası,soup,side,120,210,12,32,4,30,active,,soup-healthy
+11,Tavuk Bowl,bowl,main,300,590,39,55,19,20,active,,chicken-bowl-protein-healthy
+12,Steak Makarna,pasta,main,430,850,42,84,35,6,active,gluten-lactose,beef-pasta-protein
+13,Pesto Makarna,pasta,main,290,760,21,88,32,11,active,gluten-lactose-nuts,pasta-vegetarian
+14,Ton Balıklı Salata,salad,main,300,420,34,20,18,4,active,seafood,fish-seafood-salad-protein
+15,Vegan Burger,vegan,main,310,690,22,80,28,13,active,gluten-soy,vegan-burger
+16,Tavuklu Quesadilla,mexican,main,340,760,36,66,34,16,active,gluten-lactose,chicken-cheese-spicy
+17,Acılı Tavuk Kanat,chicken,main,330,780,44,20,50,19,active,,chicken-spicy-protein
+18,Sebzeli Pizza,pizza,main,310,740,22,90,26,8,active,gluten-lactose,pizza-vegetarian
+19,Falafel Bowl,vegan,main,270,620,20,78,23,24,active,sesame,vegan-bowl-healthy
+20,Hindi Füme Sandviç,sandwich,main,230,430,28,48,12,17,active,gluten-lactose,turkey-sandwich-protein
+21,Avokadolu Tavuk Salata,salad,main,340,520,36,28,28,10,active,,chicken-salad-healthy-protein
+22,Karidesli Makarna,pasta,main,450,790,35,82,31,5,active,gluten-lactose-seafood,shrimp-seafood-pasta
+23,Kremalı Mantarlı Makarna,pasta,main,300,820,20,88,38,21,active,gluten-lactose,pasta-mushroom-vegetarian
+24,Tavuk Şiş,grill,main,350,570,45,35,22,18,active,,chicken-grill-protein
+25,Izgara Sebze Tabağı,vegan,main,260,390,12,52,14,26,active,,vegan-vegetable-healthy
+26,Dana Roast Beef Sandviç,sandwich,main,380,690,40,58,30,23,active,gluten-lactose,beef-sandwich-protein
+27,Lazanya,pasta,main,360,910,35,80,45,3,low_stock,gluten-lactose,beef-pasta-cheese
+28,Protein Omlet,breakfast,main,220,360,32,8,20,28,active,egg-lactose,egg-protein-healthy
+29,Menemen,breakfast,main,190,420,18,25,24,20,active,egg,egg-vegetarian
+30,Tavuklu Caesar Salata,salad,main,290,570,34,30,32,16,active,gluten-lactose,chicken-salad-cheese
+31,Kinoa Salata,salad,main,260,450,16,62,14,22,active,,salad-vegan-healthy
+32,BBQ Tavuk Pizza,pizza,main,370,860,37,95,34,14,active,gluten-lactose,pizza-chicken
+33,Kuzu Şiş,grill,main,480,790,43,30,48,6,active,,lamb-grill-protein
+34,Sebzeli Noodle,asian,main,260,650,16,105,18,19,active,gluten-soy,noodle-vegetarian
+35,Tavuklu Noodle,asian,main,310,720,34,98,22,18,active,gluten-soy,chicken-noodle-protein
+36,Sushi Set,seafood,main,520,600,28,90,12,0,out_of_stock,seafood-soy,fish-seafood-sushi
+37,Fırın Somon Salata,salad,main,480,560,40,22,30,4,low_stock,seafood,fish-seafood-salad-protein
+38,Tavuklu Taco,mexican,main,280,610,30,62,24,12,active,gluten-lactose,chicken-spicy
+39,Etli Taco,mexican,main,320,690,34,60,34,10,active,gluten-lactose,beef-spicy
+40,Humuslu Vegan Dürüm,vegan,main,240,520,18,70,18,27,active,gluten-sesame,vegan-wrap-healthy
+41,Su,drink,drink,30,0,0,0,0,80,active,,water-drink
+42,Ayran,drink,drink,50,90,4,6,3,45,active,lactose,drink-yogurt
+43,Şekersiz Limonata,drink,drink,75,60,0,15,0,20,active,,drink-lowcalorie
+44,Kola,drink,drink,70,150,0,39,0,25,active,,drink-sweet
+45,Americano,coffee,drink,90,5,0,0,0,30,active,,coffee-lowcalorie
+46,Latte,coffee,drink,120,180,9,18,8,22,active,lactose,coffee-milk
+47,Iced Matcha Latte,coffee,drink,140,220,8,32,7,15,active,lactose,matcha-milk-sweet
+48,Protein Smoothie,drink,drink,160,280,25,35,5,12,active,lactose,protein-drink
+49,Portakal Suyu,drink,drink,110,160,2,36,0,18,active,,juice-drink
+50,Bitki Çayı,drink,drink,70,5,0,0,0,28,active,,tea-lowcalorie
+51,Tiramisu,dessert,dessert,150,430,8,50,18,32,active,gluten-lactose-egg,dessert-coffee-sweet
+52,Fit Cheesecake,dessert,dessert,170,320,15,30,14,18,active,gluten-lactose-egg,dessert-fit-protein
+53,Brownie,dessert,dessert,140,470,7,58,22,26,active,gluten-lactose-egg,dessert-chocolate-sweet
+54,Meyve Tabağı,dessert,dessert,130,180,2,42,1,20,active,,fruit-healthy-dessert
+55,Sütlaç,dessert,dessert,120,290,8,48,7,13,active,lactose,dessert-milk
+56,Vegan Chia Puding,dessert,dessert,160,260,8,30,10,24,active,,vegan-dessert-healthy
+57,Patates Kızartması,side,side,120,420,5,55,20,35,active,,side-potato
+58,Yoğurtlu Meze,side,side,110,180,9,12,10,16,active,lactose,side-yogurt
+59,Humus,side,side,130,250,10,28,12,18,active,sesame,side-vegan
+60,Çıtır Tavuk Parçaları,side,side,190,520,26,45,26,9,active,gluten,chicken-side

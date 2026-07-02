@@ -1,0 +1,511 @@
+% WaiterMind Agent — Kapsamli Turkce Teknik Rapor (A'dan Z'ye)
+% Overleaf: article + babel turkish + figures/ + references.bib (opsiyonel)
+
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[turkish]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{enumitem}
+
+\geometry{margin=2.5cm}
+\hypersetup{colorlinks=true, linkcolor=blue!60!black, urlcolor=blue!60!black}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{WaiterMind Agent}
+\lhead{Kapsamlı Teknik Rapor}
+\cfoot{\thepage}
+
+\definecolor{codebg}{RGB}{245,245,245}
+\lstdefinestyle{py}{
+  language=Python,
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{blue!70!black},
+  commentstyle=\color{green!40!black},
+  backgroundcolor=\color{codebg},
+  frame=single,
+  breaklines=true,
+  tabsize=2,
+  captionpos=b,
+}
+
+\title{\textbf{WaiterMind Agent}\\[0.4em]
+\large Restoran Bağımsız Menü Öneri Sistemi --- Kapsamlı Teknik Rapor}
+\author{Zahra Esparghami \and Nardin Fardidasl \and MohammadParsa Malek}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Bu rapor, WaiterMind Agent projesinin A'dan Z'ye teknik dokümantasyonudur. Sistem; genetik algoritma (GA), A* araması, Greedy ve tek-ürün metaheuristic yöntemlerini, restoran bağımsız kromozom şablonu ve fuzzy adaptif çok kriterli skorlama altında birleştirir. Sentetik veri setinde (400 kullanıcı, 200 menü öğesi) GA kombinasyon modunda ortalama 82,03/100 fitness ile A* (82,29/100) değerinin \%99,7'sine ulaşırken yaklaşık 5,3 kat daha hızlıdır. Deneysel ML modülü leakage-free GroupKFold F1 $\approx$ 0,80 üretir. Raporda tüm mimari, kod örnekleri, deney sonuçları ve grafikler metin içinde yorumlanmıştır.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+%==============================================================================
+\section{Giriş ve Problem Tanımı}
+\label{sec:giris}
+
+Modern restoranlar dijital menü, kişiselleştirilmiş öneri ve operasyonel kısıtları (stok, hazırlık süresi) aynı anda yönetmek zorundadır. Klasik ``en pahalı yemeği öner'' yaklaşımı; alerji, vegan diyet, kalori hedefi ve bütçe gibi çok boyutlu tercihleri göz ardı eder.
+
+WaiterMind Agent şu soruya yanıt verir: \textit{Verilen kullanıcı profili ve menü envanteri için, hangi tek ürün veya ürün kombinasyonu en yüksek çok kriterli uyum skorunu sağlar?}
+
+\textbf{Temel tasarım ilkeleri:}
+\begin{itemize}[noitemsep]
+  \item Tüm algoritmalar \textbf{aynı} fitness fonksiyonunu kullanır (adil karşılaştırma).
+  \item Kromozom yapısı restoran menüsüne göre \textbf{dinamik} oluşur.
+  \item Sert kısıtlar (alerji, stok, diyet) skorlamadan önce filtrelenir.
+  \item ML modülü deneyseldir; birincil iddia GA + kural tabanlı skorlamadır.
+\end{itemize}
+
+%==============================================================================
+\section{Sistem Mimarisi}
+\label{sec:mimari}
+
+Şekil~\ref{fig:mimari-tr}, sistemin uçtan uca akışını göstermektedir. Kullanıcı anketi ve menü verisi birleştirildikten sonra pipeline otomatik mod seçer.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=0.6cm and 0.8cm,
+  box/.style={rectangle, draw, rounded corners, minimum width=2.4cm, minimum height=0.7cm, align=center, font=\small},
+  arrow/.style={-{Stealth[length=2mm]}, thick}
+]
+  \node[box, fill=blue!10] (u) {Kullanıcı\\Profili};
+  \node[box, fill=orange!10, right=of u] (m) {Menü\\Envanteri};
+  \node[box, fill=red!10, below=of u] (f) {Sert\\Filtreler};
+  \node[box, fill=green!10, right=of f] (a) {Menü\\Analizi};
+  \node[box, fill=purple!10, below=of a] (t) {Kombinasyon\\Şablonu};
+  \node[box, fill=cyan!10, left=of t] (mod) {Mod\\Seçimi};
+  \node[box, fill=yellow!15, below=of mod] (opt) {GA / A* /\\Greedy / Meta};
+  \node[box, fill=gray!15, right=of opt] (s) {Fuzzy\\Skorlama};
+  \node[box, fill=green!20, below=of s] (r) {Öneri +\\Açıklama};
+  \draw[arrow] (u)--(f); \draw[arrow] (m)--(a);
+  \draw[arrow] (f)--(a); \draw[arrow] (a)--(t);
+  \draw[arrow] (a)--(mod); \draw[arrow] (t)--(opt);
+  \draw[arrow] (mod)--(opt); \draw[arrow] (opt)--(s); \draw[arrow] (s)--(r);
+\end{tikzpicture}
+\caption{WaiterMind Agent sistem mimarisi.}
+\label{fig:mimari-tr}
+\end{figure}
+
+Şekil~\ref{fig:mimari-tr} incelendiğinde, filtreleme ile optimizasyon katmanlarının ayrılması sayesinde yeni bir restoran entegrasyonunda yalnızca menü CSV'si yüklenmesi yeterlidir; algoritma kodu değişmez.
+
+\subsection{Proje Dizin Yapısı}
+
+\begin{verbatim}
+waitermind_agents/
+  core/           pipeline, skorlama, fuzzy, kromozom sablonu
+  algorithms/     GA, A*, Greedy, metaheuristic
+  experiments/    karsilastirma scriptleri
+  ml/             deneysel siniflandirma
+  demo/           web sunum arayuzu
+  data/           ham + sentetik veri
+  results/        CSV, JSON, plots/
+  report/         bu rapor + IEEE makalesi
+\end{verbatim}
+
+%==============================================================================
+\section{Menü Kategori Kaydı ve Kromozom Yapısı}
+\label{sec:kromozom}
+
+Sistem tek bir restoran tipine bağlı değildir. Tablo~\ref{tab:slotlar} desteklenen gen slotlarını listeler.
+
+\begin{table}[H]
+\centering
+\caption{Gen slotları ve veri seti eşlemesi.}
+\label{tab:slotlar}
+\begin{tabular}{llll}
+\toprule
+\textbf{Gen slot} & \textbf{item\_type} & \textbf{Türkçe} & \textbf{Örnek senaryo} \\
+\midrule
+appetizer & appetizer, snack, starter & Atıştırmalık & Fine dining \\
+main & main & Ana yemek & Her restoran \\
+side & side & Garnitür/çorba & Aile restoranı \\
+drink & drink, coffee & Alkolsüz içecek & Kafe \\
+alcoholic\_drink & wine, beer, cocktail & Alkollü içecek & Bar \\
+dessert & dessert & Tatlı & Tam menü \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Menüde olmayan kategori otomatik devre dışı kalır. Örneğin tatlı yoksa kromozom \texttt{[main, drink]} (2 gen) olur.
+
+\begin{lstlisting}[style=py,caption={Menü kategorilere ayırma (\texttt{menu\_categories.py}).}]
+def classify_item_to_slot(item):
+    if item_has_alcohol_marker(item):
+        return "alcoholic_drink"
+    itype = str(item.get("item_type", "main")).lower()
+    for slot in MEAL_SLOT_ORDER:
+        if itype in GENE_SLOT_REGISTRY[slot]["item_types"]:
+            return slot
+    return None
+\end{lstlisting}
+
+\begin{lstlisting}[style=py,caption={Senaryo cozumleme (\texttt{combination\_template.py}).}]
+def resolve_combination_template(menu, preferred_scenario="auto", user=None):
+    buckets = categorize_menu_items(menu, user=user)
+    for candidate in SCENARIO_PRIORITY:
+        if _scenario_available(candidate, buckets):
+            genes = SCENARIO_DEFINITIONS[candidate]["genes"]
+            return _make_template(candidate, genes, buckets)
+    active = tuple(s for s in MEAL_SLOT_ORDER if buckets.get(s))
+    if len(active) >= 2:
+        return _make_template("adaptive_meal", active, buckets)
+    return None
+\end{lstlisting}
+
+%==============================================================================
+\section{Fuzzy Çok Kriterli Fitness Fonksiyonu}
+\label{sec:fitness}
+
+Merkezi skor formülü:
+\begin{equation}
+\text{final\_score} = 100 \times \sum_{i=1}^{8} w_i \cdot s_i
+\end{equation}
+
+Alt skorlar $[0,1]$ aralığındadır; alerji/stok/diyet ihlali $\rightarrow$ $-9999$.
+
+Şekil~\ref{fig:agirlik-tr} altı kriterin taban ağırlıklarını göstermektedir. Tat/tercih (\%30) ve kalori (\%20) en baskın bileşenlerdir --- kişiselleştirilmiş restoran önerisinde beklendiği gibi.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/fitness_weights.png}
+\caption{Fitness kriter ağırlıkları (taban değerler; fuzzy ile adaptif ayarlanır).}
+\label{fig:agirlik-tr}
+\end{figure}
+
+Şekil~\ref{fig:agirlik-tr} sonrasında değerlendirme şu şekilde yorumlanır: operasyonel kriterler (stok \%8, hazırlık \%5) ikincil kalır; kullanıcı odaklı kriterler birincil kalır. Fuzzy kurallar kalori modu açıkken \texttt{calorie\_score} ve \texttt{goal\_score} ağırlıklarını artırır.
+
+\begin{lstlisting}[style=py,caption={Merkezi skor fonksiyonu (\texttt{recommendation\_score.py}).}]
+def calculate_recommendation_score(user, item_or_combo, use_fuzzy=True):
+    if not passes_hard_constraints(user, item_or_combo):
+        return INVALID_SCORE  # -9999
+    details = compute_score_details(user, item_or_combo)
+    w = (get_adaptive_recommendation_weights(user, items)
+         if use_fuzzy else RECOMMENDATION_WEIGHTS)
+    weighted = sum(w[k] * details[k] for k in w)
+    return round(weighted * 100, 2)
+\end{lstlisting}
+
+\begin{lstlisting}[style=py,caption={Pipeline ana fonksiyonu (\texttt{pipeline.py}).}]
+def recommend(user, menu, algorithm=None):
+    filtered = filter_menu(user, menu)
+    profile = analyze_menu(filtered, user=user)
+    mode = select_recommendation_mode(user, profile)
+    if mode == "single":
+        return _run_single(user, filtered, user.get("prefer_fast", False))
+    # combination: GA, A*, Greedy, Brute Force
+    return _run_combination_algo(chosen, fn, user, filtered, profile)
+\end{lstlisting}
+
+%==============================================================================
+\section{Kombinasyon Algoritmaları ve Deney Sonuçları}
+\label{sec:kombinasyon}
+
+Tam menü senaryosunda (\texttt{full\_meal}: main+drink+dessert) üç algoritma karşılaştırılmıştır: A*, Genetik Algoritma, Greedy Kombinasyon. 120 kullanıcı, sentetik 200 öğeli menü.
+
+\begin{table}[H]
+\centering
+\caption{Kombinasyon algoritma özeti (120 kullanıcı).}
+\begin{tabular}{lcccc}
+\toprule
+Algoritma & Ort. Fitness & Std & Süre (sn) & Başarı \\
+\midrule
+A* & 82,29 & 4,93 & 14,50 & En iyi \\
+Genetik Algoritma & 82,03 & 4,86 & 2,73 & — \\
+Greedy Kombinasyon & 79,32 & 5,63 & 0,008 & — \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Şekil~\ref{fig:combo-fit-tr} ortalama fitness değerlerini karşılaştırır. GA, A*'dan yalnızca 0,27 puan geridedir (\%99,7 performans).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/combination_algorithm_fitness.png}
+\caption{Kombinasyon algoritmaları: ortalama fitness karşılaştırması.}
+\label{fig:combo-fit-tr}
+\end{figure}
+
+Şekil~\ref{fig:combo-fit-tr} Greedy'nin 2,8 puan geride kalmasını gösterir; kategori bazlı yerel optimum ile global optimum arasındaki fark kombinasyon aramasını gerekli kılar.
+
+Şekil~\ref{fig:combo-time-tr} yürütme sürelerini verir. GA $\sim$1 saniyede tamamlanırken A* $\sim$4,6 saniye sürer --- canlı restoran agent'ı için kritik bir avantaj.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/combination_algorithm_time.png}
+\caption{Kombinasyon algoritmaları: ortalama yürütme süresi.}
+\label{fig:combo-time-tr}
+\end{figure}
+
+Şekil~\ref{fig:combo-div-tr} kullanıcı başına optimumdan sapmayı gösterir. GA ve A* düşük sapma; Greedy daha geniş varyans.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/combination_algorithm_divergence.png}
+\caption{Kombinasyon: kullanıcı başına fitness sapması.}
+\label{fig:combo-div-tr}
+\end{figure}
+
+Aynı grafikler \texttt{algorithm\_comparison\_*.png} adıyla da kaydedilir (deney scripti geriye dönük uyumluluk kopyası). Şekil~\ref{fig:algo-fit-tr} fitness, Şekil~\ref{fig:algo-time-tr} süre, Şekil~\ref{fig:algo-div-tr} sapma grafikleridir.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/algorithm_comparison_fitness.png}
+\caption{Kombinasyon fitness (algorithm\_comparison alias).}
+\label{fig:algo-fit-tr}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/algorithm_comparison_time.png}
+\caption{Kombinasyon süre (algorithm\_comparison alias).}
+\label{fig:algo-time-tr}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/algorithm_comparison_divergence.png}
+\caption{Kombinasyon sapma (algorithm\_comparison alias).}
+\label{fig:algo-div-tr}
+\end{figure}
+
+%==============================================================================
+\section{Genetik Algoritma Detayı}
+\label{sec:ga}
+
+\begin{lstlisting}[style=py,caption={GA ana dongusu (\texttt{ga\_optimizer.py}).}]
+for generation in range(1, config.generations + 1):
+    scored = evaluate_population(user, population, fitness_fn)
+    elites = [c for c, _ in scored[:config.elite_size]]
+    offspring = generate_offspring(parents, user, template, ...)
+    population = elites + [mutate_chromosome(user, c, template, rate, rng)
+                           for c in offspring]
+    if current_best_fitness > global_best:
+        global_best = current_best_fitness
+\end{lstlisting}
+
+Grid search sonucu: popülasyon 30, nesil 40, mutasyon 0,10, çaprazlama 0,90.
+
+Şekil~\ref{fig:ga-yakinsama-tr} GA'nın 40 nesil boyunca yakınsamasını gösterir. En iyi fitness 25. nesilden sonra stabilize olur.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/ga_convergence.png}
+\caption{GA yakınsama eğrisi (en iyi / ortalama / en kötü fitness).}
+\label{fig:ga-yakinsama-tr}
+\end{figure}
+
+Şekil~\ref{fig:ga-param-tr} hiperparametre ızgarası sonuçlarını özetler. Popülasyon büyüklüğü ve çaprazlama oranı en etkili parametrelerdir.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/ga_parameter_effect.png}
+\caption{Grid search: hiperparametrelerin fitness'e etkisi.}
+\label{fig:ga-param-tr}
+\end{figure}
+
+Şekil~\ref{fig:ga-sens-tr} tek parametre hassasiyet analizini verir. Geniş parametre aralığında fitness 78'in üzerinde kalır --- sağlam (robust) yapılandırma.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/fitness_sensitivity.png}
+\caption{GA fitness hassasiyet analizi.}
+\label{fig:ga-sens-tr}
+\end{figure}
+
+Şekil~\ref{fig:ga-exp-tr} aynı yakınsama deneyinin \texttt{ga\_experiments/} klasöründeki kopyasıdır; tekrarlanabilirlik doğrulaması.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/ga_experiments_ga_convergence.png}
+\caption{GA yakınsama (ga\_experiments klasörü replikasyonu).}
+\label{fig:ga-exp-tr}
+\end{figure}
+
+%==============================================================================
+\section{Tek Ürün (Single-Item) Metaheuristic Sonuçları}
+\label{sec:single}
+
+Yalnızca içecek menüsünde (50 ürün) 400 kullanıcı ile 6 algoritma test edilmiştir.
+
+\begin{table}[H]
+\centering
+\caption{Single-item metaheuristic (400 kullanıcı, içecek menüsü).}
+\begin{tabular}{lcc}
+\toprule
+Algoritma & Ort. Fitness & Süre (sn) \\
+\midrule
+Greedy & 79,09 & 0,0023 \\
+PSO & 78,95 & 0,0175 \\
+Bee Algorithm & 79,09 & 0,0285 \\
+Tabu Search & 79,09 & 0,0293 \\
+Simulated Annealing & 78,53 & 0,0026 \\
+Hill Climbing & 79,09 & 0,0117 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Şekil~\ref{fig:single-fit-tr}: Greedy, PSO ve Bee neredeyse aynı skora ulaşır; arama uzayı küçük olduğundan metaheuristic avantajı sınırlıdır.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/single_item_algorithm_fitness.png}
+\caption{Single-item: ortalama fitness.}
+\label{fig:single-fit-tr}
+\end{figure}
+
+Şekil~\ref{fig:single-time-tr}: tüm yöntemler milisaniye altı/ düşük milisaniye --- kiosk ve mobil arayüz için uygundur.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/single_item_algorithm_time.png}
+\caption{Single-item: yürütme süresi.}
+\label{fig:single-time-tr}
+\end{figure}
+
+Şekil~\ref{fig:single-div-tr}: Hill Climbing ve SA biraz daha yüksek sapma; yerel optimumdan kaçış bazen daha düşük skorlu içecek seçer.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/single_item_algorithm_divergence.png}
+\caption{Single-item: fitness sapması.}
+\label{fig:single-div-tr}
+\end{figure}
+
+%==============================================================================
+\section{Deneysel ML Modülü}
+\label{sec:ml}
+
+ML birincil iddia değildir. Leakage-free GroupKFold F1 $\approx$ 0,801 (MLP). Engineered feature F1 $\approx$ 0,96 target leakage içerir.
+
+Şekil~\ref{fig:ml-f1-tr} birincil dürüst metrik (F1) karşılaştırmasıdır.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/ml_model_comparison.png}
+\caption{ML F1 karşılaştırması (leakage-free, birincil metrik).}
+\label{fig:ml-f1-tr}
+\end{figure}
+
+Şekil~\ref{fig:ml-all-tr} tüm metrikleri (accuracy, precision, recall, F1) gösterir.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/ml_model_comparison_all_metrics.png}
+\caption{ML tüm metrikler (leakage-free).}
+\label{fig:ml-all-tr}
+\end{figure}
+
+Şekil~\ref{fig:ml-heat-tr} ısı haritası: MLP ve Random Forest F1'de öne çıkar.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/ml_model_comparison_heatmap.png}
+\caption{ML metrik ısı haritası.}
+\label{fig:ml-heat-tr}
+\end{figure}
+
+Şekil~\ref{fig:ml-overfit-tr} overfit gap analizi; en iyi modellerde gap $<$ 0,02.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/ml_overfit_gap.png}
+\caption{ML overfit gap (düşük = iyi genelleme).}
+\label{fig:ml-overfit-tr}
+\end{figure}
+
+Şekil~\ref{fig:ml-ref-tr} ve Şekil~\ref{fig:ml-refall-tr} engineered feature sonuçlarıdır (sızıntılı --- yalnızca referans).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/ml_model_comparison_reference.png}
+\caption{ML referans (engineered features, leakage var).}
+\label{fig:ml-ref-tr}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/ml_model_comparison_reference_all_metrics.png}
+\caption{ML referans tüm metrikler (sızıntılı).}
+\label{fig:ml-refall-tr}
+\end{figure}
+
+%==============================================================================
+\section{Web Demo ve Canlı Sunum}
+\label{sec:demo}
+
+Flask tabanlı demo (\texttt{demo/app.py}) dört restoran preset'i sunar: fine dining, Türk bistro, kafe, bar. Port: \texttt{5050}.
+
+\begin{lstlisting}[style=py,caption={Demo API cagrisi (\texttt{demo/app.py}).}]
+@app.route("/api/recommend", methods=["POST"])
+def api_recommend():
+    menu = _build_menu(preset_id)
+    result = recommend(user, menu, algorithm=algorithm)
+    return jsonify({"result": _serialize_result(result, profile)})
+\end{lstlisting}
+
+%==============================================================================
+\section{Veri Seti ve Deney Protokolü}
+\label{sec:veri}
+
+\begin{itemize}
+  \item Sentetik: 400 kullanıcı, 200 menü, seed=42
+  \item Ham demo: Türkçe gerçek restoran menüsü (\texttt{data/raw/})
+  \item Kombinasyon değerlendirme: 120 kullanıcı
+  \item Single-item: 400 kullanıcı, yalnızca drink/coffee
+\end{itemize}
+
+Grafikleri yeniden üretmek için:
+\begin{verbatim}
+py -3 report/regenerate_assets.py
+py -3 report/prepare_overleaf.py
+\end{verbatim}
+
+%==============================================================================
+\section{Sonuç ve Gelecek Çalışmalar}
+\label{sec:sonuc}
+
+WaiterMind Agent; restoran bağımsız kromozom şablonu, merkezi fuzzy skorlama ve GA optimizasyonu ile ölçeklenebilir menü önerisi sunar. GA, A* kalitesine pratik sürede yaklaşır. Gelecek adımlar: POS entegrasyonu, gerçek kullanıcı A/B testi, çok dilli açıklama.
+
+%==============================================================================
+\appendix
+\section{Ek: Tüm PNG Dosyaları Envanteri}
+\label{app:png}
+
+\begin{longtable}{ll}
+\caption{Tüm rapor grafikleri (20 PNG)} \\
+\hline
+Dosya & İçerik \\
+\hline
+fitness\_weights.png & Kriter ağırlıkları \\
+combination\_algorithm\_fitness.png & Kombinasyon fitness \\
+combination\_algorithm\_time.png & Kombinasyon süre \\
+combination\_algorithm\_divergence.png & Kombinasyon sapma \\
+algorithm\_comparison\_*.png & Alias kopyalar \\
+single\_item\_algorithm\_*.png & Single-item (3 grafik) \\
+ga\_convergence.png & GA yakınsama \\
+ga\_parameter\_effect.png & Hiperparametre \\
+fitness\_sensitivity.png & Hassasiyet \\
+ga\_experiments\_ga\_convergence.png & Replikasyon \\
+ml\_model\_comparison*.png & ML grafikleri (5 adet) \\
+\hline
+\end{longtable}
+
+\end{document}

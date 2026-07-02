@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>WaiterMind — Restoran Karar Destek Sistemi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <div class="page-shell">
+
+    <!-- ═══ HERO — Umamia tarzı ilk sayfa ═══ -->
+    <header class="hero-landing" id="hero">
+      <nav class="pill-nav" id="pillNav">
+        <div class="pill-nav-group pill-nav-left">
+          <a href="#live">Demo</a>
+          <a href="#live">Canlı Dene</a>
+        </div>
+        <div class="pill-nav-social">
+          <a href="#about" aria-label="Proje" class="social-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#research" aria-label="Sonuçlar" class="social-icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          </a>
+        </div>
+        <div class="pill-nav-group pill-nav-right">
+          <a href="#about">Proje</a>
+          <a href="#research">Sonuçlar</a>
+        </div>
+        <button type="button" class="nav-toggle pill-nav-toggle" id="navToggle" aria-label="Menü" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="pill-nav-mobile" id="heroNavLinks">
+          <a href="#live">Demo</a>
+          <a href="#about">Proje</a>
+          <a href="#architecture">Mimari</a>
+          <a href="#fuzzy">Fuzzy</a>
+          <a href="#research">Sonuçlar</a>
+        </div>
+      </nav>
+
+      <h1 class="hero-brand" aria-label="WaiterMind">WAITERMIND</h1>
+      <p class="hero-tagline">
+        Restoranımıza hoş geldiniz — olağanüstü lezzetler, her an unutulmaz bir deneyim.
+      </p>
+
+      <div class="hero-mosaic-wrap">
+        <div class="hero-mosaic">
+          <div class="mosaic-cell mosaic-main" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=85')"></div>
+          <div class="mosaic-cell mosaic-top" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=85')"></div>
+          <div class="mosaic-cell mosaic-bottom" style="background-image:url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=900&q=85')"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ═══ PROJE ═══ -->
+    <section class="bento-row" id="about">
+      <article class="bento-card bento-text">
+        <span class="card-label">01 · Problem & Çözüm</span>
+        <p class="hero-stat-inline"><strong id="statUsers">400</strong> kullanıcı · 8 kriter · GA + Fuzzy</p>
+        <h2>Restoranda doğru öneri, doğru zamanda</h2>
+        <p class="lead">
+          WaiterMind, garsonların veya dijital menülerin misafirin beslenme tercihleri,
+          alerjileri, sağlık hedefleri ve bütçesine göre en uygun menü kombinasyonunu
+          otomatik önermesini sağlar.
+        </p>
+        <ul class="menu-list">
+          <li><strong>Problem</strong><span>Yüzlerce ürünlük menüde manuel seçim; alerji ve kalori riski.</span></li>
+          <li><strong>Çözüm</strong><span>Kromozom tabanlı GA optimizasyonu + fuzzy adaptif skorlama.</span></li>
+          <li><strong>Çıktı</strong><span>0–100 fitness, Türkçe açıklama, 8 kriter breakdown.</span></li>
+        </ul>
+        <div class="tech-pills">
+          <span>Genetik Algoritma</span><span>Fuzzy Logic</span><span>A*</span>
+          <span>Greedy</span><span>PSO · Tabu · SA</span>
+        </div>
+      </article>
+      <article class="bento-card bento-visual">
+        <div class="visual-arch" style="background-image:url('https://images.unsplash.com/photo-1559331649-4f43c4f2c7d2?w=700&q=80')"></div>
+        <div class="visual-caption">Çok kriterli karar verme · Restoran bağımsız mimari</div>
+      </article>
+    </section>
+
+    <!-- ═══ MİMARİ ═══ -->
+    <section class="card-panel" id="architecture">
+      <span class="card-label">02 · Sistem Mimarisi</span>
+      <h2>8 adımlı pipeline akışı</h2>
+      <p class="lead">Her öneri aynı merkezi pipeline'dan geçer. Algoritmalar değişse de skorlama formülü sabittir.</p>
+      <div class="pipeline-flow" id="pipelineFlow"></div>
+      <p class="arch-note">
+        <strong>Adil karşılaştırma:</strong> Tüm algoritmalar aynı
+        <code>calculate_recommendation_score()</code> fonksiyonunu kullanır.
+      </p>
+    </section>
+
+    <!-- ═══ FUZZY ═══ -->
+    <section class="bento-row" id="fuzzy">
+      <article class="bento-card">
+        <span class="card-label">03 · Fuzzy Skorlama</span>
+        <h2>8 kriter, dinamik ağırlıklar</h2>
+        <p class="formula" id="fitnessFormula">final_score = 100 × Σ(ağırlık_i × alt_skor_i)</p>
+        <h3 class="sub-heading">Taban ağırlıklar</h3>
+        <div class="weights-bars">
+          {% for key, val in base_weights.items() %}
+          <div class="weight-row">
+            <label>{{ key.replace('_score', '') }}</label>
+            <div class="weight-bar"><span style="width:{{ (val * 100)|int }}%"></span></div>
+            <span class="weight-pct">{{ (val * 100)|int }}%</span>
+          </div>
+          {% endfor %}
+        </div>
+      </article>
+      <article class="bento-card">
+        <h3 class="sub-heading">Fuzzy kurallar</h3>
+        <ul class="rules-list">
+          {% for rule in fuzzy_rules %}
+          <li>
+            <strong>{{ rule.trigger }}</strong>
+            <span>{{ rule.effect }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+        <p class="fine-print"><code>core/fuzzy_weights.py</code> — trapezoidal üyelik fonksiyonları</p>
+      </article>
+    </section>
+
+    <!-- ═══ CANLI DEMO ═══ -->
+    <section class="card-panel card-live" id="live">
+      <span class="card-label">04 · Canlı Demo</span>
+      <h2>Agent'ı gerçek zamanlı deneyin</h2>
+      <p class="lead">Restoran ve misafir profilini seçin — pipeline adım adım çalışır.</p>
+
+      <div class="demo-layout">
+        <aside class="demo-config">
+          <div class="config-block">
+            <h3>Restoran ortamı</h3>
+            <div class="restaurant-list" id="restaurantGrid">
+              {% for rid, r in restaurants.items() %}
+              <button type="button" class="rest-card" data-id="{{ rid }}">
+                <span class="rest-icon">{{ r.icon }}</span>
+                <div>
+                  <strong>{{ r.name }}</strong>
+                  <span>{{ r.tagline }}</span>
+                  <small>{{ r.description }}</small>
+                </div>
+              </button>
+              {% endfor %}
+            </div>
+            <div class="menu-preview" id="menuPreview" hidden>
+              <div class="preview-row"><span>Senaryo</span><strong id="previewScenario">—</strong></div>
+              <div class="preview-genes" id="previewGenes"></div>
+              <div class="preview-inv" id="previewInv"></div>
+            </div>
+          </div>
+
+          <div class="config-block">
+            <h3>Misafir profili</h3>
+            <div class="guest-list" id="guestChips">
+              {% for gid, g in guests.items() %}
+              <button type="button" class="guest-chip" data-id="{{ gid }}" title="{{ g.description }}">{{ g.label }}</button>
+              {% endfor %}
+            </div>
+            <p class="guest-desc" id="guestDesc"></p>
+            <div class="form-fields">
+              <label><span>Beslenme</span><select id="diet"><option value="omnivore">Omnivore</option><option value="vegetarian">Vejeteryan</option><option value="vegan">Vegan</option><option value="gluten_free">Glutensiz</option></select></label>
+              <label><span>Hedef</span><select id="goal"><option value="maintain_weight">Kilo koruma</option><option value="lose_weight">Kilo verme</option><option value="gain_muscle">Kas kazanımı</option><option value="healthy_eating">Sağlıklı beslenme</option></select></label>
+              <label><span>Aktivite</span><select id="activity"><option value="low">Düşük</option><option value="medium">Orta</option><option value="high">Yüksek</option></select></label>
+              <label><span>Fiyat</span><select id="priceSens"><option value="low">Düşük</option><option value="medium">Orta</option><option value="high">Yüksek</option></select></label>
+              <label><span>Alerjiler</span><input type="text" id="allergies" placeholder="gluten-lactose" /></label>
+              <label><span>Alkol</span><select id="alcohol"><option value="no">Hayır</option><option value="yes">Evet</option></select></label>
+              <label class="full"><span>Kalori takibi</span><select id="calorieMode"><option value="yes">Açık</option><option value="no">Kapalı</option></select></label>
+            </div>
+            <div class="demo-actions">
+              <button type="button" class="btn btn-dark" id="btnRecommend">Agent Önerisi Al</button>
+              <button type="button" class="btn btn-outline-dark" id="btnCompare">Algoritmaları Karşılaştır</button>
+              <button type="button" class="btn btn-ghost" id="btnPreview">Pipeline Önizleme</button>
+            </div>
+          </div>
+        </aside>
+
+        <main class="demo-output">
+          <div class="output-idle" id="outputIdle">
+            <div class="idle-mark">W</div>
+            <h3>Agent hazır</h3>
+            <p>Restoran ve misafir seçin, ardından <strong>Agent Önerisi Al</strong> butonuna tıklayın.</p>
+          </div>
+          <div class="output-loading" id="outputLoading" hidden>
+            <div class="loading-steps">
+              <div class="load-step active">Menü yükleniyor…</div>
+              <div class="load-step">Filtreleme…</div>
+              <div class="load-step">Senaryo analizi…</div>
+              <div class="load-step">Optimizasyon…</div>
+              <div class="load-step">Skorlama…</div>
+            </div>
+          </div>
+          <div class="output-result" id="outputResult" hidden>
+            <div class="trace-panel" id="tracePanel"></div>
+            <div class="result-header">
+              <div class="result-score" id="resultScore">—</div>
+              <div class="result-meta">
+                <h3 id="resultTitle">WaiterMind Önerisi</h3>
+                <p id="resultMeta"></p>
+              </div>
+            </div>
+            <div class="meal-card" id="mealCard"></div>
+            <blockquote class="reason-block" id="reasonBlock"></blockquote>
+            <div class="dual-metrics">
+              <div class="metrics-section"><h4>Alt kriter skorları</h4><div class="metrics-grid" id="metricsGrid"></div></div>
+              <div class="metrics-section"><h4>Adaptif ağırlıklar</h4><div class="metrics-grid" id="weightsGrid"></div></div>
+            </div>
+            <div class="comparison-panel" id="comparisonPanel" hidden>
+              <h4>Algoritma karşılaştırması</h4>
+              <div class="comparison-chart" id="comparisonChart"></div>
+              <div class="comparison-table" id="comparisonTable"></div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </section>
+
+    <!-- ═══ ARAŞTIRMA SONUÇLARI ═══ -->
+    <section class="card-panel" id="research">
+      <span class="card-label">05 · Deney Sonuçları</span>
+      <h2>400 kullanıcı · algoritma karşılaştırması</h2>
+      <p class="lead" id="researchLead">Kombinasyon: 120 kullanıcı · Single-item: 400 kullanıcı · Sentetik veri seti</p>
+
+      <div class="research-tabs">
+        <button type="button" class="tab active" data-tab="combination">Kombinasyon</button>
+        <button type="button" class="tab" data-tab="single">Single-item</button>
+        <button type="button" class="tab" data-tab="ga">GA Konverjans</button>
+      </div>
+
+      <div class="tab-panel active" id="tabCombination">
+        <div class="charts-row">
+          <div class="chart-card">
+            <h3>Ortalama Fitness Skoru</h3>
+            <p class="chart-desc">Y ekseni yakınlaştırılmış (75–95) — farklar net görünür</p>
+            <div class="chart-wrap"><canvas id="chartComboFitness"></canvas></div>
+            <div class="chart-legend" id="legendComboFitness"></div>
+          </div>
+          <div class="chart-card">
+            <h3>Ortalama Çalışma Süresi</h3>
+            <p class="chart-desc">Saniye cinsinden — GA hız/kalite dengesi</p>
+            <div class="chart-wrap"><canvas id="chartComboTime"></canvas></div>
+            <div class="chart-legend" id="legendComboTime"></div>
+          </div>
+        </div>
+        <div class="results-table" id="tableCombination"></div>
+      </div>
+
+      <div class="tab-panel" id="tabSingle">
+        <div class="chart-note">Single-item modunda fitness skorları benzer bandda (~79/100). Asıl fark <strong>çalışma süresinde</strong> görülür.</div>
+        <div class="charts-row">
+          <div class="chart-card">
+            <h3>Ortalama Fitness Skoru</h3>
+            <div class="chart-wrap"><canvas id="chartSingleFitness"></canvas></div>
+            <div class="chart-legend" id="legendSingleFitness"></div>
+          </div>
+          <div class="chart-card">
+            <h3>Ortalama Çalışma Süresi</h3>
+            <div class="chart-wrap"><canvas id="chartSingleTime"></canvas></div>
+            <div class="chart-legend" id="legendSingleTime"></div>
+          </div>
+        </div>
+        <div class="results-table" id="tableSingle"></div>
+      </div>
+
+      <div class="tab-panel" id="tabGa">
+        <div class="ga-params" id="gaParams"></div>
+        <div class="chart-card chart-card-wide">
+          <h3>GA Konverjans Eğrisi (Nesil 0–40)</h3>
+          <p class="chart-desc">Nesil 0: rastgele başlangıç popülasyonu · Koyu yeşil: en iyi · Açık yeşil: ortalama · Kesikli: en düşük</p>
+          <div class="chart-wrap chart-wrap-tall"><canvas id="chartGa"></canvas></div>
+          <div class="chart-legend chart-legend-inline">
+            <span class="leg-item"><i class="leg-line leg-best"></i> En iyi fitness</span>
+            <span class="leg-item"><i class="leg-line leg-avg"></i> Ortalama fitness</span>
+            <span class="leg-item"><i class="leg-line leg-worst"></i> En düşük fitness</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-insight" id="researchInsight"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="card-panel card-footer">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand">WAITERMIND</h2>
+          <p>GA + Fuzzy Logic + Çok Kriterli Karar Verme</p>
+        </div>
+        <div>
+          <h4>İletişim</h4>
+          <p>Zahra Esparghami<br>Nardin Fardidasl<br>MohammadParsa Malek</p>
+        </div>
+        <div>
+          <h4>Teknoloji</h4>
+          <p>Python · Flask · Genetik Algoritma<br>scikit-learn (deneysel ML)</p>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /.page-shell -->
+
+  <script>
+    const GUEST_PRESETS = {{ guests | tojson }};
+  </script>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

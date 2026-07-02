@@ -1,0 +1,2401 @@
+run_id,user_id,mode,algorithm,recommended_item,fitness_score,execution_time,success
+1,1,single,Greedy,Synthetic Drink 127,80.53,0.003223,1
+1,1,single,Hill Climbing,Synthetic Drink 127,80.53,0.013582,1
+1,1,single,Simulated Annealing,Synthetic Drink 127,80.53,0.002002,1
+1,1,single,Tabu Search,Synthetic Drink 127,80.53,0.027002,1
+1,1,single,PSO,Synthetic Drink 127,80.53,0.011963,1
+1,1,single,Bee Algorithm,Synthetic Drink 127,80.53,0.02223,1
+1,2,single,Greedy,Synthetic Coffee 157,79.59,0.00197,1
+1,2,single,Hill Climbing,Synthetic Coffee 157,79.59,0.007992,1
+1,2,single,Simulated Annealing,Synthetic Coffee 157,79.59,0.002001,1
+1,2,single,Tabu Search,Synthetic Coffee 157,79.59,0.034214,1
+1,2,single,PSO,Synthetic Coffee 157,79.59,0.024614,1
+1,2,single,Bee Algorithm,Synthetic Coffee 157,79.59,0.035899,1
+1,3,single,Greedy,Synthetic Coffee 157,88.85,0.002181,1
+1,3,single,Hill Climbing,Synthetic Coffee 157,88.85,0.013454,1
+1,3,single,Simulated Annealing,Synthetic Coffee 157,88.85,0.002988,1
+1,3,single,Tabu Search,Synthetic Coffee 157,88.85,0.019807,1
+1,3,single,PSO,Synthetic Coffee 157,88.85,0.01518,1
+1,3,single,Bee Algorithm,Synthetic Coffee 157,88.85,0.027408,1
+1,4,single,Greedy,Synthetic Coffee 157,88.73,0.001999,1
+1,4,single,Hill Climbing,Synthetic Coffee 157,88.73,0.018166,1
+1,4,single,Simulated Annealing,Synthetic Coffee 157,88.73,0.004118,1
+1,4,single,Tabu Search,Synthetic Coffee 157,88.73,0.031673,1
+1,4,single,PSO,Synthetic Coffee 157,88.73,0.013004,1
+1,4,single,Bee Algorithm,Synthetic Coffee 157,88.73,0.019994,1
+1,5,single,Greedy,Synthetic Coffee 155,77.02,0.003014,1
+1,5,single,Hill Climbing,Synthetic Coffee 155,77.02,0.01115,1
+1,5,single,Simulated Annealing,Synthetic Coffee 136,73.59,0.003327,1
+1,5,single,Tabu Search,Synthetic Coffee 155,77.02,0.031067,1
+1,5,single,PSO,Synthetic Coffee 155,77.02,0.015886,1
+1,5,single,Bee Algorithm,Synthetic Coffee 155,77.02,0.026665,1
+1,6,single,Greedy,Synthetic Coffee 120,79.51,0.002993,1
+1,6,single,Hill Climbing,Synthetic Coffee 120,79.51,0.009691,1
+1,6,single,Simulated Annealing,Synthetic Coffee 120,79.51,0.001999,1
+1,6,single,Tabu Search,Synthetic Coffee 120,79.51,0.033338,1
+1,6,single,PSO,Synthetic Coffee 120,79.51,0.020512,1
+1,6,single,Bee Algorithm,Synthetic Coffee 120,79.51,0.035423,1
+1,7,single,Greedy,Synthetic Coffee 155,77.27,0.002006,1
+1,7,single,Hill Climbing,Synthetic Coffee 155,77.27,0.01399,1
+1,7,single,Simulated Annealing,Synthetic Coffee 155,77.27,0.003006,1
+1,7,single,Tabu Search,Synthetic Coffee 155,77.27,0.027001,1
+1,7,single,PSO,Synthetic Coffee 155,77.27,0.012034,1
+1,7,single,Bee Algorithm,Synthetic Coffee 155,77.27,0.032557,1
+1,8,single,Greedy,Synthetic Coffee 157,79.59,0.003037,1
+1,8,single,Hill Climbing,Synthetic Coffee 157,79.59,0.016991,1
+1,8,single,Simulated Annealing,Synthetic Coffee 157,79.59,0.004,1
+1,8,single,Tabu Search,Synthetic Coffee 157,79.59,0.039008,1
+1,8,single,PSO,Synthetic Coffee 157,79.59,0.022271,1
+1,8,single,Bee Algorithm,Synthetic Coffee 157,79.59,0.024575,1
+1,9,single,Greedy,Synthetic Coffee 120,76.46,0.001,1
+1,9,single,Hill Climbing,Synthetic Coffee 120,76.46,0.014008,1
+1,9,single,Simulated Annealing,Synthetic Drink 130,75.39,0.002958,1
+1,9,single,Tabu Search,Synthetic Coffee 120,76.46,0.039176,1
+1,9,single,PSO,Synthetic Coffee 120,76.46,0.020963,1
+1,9,single,Bee Algorithm,Synthetic Coffee 120,76.46,0.026437,1
+1,10,single,Greedy,Synthetic Coffee 120,76.85,0.000996,1
+1,10,single,Hill Climbing,Synthetic Coffee 120,76.85,0.004271,1
+1,10,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.00196,1
+1,10,single,Tabu Search,Synthetic Coffee 157,76.85,0.012001,1
+1,10,single,PSO,Synthetic Coffee 120,76.85,0.018832,1
+1,10,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.02862,1
+1,11,single,Greedy,Synthetic Drink 130,75.39,0.002084,1
+1,11,single,Hill Climbing,Synthetic Drink 130,75.39,0.009171,1
+1,11,single,Simulated Annealing,Synthetic Drink 130,75.39,0.001,1
+1,11,single,Tabu Search,Synthetic Drink 130,75.39,0.01931,1
+1,11,single,PSO,Synthetic Drink 130,75.39,0.013174,1
+1,11,single,Bee Algorithm,Synthetic Drink 130,75.39,0.019442,1
+1,12,single,Greedy,Synthetic Coffee 157,81.36,0.000968,1
+1,12,single,Hill Climbing,Synthetic Coffee 157,81.36,0.009009,1
+1,12,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.000998,1
+1,12,single,Tabu Search,Synthetic Coffee 157,81.36,0.013583,1
+1,12,single,PSO,Synthetic Coffee 157,81.36,0.021008,1
+1,12,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.030004,1
+1,13,single,Greedy,Synthetic Coffee 120,85.91,0.002029,1
+1,13,single,Hill Climbing,Synthetic Coffee 120,85.91,0.013003,1
+1,13,single,Simulated Annealing,Synthetic Coffee 136,84.84,0.003214,1
+1,13,single,Tabu Search,Synthetic Coffee 120,85.91,0.022827,1
+1,13,single,PSO,Synthetic Coffee 120,85.91,0.013264,1
+1,13,single,Bee Algorithm,Synthetic Coffee 120,85.91,0.029974,1
+1,14,single,Greedy,Synthetic Coffee 133,81.32,0.003031,1
+1,14,single,Hill Climbing,Synthetic Coffee 133,81.32,0.014301,1
+1,14,single,Simulated Annealing,Synthetic Coffee 133,81.32,0.002462,1
+1,14,single,Tabu Search,Synthetic Coffee 133,81.32,0.028469,1
+1,14,single,PSO,Synthetic Coffee 133,81.32,0.012501,1
+1,14,single,Bee Algorithm,Synthetic Coffee 133,81.32,0.029766,1
+1,15,single,Greedy,Synthetic Drink 144,78.61,0.002219,1
+1,15,single,Hill Climbing,Synthetic Drink 144,78.61,0.012629,1
+1,15,single,Simulated Annealing,Synthetic Drink 144,78.61,0.002996,1
+1,15,single,Tabu Search,Synthetic Drink 144,78.61,0.031809,1
+1,15,single,PSO,Synthetic Drink 144,78.61,0.020289,1
+1,15,single,Bee Algorithm,Synthetic Drink 144,78.61,0.02951,1
+1,16,single,Greedy,Synthetic Drink 152,81.36,0.001999,1
+1,16,single,Hill Climbing,Synthetic Drink 152,81.36,0.011167,1
+1,16,single,Simulated Annealing,Synthetic Drink 152,81.36,0.001106,1
+1,16,single,Tabu Search,Synthetic Drink 152,81.36,0.025683,1
+1,16,single,PSO,Synthetic Drink 152,81.36,0.022276,1
+1,16,single,Bee Algorithm,Synthetic Drink 152,81.36,0.019609,1
+1,17,single,Greedy,Synthetic Coffee 157,88.85,0.00199,1
+1,17,single,Hill Climbing,Synthetic Coffee 157,88.85,0.008202,1
+1,17,single,Simulated Annealing,Synthetic Coffee 131,85.18,0.002399,1
+1,17,single,Tabu Search,Synthetic Coffee 157,88.85,0.027599,1
+1,17,single,PSO,Synthetic Coffee 157,88.85,0.02102,1
+1,17,single,Bee Algorithm,Synthetic Coffee 157,88.85,0.037575,1
+1,18,single,Greedy,Synthetic Coffee 157,81.53,0.002966,1
+1,18,single,Hill Climbing,Synthetic Coffee 157,81.53,0.006997,1
+1,18,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.003,1
+1,18,single,Tabu Search,Synthetic Coffee 157,81.53,0.029035,1
+1,18,single,PSO,Synthetic Coffee 157,81.53,0.013965,1
+1,18,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.026561,1
+1,19,single,Greedy,Synthetic Drink 152,76.23,0.002174,1
+1,19,single,Hill Climbing,Synthetic Drink 152,76.23,0.010364,1
+1,19,single,Simulated Annealing,Synthetic Drink 152,76.23,0.003335,1
+1,19,single,Tabu Search,Synthetic Coffee 157,76.23,0.025493,1
+1,19,single,PSO,Synthetic Coffee 157,76.23,0.013878,1
+1,19,single,Bee Algorithm,Synthetic Coffee 157,76.23,0.02801,1
+1,20,single,Greedy,Synthetic Drink 144,78.75,0.001109,1
+1,20,single,Hill Climbing,Synthetic Drink 144,78.75,0.005143,1
+1,20,single,Simulated Annealing,Synthetic Drink 135,77.45,0.003102,1
+1,20,single,Tabu Search,Synthetic Drink 144,78.75,0.025152,1
+1,20,single,PSO,Synthetic Drink 144,78.75,0.020774,1
+1,20,single,Bee Algorithm,Synthetic Drink 144,78.75,0.023376,1
+1,21,single,Greedy,Synthetic Drink 122,74.17,0.005002,1
+1,21,single,Hill Climbing,Synthetic Drink 130,74.17,0.022127,1
+1,21,single,Simulated Annealing,Synthetic Drink 122,74.17,0.0053,1
+1,21,single,Tabu Search,Synthetic Coffee 136,74.17,0.056227,1
+1,21,single,PSO,Synthetic Drink 122,74.17,0.016426,1
+1,21,single,Bee Algorithm,Synthetic Drink 122,74.17,0.027365,1
+1,22,single,Greedy,Synthetic Drink 135,77.7,0.00327,1
+1,22,single,Hill Climbing,Synthetic Drink 135,77.7,0.009042,1
+1,22,single,Simulated Annealing,Synthetic Drink 135,77.7,0.000999,1
+1,22,single,Tabu Search,Synthetic Drink 135,77.7,0.029435,1
+1,22,single,PSO,Synthetic Drink 140,77.65,0.017209,1
+1,22,single,Bee Algorithm,Synthetic Drink 135,77.7,0.019184,1
+1,23,single,Greedy,Synthetic Coffee 120,85.06,0.001263,1
+1,23,single,Hill Climbing,Synthetic Coffee 120,85.06,0.010725,1
+1,23,single,Simulated Annealing,Synthetic Coffee 136,84.02,0.003212,1
+1,23,single,Tabu Search,Synthetic Coffee 120,85.06,0.02648,1
+1,23,single,PSO,Synthetic Coffee 120,85.06,0.023825,1
+1,23,single,Bee Algorithm,Synthetic Coffee 120,85.06,0.037388,1
+1,24,single,Greedy,Synthetic Coffee 120,75.57,0.004162,1
+1,24,single,Hill Climbing,Synthetic Coffee 120,75.57,0.007373,1
+1,24,single,Simulated Annealing,Synthetic Coffee 120,75.57,0.002066,1
+1,24,single,Tabu Search,Synthetic Coffee 120,75.57,0.0312,1
+1,24,single,PSO,Synthetic Coffee 120,75.57,0.01499,1
+1,24,single,Bee Algorithm,Synthetic Coffee 120,75.57,0.019,1
+1,25,single,Greedy,Synthetic Coffee 120,76.85,0.001004,1
+1,25,single,Hill Climbing,Synthetic Coffee 120,76.85,0.01,1
+1,25,single,Simulated Annealing,Synthetic Drink 152,76.85,0.002,1
+1,25,single,Tabu Search,Synthetic Coffee 157,76.85,0.02915,1
+1,25,single,PSO,Synthetic Drink 152,76.85,0.015832,1
+1,25,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.022785,1
+1,26,single,Greedy,Synthetic Drink 130,89.15,0.002021,1
+1,26,single,Hill Climbing,Synthetic Drink 130,89.15,0.007992,1
+1,26,single,Simulated Annealing,Synthetic Drink 130,89.15,0.001986,1
+1,26,single,Tabu Search,Synthetic Drink 130,89.15,0.017062,1
+1,26,single,PSO,Synthetic Drink 130,89.15,0.013184,1
+1,26,single,Bee Algorithm,Synthetic Drink 130,89.15,0.036543,1
+1,27,single,Greedy,Synthetic Coffee 157,81.53,0.002165,1
+1,27,single,Hill Climbing,Synthetic Coffee 157,81.53,0.004998,1
+1,27,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.002,1
+1,27,single,Tabu Search,Synthetic Coffee 157,81.53,0.015938,1
+1,27,single,PSO,Synthetic Coffee 157,81.53,0.01751,1
+1,27,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.024596,1
+1,28,single,Greedy,Synthetic Drink 152,76.23,0.005025,1
+1,28,single,Hill Climbing,Synthetic Drink 152,76.23,0.019217,1
+1,28,single,Simulated Annealing,Synthetic Drink 152,76.23,0.003009,1
+1,28,single,Tabu Search,Synthetic Drink 152,76.23,0.03861,1
+1,28,single,PSO,Synthetic Drink 127,75.1,0.022997,1
+1,28,single,Bee Algorithm,Synthetic Drink 152,76.23,0.018037,1
+1,29,single,Greedy,Synthetic Drink 152,76.85,0.001,1
+1,29,single,Hill Climbing,Synthetic Drink 152,76.85,0.00701,1
+1,29,single,Simulated Annealing,Synthetic Drink 130,75.71,0.002051,1
+1,29,single,Tabu Search,Synthetic Drink 152,76.85,0.016546,1
+1,29,single,PSO,Synthetic Drink 149,75.71,0.009995,1
+1,29,single,Bee Algorithm,Synthetic Drink 152,76.85,0.02414,1
+1,30,single,Greedy,Synthetic Drink 152,81.36,0.002006,1
+1,30,single,Hill Climbing,Synthetic Drink 152,81.36,0.010962,1
+1,30,single,Simulated Annealing,Synthetic Drink 152,81.36,0.003031,1
+1,30,single,Tabu Search,Synthetic Drink 152,81.36,0.016192,1
+1,30,single,PSO,Synthetic Drink 152,81.36,0.011,1
+1,30,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.020707,1
+1,31,single,Greedy,Synthetic Coffee 120,76.14,0.001045,1
+1,31,single,Hill Climbing,Synthetic Coffee 120,76.14,0.003998,1
+1,31,single,Simulated Annealing,Synthetic Coffee 120,76.14,0.002001,1
+1,31,single,Tabu Search,Synthetic Coffee 120,76.14,0.014599,1
+1,31,single,PSO,Synthetic Coffee 120,76.14,0.013549,1
+1,31,single,Bee Algorithm,Synthetic Coffee 120,76.14,0.020003,1
+1,32,single,Greedy,Synthetic Coffee 157,81.36,0.001999,1
+1,32,single,Hill Climbing,Synthetic Coffee 157,81.36,0.007661,1
+1,32,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.002092,1
+1,32,single,Tabu Search,Synthetic Coffee 157,81.36,0.015921,1
+1,32,single,PSO,Synthetic Coffee 157,81.36,0.011596,1
+1,32,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.025921,1
+1,33,single,Greedy,Synthetic Drink 152,76.23,0.002001,1
+1,33,single,Hill Climbing,Synthetic Drink 152,76.23,0.010996,1
+1,33,single,Simulated Annealing,Synthetic Drink 143,75.1,0.002,1
+1,33,single,Tabu Search,Synthetic Drink 152,76.23,0.037347,1
+1,33,single,PSO,Synthetic Drink 149,75.1,0.011029,1
+1,33,single,Bee Algorithm,Synthetic Drink 152,76.23,0.017699,1
+1,34,single,Greedy,Synthetic Coffee 120,81.85,0.003034,1
+1,34,single,Hill Climbing,Synthetic Coffee 120,81.85,0.012002,1
+1,34,single,Simulated Annealing,Synthetic Coffee 120,81.85,0.00218,1
+1,34,single,Tabu Search,Synthetic Coffee 120,81.85,0.034723,1
+1,34,single,PSO,Synthetic Coffee 120,81.85,0.015791,1
+1,34,single,Bee Algorithm,Synthetic Coffee 120,81.85,0.024957,1
+1,35,single,Greedy,Synthetic Drink 130,79.73,0.002003,1
+1,35,single,Hill Climbing,Synthetic Drink 130,79.73,0.010398,1
+1,35,single,Simulated Annealing,Synthetic Coffee 154,77.93,0.003145,1
+1,35,single,Tabu Search,Synthetic Drink 130,79.73,0.023994,1
+1,35,single,PSO,Synthetic Drink 130,79.73,0.015491,1
+1,35,single,Bee Algorithm,Synthetic Drink 130,79.73,0.021568,1
+1,36,single,Greedy,Synthetic Coffee 157,81.88,0.001001,1
+1,36,single,Hill Climbing,Synthetic Coffee 157,81.88,0.00501,1
+1,36,single,Simulated Annealing,Synthetic Coffee 154,80.51,0.000999,1
+1,36,single,Tabu Search,Synthetic Coffee 157,81.88,0.014049,1
+1,36,single,PSO,Synthetic Coffee 157,81.88,0.010548,1
+1,36,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.017001,1
+1,37,single,Greedy,Synthetic Drink 122,74.81,0.000999,1
+1,37,single,Hill Climbing,Synthetic Drink 122,74.81,0.012009,1
+1,37,single,Simulated Annealing,Synthetic Coffee 136,74.81,0.002,1
+1,37,single,Tabu Search,Synthetic Drink 122,74.81,0.032176,1
+1,37,single,PSO,Synthetic Drink 143,74.81,0.012168,1
+1,37,single,Bee Algorithm,Synthetic Coffee 136,74.81,0.033643,1
+1,38,single,Greedy,Synthetic Coffee 120,71.67,0.004083,1
+1,38,single,Hill Climbing,Synthetic Coffee 120,71.67,0.025348,1
+1,38,single,Simulated Annealing,Synthetic Drink 122,70.62,0.00301,1
+1,38,single,Tabu Search,Synthetic Coffee 120,71.67,0.046057,1
+1,38,single,PSO,Synthetic Coffee 120,71.67,0.019631,1
+1,38,single,Bee Algorithm,Synthetic Coffee 120,71.67,0.022923,1
+1,39,single,Greedy,Synthetic Drink 127,80.53,0.003162,1
+1,39,single,Hill Climbing,Synthetic Drink 127,80.53,0.019148,1
+1,39,single,Simulated Annealing,Synthetic Coffee 142,77.64,0.003003,1
+1,39,single,Tabu Search,Synthetic Drink 127,80.53,0.047899,1
+1,39,single,PSO,Synthetic Drink 127,80.53,0.018893,1
+1,39,single,Bee Algorithm,Synthetic Drink 127,80.53,0.025053,1
+1,40,single,Greedy,Synthetic Coffee 133,79.37,0.004206,1
+1,40,single,Hill Climbing,Synthetic Coffee 133,79.37,0.021002,1
+1,40,single,Simulated Annealing,Synthetic Coffee 133,79.37,0.004013,1
+1,40,single,Tabu Search,Synthetic Coffee 133,79.37,0.031427,1
+1,40,single,PSO,Synthetic Coffee 133,79.37,0.012081,1
+1,40,single,Bee Algorithm,Synthetic Coffee 133,79.37,0.030457,1
+1,41,single,Greedy,Synthetic Coffee 157,79.73,0.001,1
+1,41,single,Hill Climbing,Synthetic Coffee 157,79.73,0.010002,1
+1,41,single,Simulated Annealing,Synthetic Coffee 157,79.73,0.004032,1
+1,41,single,Tabu Search,Synthetic Coffee 157,79.73,0.019458,1
+1,41,single,PSO,Synthetic Coffee 157,79.73,0.013041,1
+1,41,single,Bee Algorithm,Synthetic Coffee 157,79.73,0.028987,1
+1,42,single,Greedy,Synthetic Coffee 157,79.59,0.00323,1
+1,42,single,Hill Climbing,Synthetic Coffee 157,79.59,0.011202,1
+1,42,single,Simulated Annealing,Synthetic Coffee 157,79.59,0.002027,1
+1,42,single,Tabu Search,Synthetic Coffee 157,79.59,0.01536,1
+1,42,single,PSO,Synthetic Coffee 157,79.59,0.013243,1
+1,42,single,Bee Algorithm,Synthetic Coffee 157,79.59,0.019058,1
+1,43,single,Greedy,Synthetic Coffee 157,81.53,0.000995,1
+1,43,single,Hill Climbing,Synthetic Coffee 157,81.53,0.007853,1
+1,43,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.001005,1
+1,43,single,Tabu Search,Synthetic Coffee 157,81.53,0.016984,1
+1,43,single,PSO,Synthetic Coffee 157,81.53,0.01099,1
+1,43,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.017026,1
+1,44,single,Greedy,Synthetic Coffee 157,89.35,0.001996,1
+1,44,single,Hill Climbing,Synthetic Coffee 157,89.35,0.007997,1
+1,44,single,Simulated Annealing,Synthetic Coffee 157,89.35,0.002,1
+1,44,single,Tabu Search,Synthetic Coffee 157,89.35,0.028052,1
+1,44,single,PSO,Synthetic Coffee 157,89.35,0.01548,1
+1,44,single,Bee Algorithm,Synthetic Coffee 157,89.35,0.021034,1
+1,45,single,Greedy,Synthetic Coffee 120,76.85,0.001963,1
+1,45,single,Hill Climbing,Synthetic Coffee 120,76.85,0.010036,1
+1,45,single,Simulated Annealing,Synthetic Drink 152,76.85,0.003428,1
+1,45,single,Tabu Search,Synthetic Coffee 120,76.85,0.025692,1
+1,45,single,PSO,Synthetic Drink 152,76.85,0.011586,1
+1,45,single,Bee Algorithm,Synthetic Coffee 120,76.85,0.023033,1
+1,46,single,Greedy,Synthetic Drink 135,77.56,0.002149,1
+1,46,single,Hill Climbing,Synthetic Drink 135,77.56,0.016998,1
+1,46,single,Simulated Annealing,Synthetic Drink 140,77.52,0.002294,1
+1,46,single,Tabu Search,Synthetic Drink 135,77.56,0.028671,1
+1,46,single,PSO,Synthetic Drink 140,77.52,0.011467,1
+1,46,single,Bee Algorithm,Synthetic Drink 135,77.56,0.0229,1
+1,47,single,Greedy,Synthetic Coffee 133,76.58,0.001006,1
+1,47,single,Hill Climbing,Synthetic Coffee 133,76.58,0.008275,1
+1,47,single,Simulated Annealing,Synthetic Coffee 157,76.58,0.003376,1
+1,47,single,Tabu Search,Synthetic Coffee 157,76.58,0.025116,1
+1,47,single,PSO,Synthetic Coffee 133,76.58,0.011996,1
+1,47,single,Bee Algorithm,Synthetic Coffee 133,76.58,0.018,1
+1,48,single,Greedy,Synthetic Coffee 120,86.2,0.002,1
+1,48,single,Hill Climbing,Synthetic Coffee 120,86.2,0.013664,1
+1,48,single,Simulated Annealing,Synthetic Drink 122,85.11,0.002,1
+1,48,single,Tabu Search,Synthetic Coffee 120,86.2,0.03739,1
+1,48,single,PSO,Synthetic Coffee 120,86.2,0.012164,1
+1,48,single,Bee Algorithm,Synthetic Coffee 120,86.2,0.023303,1
+1,49,single,Greedy,Synthetic Coffee 120,75.84,0.002,1
+1,49,single,Hill Climbing,Synthetic Coffee 120,75.84,0.006998,1
+1,49,single,Simulated Annealing,Synthetic Drink 152,75.84,0.002,1
+1,49,single,Tabu Search,Synthetic Coffee 120,75.84,0.019049,1
+1,49,single,PSO,Synthetic Coffee 120,75.84,0.011176,1
+1,49,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.035167,1
+1,50,single,Greedy,Synthetic Drink 127,80.7,0.001997,1
+1,50,single,Hill Climbing,Synthetic Drink 127,80.7,0.010337,1
+1,50,single,Simulated Annealing,Synthetic Drink 127,80.7,0.00203,1
+1,50,single,Tabu Search,Synthetic Drink 127,80.7,0.02622,1
+1,50,single,PSO,Synthetic Drink 127,80.7,0.012989,1
+1,50,single,Bee Algorithm,Synthetic Drink 127,80.7,0.016042,1
+1,51,single,Greedy,Synthetic Drink 122,71.7,0.002507,1
+1,51,single,Hill Climbing,Synthetic Drink 143,71.7,0.007989,1
+1,51,single,Simulated Annealing,Synthetic Drink 130,71.7,0.00154,1
+1,51,single,Tabu Search,Synthetic Drink 130,71.7,0.024529,1
+1,51,single,PSO,Synthetic Drink 122,71.7,0.022048,1
+1,51,single,Bee Algorithm,Synthetic Coffee 136,71.7,0.04041,1
+1,52,single,Greedy,Synthetic Drink 122,75.08,0.002989,1
+1,52,single,Hill Climbing,Synthetic Drink 122,75.08,0.015616,1
+1,52,single,Simulated Annealing,Synthetic Drink 143,75.08,0.002,1
+1,52,single,Tabu Search,Synthetic Drink 130,75.08,0.027386,1
+1,52,single,PSO,Synthetic Drink 122,75.08,0.015743,1
+1,52,single,Bee Algorithm,Synthetic Drink 122,75.08,0.035447,1
+1,53,single,Greedy,Synthetic Coffee 120,76.58,0.000999,1
+1,53,single,Hill Climbing,Synthetic Coffee 120,76.58,0.008998,1
+1,53,single,Simulated Annealing,Synthetic Coffee 120,76.58,0.002,1
+1,53,single,Tabu Search,Synthetic Coffee 157,76.58,0.023366,1
+1,53,single,PSO,Synthetic Coffee 157,76.58,0.021838,1
+1,53,single,Bee Algorithm,Synthetic Coffee 133,76.58,0.025751,1
+1,54,single,Greedy,Synthetic Drink 152,75.57,0.001032,1
+1,54,single,Hill Climbing,Synthetic Drink 152,75.57,0.011018,1
+1,54,single,Simulated Annealing,Synthetic Drink 152,75.57,0.002009,1
+1,54,single,Tabu Search,Synthetic Drink 152,75.57,0.042142,1
+1,54,single,PSO,Synthetic Drink 127,74.46,0.018008,1
+1,54,single,Bee Algorithm,Synthetic Drink 152,75.57,0.020179,1
+1,55,single,Greedy,Synthetic Coffee 120,81.32,0.00422,1
+1,55,single,Hill Climbing,Synthetic Coffee 120,81.32,0.018694,1
+1,55,single,Simulated Annealing,Synthetic Coffee 133,81.32,0.00321,1
+1,55,single,Tabu Search,Synthetic Coffee 120,81.32,0.04753,1
+1,55,single,PSO,Synthetic Coffee 133,81.32,0.014647,1
+1,55,single,Bee Algorithm,Synthetic Coffee 120,81.32,0.039137,1
+1,56,single,Greedy,Synthetic Coffee 120,90.33,0.003999,1
+1,56,single,Hill Climbing,Synthetic Coffee 120,90.33,0.019301,1
+1,56,single,Simulated Annealing,Synthetic Coffee 120,90.33,0.003028,1
+1,56,single,Tabu Search,Synthetic Coffee 120,90.33,0.039628,1
+1,56,single,PSO,Synthetic Coffee 120,90.33,0.024796,1
+1,56,single,Bee Algorithm,Synthetic Coffee 120,90.33,0.03002,1
+1,57,single,Greedy,Synthetic Coffee 157,81.32,0.000998,1
+1,57,single,Hill Climbing,Synthetic Coffee 157,81.32,0.009221,1
+1,57,single,Simulated Annealing,Synthetic Coffee 157,81.32,0.003006,1
+1,57,single,Tabu Search,Synthetic Coffee 157,81.32,0.026406,1
+1,57,single,PSO,Synthetic Coffee 154,79.97,0.019773,1
+1,57,single,Bee Algorithm,Synthetic Coffee 157,81.32,0.030102,1
+1,58,single,Greedy,Synthetic Coffee 155,77.35,0.004008,1
+1,58,single,Hill Climbing,Synthetic Coffee 155,77.35,0.023247,1
+1,58,single,Simulated Annealing,Synthetic Coffee 136,73.88,0.004008,1
+1,58,single,Tabu Search,Synthetic Coffee 155,77.35,0.059973,1
+1,58,single,PSO,Synthetic Coffee 155,77.35,0.01866,1
+1,58,single,Bee Algorithm,Synthetic Coffee 155,77.35,0.022013,1
+1,59,single,Greedy,Synthetic Drink 152,76.23,0.001,1
+1,59,single,Hill Climbing,Synthetic Drink 152,76.23,0.008009,1
+1,59,single,Simulated Annealing,Synthetic Drink 152,76.23,0.001975,1
+1,59,single,Tabu Search,Synthetic Drink 152,76.23,0.022154,1
+1,59,single,PSO,Synthetic Coffee 157,76.23,0.018227,1
+1,59,single,Bee Algorithm,Synthetic Drink 152,76.23,0.021787,1
+1,60,single,Greedy,Synthetic Coffee 133,75.5,0.002,1
+1,60,single,Hill Climbing,Synthetic Coffee 133,75.5,0.023288,1
+1,60,single,Simulated Annealing,Synthetic Drink 143,70.62,0.003998,1
+1,60,single,Tabu Search,Synthetic Coffee 133,75.5,0.054468,1
+1,60,single,PSO,Synthetic Coffee 133,75.5,0.024704,1
+1,60,single,Bee Algorithm,Synthetic Coffee 133,75.5,0.038025,1
+1,61,single,Greedy,Synthetic Coffee 133,81.67,0.003,1
+1,61,single,Hill Climbing,Synthetic Coffee 133,81.67,0.016186,1
+1,61,single,Simulated Annealing,Synthetic Coffee 133,81.67,0.002112,1
+1,61,single,Tabu Search,Synthetic Coffee 133,81.67,0.043313,1
+1,61,single,PSO,Synthetic Coffee 133,81.67,0.016692,1
+1,61,single,Bee Algorithm,Synthetic Coffee 133,81.67,0.028961,1
+1,62,single,Greedy,Synthetic Drink 144,79.02,0.003012,1
+1,62,single,Hill Climbing,Synthetic Drink 144,79.02,0.011162,1
+1,62,single,Simulated Annealing,Synthetic Drink 144,79.02,0.002158,1
+1,62,single,Tabu Search,Synthetic Drink 144,79.02,0.024584,1
+1,62,single,PSO,Synthetic Drink 144,79.02,0.011344,1
+1,62,single,Bee Algorithm,Synthetic Drink 144,79.02,0.023841,1
+1,63,single,Greedy,Synthetic Coffee 157,81.53,0.001076,1
+1,63,single,Hill Climbing,Synthetic Coffee 157,81.53,0.006184,1
+1,63,single,Simulated Annealing,Synthetic Drink 144,78.75,0.001,1
+1,63,single,Tabu Search,Synthetic Coffee 157,81.53,0.013865,1
+1,63,single,PSO,Synthetic Coffee 157,81.53,0.008865,1
+1,63,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.021533,1
+1,64,single,Greedy,Synthetic Coffee 157,81.36,0.002201,1
+1,64,single,Hill Climbing,Synthetic Coffee 157,81.36,0.006514,1
+1,64,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.002589,1
+1,64,single,Tabu Search,Synthetic Coffee 157,81.36,0.021526,1
+1,64,single,PSO,Synthetic Coffee 157,81.36,0.02122,1
+1,64,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.033128,1
+1,65,single,Greedy,Synthetic Drink 152,76.85,0.002876,1
+1,65,single,Hill Climbing,Synthetic Drink 152,76.85,0.01476,1
+1,65,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.003998,1
+1,65,single,Tabu Search,Synthetic Coffee 157,76.85,0.035598,1
+1,65,single,PSO,Synthetic Coffee 157,76.85,0.018967,1
+1,65,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.02453,1
+1,66,single,Greedy,Synthetic Coffee 120,76.23,0.001976,1
+1,66,single,Hill Climbing,Synthetic Coffee 120,76.23,0.010048,1
+1,66,single,Simulated Annealing,Synthetic Drink 152,76.23,0.003001,1
+1,66,single,Tabu Search,Synthetic Coffee 120,76.23,0.041333,1
+1,66,single,PSO,Synthetic Coffee 120,76.23,0.015333,1
+1,66,single,Bee Algorithm,Synthetic Drink 152,76.23,0.023333,1
+1,67,single,Greedy,Synthetic Drink 152,81.36,0.002116,1
+1,67,single,Hill Climbing,Synthetic Drink 152,81.36,0.00635,1
+1,67,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.00116,1
+1,67,single,Tabu Search,Synthetic Drink 152,81.36,0.022017,1
+1,67,single,PSO,Synthetic Coffee 157,81.36,0.020065,1
+1,67,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.035674,1
+1,68,single,Greedy,Synthetic Coffee 157,79.18,0.001996,1
+1,68,single,Hill Climbing,Synthetic Coffee 157,79.18,0.009001,1
+1,68,single,Simulated Annealing,Synthetic Coffee 157,79.18,0.003001,1
+1,68,single,Tabu Search,Synthetic Coffee 157,79.18,0.029744,1
+1,68,single,PSO,Synthetic Coffee 157,79.18,0.026332,1
+1,68,single,Bee Algorithm,Synthetic Coffee 157,79.18,0.034569,1
+1,69,single,Greedy,Synthetic Coffee 155,77.35,0.001998,1
+1,69,single,Hill Climbing,Synthetic Coffee 155,77.35,0.012266,1
+1,69,single,Simulated Annealing,Synthetic Coffee 155,77.35,0.001999,1
+1,69,single,Tabu Search,Synthetic Coffee 155,77.35,0.028537,1
+1,69,single,PSO,Synthetic Coffee 155,77.35,0.012414,1
+1,69,single,Bee Algorithm,Synthetic Coffee 155,77.35,0.023999,1
+1,70,single,Greedy,Synthetic Coffee 157,81.36,0.001998,1
+1,70,single,Hill Climbing,Synthetic Coffee 157,81.36,0.004001,1
+1,70,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.002004,1
+1,70,single,Tabu Search,Synthetic Coffee 157,81.36,0.012239,1
+1,70,single,PSO,Synthetic Coffee 157,81.36,0.011999,1
+1,70,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.020044,1
+1,71,single,Greedy,Synthetic Coffee 157,75.66,0.001966,1
+1,71,single,Hill Climbing,Synthetic Coffee 157,75.66,0.006521,1
+1,71,single,Simulated Annealing,Synthetic Coffee 157,75.66,0.004001,1
+1,71,single,Tabu Search,Synthetic Coffee 157,75.66,0.032166,1
+1,71,single,PSO,Synthetic Coffee 157,75.66,0.01299,1
+1,71,single,Bee Algorithm,Synthetic Coffee 157,75.66,0.026037,1
+1,72,single,Greedy,Synthetic Coffee 157,79.09,0.003012,1
+1,72,single,Hill Climbing,Synthetic Coffee 157,79.09,0.019631,1
+1,72,single,Simulated Annealing,Synthetic Coffee 154,77.82,0.002957,1
+1,72,single,Tabu Search,Synthetic Coffee 157,79.09,0.031241,1
+1,72,single,PSO,Synthetic Coffee 157,79.09,0.013162,1
+1,72,single,Bee Algorithm,Synthetic Coffee 157,79.09,0.031759,1
+1,73,single,Greedy,Synthetic Drink 122,71.39,0.004041,1
+1,73,single,Hill Climbing,Synthetic Drink 122,71.39,0.021813,1
+1,73,single,Simulated Annealing,Synthetic Drink 143,71.39,0.003197,1
+1,73,single,Tabu Search,Synthetic Drink 143,71.39,0.033517,1
+1,73,single,PSO,Synthetic Coffee 136,71.39,0.020493,1
+1,73,single,Bee Algorithm,Synthetic Drink 143,71.39,0.021317,1
+1,74,single,Greedy,Synthetic Drink 122,71.12,0.002,1
+1,74,single,Hill Climbing,Synthetic Drink 122,71.12,0.011791,1
+1,74,single,Simulated Annealing,Synthetic Coffee 136,71.12,0.001991,1
+1,74,single,Tabu Search,Synthetic Drink 143,71.12,0.043428,1
+1,74,single,PSO,Synthetic Drink 143,71.12,0.019042,1
+1,74,single,Bee Algorithm,Synthetic Coffee 136,71.12,0.01954,1
+1,75,single,Greedy,Synthetic Coffee 157,88.6,0.001241,1
+1,75,single,Hill Climbing,Synthetic Coffee 157,88.6,0.007171,1
+1,75,single,Simulated Annealing,Synthetic Coffee 154,87.35,0.000999,1
+1,75,single,Tabu Search,Synthetic Coffee 157,88.6,0.018589,1
+1,75,single,PSO,Synthetic Coffee 157,88.6,0.01433,1
+1,75,single,Bee Algorithm,Synthetic Coffee 157,88.6,0.022316,1
+1,76,single,Greedy,Synthetic Coffee 155,77.35,0.002115,1
+1,76,single,Hill Climbing,Synthetic Coffee 155,77.35,0.011705,1
+1,76,single,Simulated Annealing,Synthetic Coffee 113,75.51,0.002,1
+1,76,single,Tabu Search,Synthetic Coffee 155,77.35,0.031378,1
+1,76,single,PSO,Synthetic Coffee 155,77.35,0.015763,1
+1,76,single,Bee Algorithm,Synthetic Coffee 155,77.35,0.020003,1
+1,77,single,Greedy,Synthetic Drink 139,75.83,0.00201,1
+1,77,single,Hill Climbing,Synthetic Drink 139,75.83,0.01198,1
+1,77,single,Simulated Annealing,Synthetic Drink 139,75.83,0.002159,1
+1,77,single,Tabu Search,Synthetic Drink 139,75.83,0.026642,1
+1,77,single,PSO,Synthetic Drink 139,75.83,0.016197,1
+1,77,single,Bee Algorithm,Synthetic Drink 139,75.83,0.024816,1
+1,78,single,Greedy,Synthetic Coffee 157,81.53,0.000998,1
+1,78,single,Hill Climbing,Synthetic Coffee 157,81.53,0.008004,1
+1,78,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.001002,1
+1,78,single,Tabu Search,Synthetic Coffee 157,81.53,0.016397,1
+1,78,single,PSO,Synthetic Coffee 157,81.53,0.012468,1
+1,78,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.025246,1
+1,79,single,Greedy,Synthetic Coffee 157,79.18,0.001999,1
+1,79,single,Hill Climbing,Synthetic Coffee 157,79.18,0.014109,1
+1,79,single,Simulated Annealing,Synthetic Coffee 154,77.93,0.00366,1
+1,79,single,Tabu Search,Synthetic Coffee 157,79.18,0.031891,1
+1,79,single,PSO,Synthetic Coffee 157,79.18,0.018425,1
+1,79,single,Bee Algorithm,Synthetic Coffee 157,79.18,0.032423,1
+1,80,single,Greedy,Synthetic Coffee 157,81.88,0.001,1
+1,80,single,Hill Climbing,Synthetic Coffee 157,81.88,0.00901,1
+1,80,single,Simulated Annealing,Synthetic Coffee 131,77.9,0.004004,1
+1,80,single,Tabu Search,Synthetic Coffee 157,81.88,0.026359,1
+1,80,single,PSO,Synthetic Coffee 157,81.88,0.019775,1
+1,80,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.020003,1
+1,81,single,Greedy,Synthetic Coffee 157,81.36,0.002,1
+1,81,single,Hill Climbing,Synthetic Coffee 157,81.36,0.008366,1
+1,81,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.00315,1
+1,81,single,Tabu Search,Synthetic Coffee 157,81.36,0.019375,1
+1,81,single,PSO,Synthetic Coffee 157,81.36,0.013667,1
+1,81,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.035913,1
+1,82,single,Greedy,Synthetic Coffee 157,81.53,0.002002,1
+1,82,single,Hill Climbing,Synthetic Coffee 157,81.53,0.005998,1
+1,82,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.002,1
+1,82,single,Tabu Search,Synthetic Coffee 157,81.53,0.020046,1
+1,82,single,PSO,Synthetic Coffee 157,81.53,0.010175,1
+1,82,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.016633,1
+1,83,single,Greedy,Synthetic Coffee 157,81.53,0.00101,1
+1,83,single,Hill Climbing,Synthetic Coffee 157,81.53,0.00599,1
+1,83,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.001999,1
+1,83,single,Tabu Search,Synthetic Coffee 157,81.53,0.015,1
+1,83,single,PSO,Synthetic Coffee 157,81.53,0.009996,1
+1,83,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.016005,1
+1,84,single,Greedy,Synthetic Drink 122,71.39,0.001975,1
+1,84,single,Hill Climbing,Synthetic Drink 122,71.39,0.016021,1
+1,84,single,Simulated Annealing,Synthetic Drink 143,71.39,0.003119,1
+1,84,single,Tabu Search,Synthetic Drink 122,71.39,0.03281,1
+1,84,single,PSO,Synthetic Drink 143,71.39,0.012764,1
+1,84,single,Bee Algorithm,Synthetic Drink 143,71.39,0.024266,1
+1,85,single,Greedy,Synthetic Drink 152,76.85,0.001,1
+1,85,single,Hill Climbing,Synthetic Drink 152,76.85,0.005732,1
+1,85,single,Simulated Annealing,Synthetic Drink 152,76.85,0.001225,1
+1,85,single,Tabu Search,Synthetic Coffee 157,76.85,0.014764,1
+1,85,single,PSO,Synthetic Coffee 157,76.85,0.011954,1
+1,85,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.018223,1
+1,86,single,Greedy,Synthetic Coffee 157,89.35,0.002147,1
+1,86,single,Hill Climbing,Synthetic Coffee 157,89.35,0.004879,1
+1,86,single,Simulated Annealing,Synthetic Coffee 157,89.35,0.000999,1
+1,86,single,Tabu Search,Synthetic Coffee 157,89.35,0.01732,1
+1,86,single,PSO,Synthetic Coffee 157,89.35,0.020169,1
+1,86,single,Bee Algorithm,Synthetic Coffee 157,89.35,0.023455,1
+1,87,single,Greedy,Synthetic Drink 122,85.27,0.002298,1
+1,87,single,Hill Climbing,Synthetic Drink 122,85.27,0.010961,1
+1,87,single,Simulated Annealing,Synthetic Drink 122,85.27,0.003099,1
+1,87,single,Tabu Search,Synthetic Drink 122,85.27,0.065648,1
+1,87,single,PSO,Synthetic Drink 122,85.27,0.025055,1
+1,87,single,Bee Algorithm,Synthetic Drink 122,85.27,0.053772,1
+1,88,single,Greedy,Synthetic Coffee 157,81.85,0.003103,1
+1,88,single,Hill Climbing,Synthetic Coffee 157,81.85,0.01383,1
+1,88,single,Simulated Annealing,Synthetic Coffee 157,81.85,0.00417,1
+1,88,single,Tabu Search,Synthetic Coffee 157,81.85,0.021033,1
+1,88,single,PSO,Synthetic Coffee 157,81.85,0.013126,1
+1,88,single,Bee Algorithm,Synthetic Coffee 157,81.85,0.018295,1
+1,89,single,Greedy,Synthetic Coffee 120,81.88,0.001507,1
+1,89,single,Hill Climbing,Synthetic Coffee 120,81.88,0.010042,1
+1,89,single,Simulated Annealing,Synthetic Coffee 120,81.88,0.001997,1
+1,89,single,Tabu Search,Synthetic Coffee 120,81.88,0.030524,1
+1,89,single,PSO,Synthetic Coffee 120,81.88,0.02271,1
+1,89,single,Bee Algorithm,Synthetic Coffee 120,81.88,0.034997,1
+1,90,single,Greedy,Synthetic Coffee 157,79.18,0.002416,1
+1,90,single,Hill Climbing,Synthetic Coffee 157,79.18,0.013,1
+1,90,single,Simulated Annealing,Synthetic Coffee 157,79.18,0.002998,1
+1,90,single,Tabu Search,Synthetic Coffee 157,79.18,0.048562,1
+1,90,single,PSO,Synthetic Coffee 157,79.18,0.030575,1
+1,90,single,Bee Algorithm,Synthetic Coffee 157,79.18,0.032448,1
+1,91,single,Greedy,Synthetic Coffee 120,81.53,0.001006,1
+1,91,single,Hill Climbing,Synthetic Coffee 120,81.53,0.008554,1
+1,91,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.00099,1
+1,91,single,Tabu Search,Synthetic Drink 152,81.53,0.023286,1
+1,91,single,PSO,Synthetic Coffee 120,81.53,0.019346,1
+1,91,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.033786,1
+1,92,single,Greedy,Synthetic Drink 127,80.43,0.001999,1
+1,92,single,Hill Climbing,Synthetic Drink 127,80.43,0.010991,1
+1,92,single,Simulated Annealing,Synthetic Drink 127,80.43,0.00301,1
+1,92,single,Tabu Search,Synthetic Drink 127,80.43,0.030619,1
+1,92,single,PSO,Synthetic Drink 127,80.43,0.021813,1
+1,92,single,Bee Algorithm,Synthetic Drink 127,80.43,0.044537,1
+1,93,single,Greedy,Synthetic Coffee 155,82.0,0.002129,1
+1,93,single,Hill Climbing,Synthetic Coffee 155,82.0,0.019485,1
+1,93,single,Simulated Annealing,Synthetic Coffee 155,82.0,0.005002,1
+1,93,single,Tabu Search,Synthetic Coffee 155,82.0,0.039236,1
+1,93,single,PSO,Synthetic Coffee 155,82.0,0.030814,1
+1,93,single,Bee Algorithm,Synthetic Coffee 155,82.0,0.046212,1
+1,94,single,Greedy,Synthetic Drink 130,79.87,0.002127,1
+1,94,single,Hill Climbing,Synthetic Drink 130,79.87,0.013786,1
+1,94,single,Simulated Annealing,Synthetic Drink 130,79.87,0.003348,1
+1,94,single,Tabu Search,Synthetic Drink 130,79.87,0.031969,1
+1,94,single,PSO,Synthetic Drink 130,79.87,0.021722,1
+1,94,single,Bee Algorithm,Synthetic Drink 130,79.87,0.032588,1
+1,95,single,Greedy,Synthetic Coffee 120,76.85,0.002262,1
+1,95,single,Hill Climbing,Synthetic Coffee 120,76.85,0.011894,1
+1,95,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.002125,1
+1,95,single,Tabu Search,Synthetic Coffee 157,76.85,0.028552,1
+1,95,single,PSO,Synthetic Coffee 157,76.85,0.027331,1
+1,95,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.046729,1
+1,96,single,Greedy,Synthetic Coffee 113,79.02,0.004128,1
+1,96,single,Hill Climbing,Synthetic Coffee 113,79.02,0.022084,1
+1,96,single,Simulated Annealing,Synthetic Coffee 128,77.9,0.003999,1
+1,96,single,Tabu Search,Synthetic Coffee 113,79.02,0.051422,1
+1,96,single,PSO,Synthetic Coffee 113,79.02,0.021075,1
+1,96,single,Bee Algorithm,Synthetic Coffee 113,79.02,0.028594,1
+1,97,single,Greedy,Synthetic Coffee 157,79.59,0.002012,1
+1,97,single,Hill Climbing,Synthetic Coffee 157,79.59,0.012171,1
+1,97,single,Simulated Annealing,Synthetic Coffee 157,79.59,0.002186,1
+1,97,single,Tabu Search,Synthetic Coffee 157,79.59,0.030388,1
+1,97,single,PSO,Synthetic Coffee 157,79.59,0.027549,1
+1,97,single,Bee Algorithm,Synthetic Coffee 157,79.59,0.037197,1
+1,98,single,Greedy,Synthetic Drink 130,79.87,0.005035,1
+1,98,single,Hill Climbing,Synthetic Drink 130,79.87,0.016995,1
+1,98,single,Simulated Annealing,Synthetic Drink 152,79.31,0.003001,1
+1,98,single,Tabu Search,Synthetic Drink 130,79.87,0.048469,1
+1,98,single,PSO,Synthetic Drink 130,79.87,0.028002,1
+1,98,single,Bee Algorithm,Synthetic Drink 130,79.87,0.052163,1
+1,99,single,Greedy,Synthetic Drink 122,85.27,0.003275,1
+1,99,single,Hill Climbing,Synthetic Drink 122,85.27,0.025443,1
+1,99,single,Simulated Annealing,Synthetic Drink 143,85.27,0.004999,1
+1,99,single,Tabu Search,Synthetic Drink 130,85.27,0.062136,1
+1,99,single,PSO,Synthetic Coffee 136,85.27,0.027359,1
+1,99,single,Bee Algorithm,Synthetic Drink 143,85.27,0.039948,1
+1,100,single,Greedy,Synthetic Drink 127,80.75,0.001,1
+1,100,single,Hill Climbing,Synthetic Drink 127,80.75,0.010101,1
+1,100,single,Simulated Annealing,Synthetic Drink 127,80.75,0.004003,1
+1,100,single,Tabu Search,Synthetic Drink 127,80.75,0.027622,1
+1,100,single,PSO,Synthetic Drink 127,80.75,0.012789,1
+1,100,single,Bee Algorithm,Synthetic Drink 127,80.75,0.02758,1
+1,101,single,Greedy,Synthetic Drink 130,78.72,0.00212,1
+1,101,single,Hill Climbing,Synthetic Drink 130,78.72,0.01287,1
+1,101,single,Simulated Annealing,Synthetic Drink 152,78.15,0.002136,1
+1,101,single,Tabu Search,Synthetic Drink 130,78.72,0.035926,1
+1,101,single,PSO,Synthetic Drink 130,78.72,0.020549,1
+1,101,single,Bee Algorithm,Synthetic Drink 130,78.72,0.037999,1
+1,102,single,Greedy,Synthetic Drink 135,75.44,0.003153,1
+1,102,single,Hill Climbing,Synthetic Drink 135,75.44,0.014909,1
+1,102,single,Simulated Annealing,Synthetic Drink 135,75.44,0.005303,1
+1,102,single,Tabu Search,Synthetic Drink 135,75.44,0.041507,1
+1,102,single,PSO,Synthetic Drink 140,75.42,0.028997,1
+1,102,single,Bee Algorithm,Synthetic Drink 135,75.44,0.054011,1
+1,103,single,Greedy,Synthetic Drink 135,75.35,0.00409,1
+1,103,single,Hill Climbing,Synthetic Drink 135,75.35,0.013396,1
+1,103,single,Simulated Annealing,Synthetic Drink 135,75.35,0.006183,1
+1,103,single,Tabu Search,Synthetic Drink 135,75.35,0.032021,1
+1,103,single,PSO,Synthetic Drink 135,75.35,0.019762,1
+1,103,single,Bee Algorithm,Synthetic Drink 135,75.35,0.03017,1
+1,104,single,Greedy,Synthetic Drink 130,79.65,0.002,1
+1,104,single,Hill Climbing,Synthetic Drink 130,79.65,0.017225,1
+1,104,single,Simulated Annealing,Synthetic Drink 130,79.65,0.002213,1
+1,104,single,Tabu Search,Synthetic Drink 130,79.65,0.042178,1
+1,104,single,PSO,Synthetic Drink 130,79.65,0.022521,1
+1,104,single,Bee Algorithm,Synthetic Drink 130,79.65,0.042736,1
+1,105,single,Greedy,Synthetic Drink 152,76.51,0.004143,1
+1,105,single,Hill Climbing,Synthetic Drink 152,76.51,0.009498,1
+1,105,single,Simulated Annealing,Synthetic Drink 152,76.51,0.00217,1
+1,105,single,Tabu Search,Synthetic Coffee 157,76.51,0.01727,1
+1,105,single,PSO,Synthetic Coffee 157,76.51,0.019199,1
+1,105,single,Bee Algorithm,Synthetic Coffee 157,76.51,0.018665,1
+1,106,single,Greedy,Synthetic Drink 127,80.43,0.000971,1
+1,106,single,Hill Climbing,Synthetic Drink 127,80.43,0.005999,1
+1,106,single,Simulated Annealing,Synthetic Drink 127,80.43,0.002001,1
+1,106,single,Tabu Search,Synthetic Drink 127,80.43,0.017967,1
+1,106,single,PSO,Synthetic Coffee 113,78.75,0.011032,1
+1,106,single,Bee Algorithm,Synthetic Drink 127,80.43,0.018,1
+1,107,single,Greedy,Synthetic Coffee 157,81.53,0.002966,1
+1,107,single,Hill Climbing,Synthetic Coffee 157,81.53,0.010999,1
+1,107,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.004001,1
+1,107,single,Tabu Search,Synthetic Coffee 157,81.53,0.030769,1
+1,107,single,PSO,Synthetic Coffee 154,80.19,0.03105,1
+1,107,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.039986,1
+1,108,single,Greedy,Synthetic Drink 122,71.39,0.00501,1
+1,108,single,Hill Climbing,Synthetic Drink 122,71.39,0.028019,1
+1,108,single,Simulated Annealing,Synthetic Drink 122,71.39,0.004089,1
+1,108,single,Tabu Search,Synthetic Drink 130,71.39,0.039671,1
+1,108,single,PSO,Synthetic Drink 122,71.39,0.017477,1
+1,108,single,Bee Algorithm,Synthetic Drink 122,71.39,0.035829,1
+1,109,single,Greedy,Synthetic Coffee 157,75.76,0.004246,1
+1,109,single,Hill Climbing,Synthetic Coffee 157,75.76,0.020975,1
+1,109,single,Simulated Annealing,Synthetic Coffee 155,73.67,0.004997,1
+1,109,single,Tabu Search,Synthetic Coffee 157,75.76,0.071562,1
+1,109,single,PSO,Synthetic Coffee 154,74.49,0.034961,1
+1,109,single,Bee Algorithm,Synthetic Coffee 157,75.76,0.039344,1
+1,110,single,Greedy,Synthetic Coffee 155,81.84,0.002,1
+1,110,single,Hill Climbing,Synthetic Coffee 155,81.84,0.006999,1
+1,110,single,Simulated Annealing,Synthetic Drink 130,73.04,0.002001,1
+1,110,single,Tabu Search,Synthetic Coffee 155,81.84,0.024584,1
+1,110,single,PSO,Synthetic Coffee 155,81.84,0.026088,1
+1,110,single,Bee Algorithm,Synthetic Coffee 155,81.84,0.050389,1
+1,111,single,Greedy,Synthetic Coffee 120,86.35,0.004674,1
+1,111,single,Hill Climbing,Synthetic Coffee 120,86.35,0.015774,1
+1,111,single,Simulated Annealing,Synthetic Coffee 120,86.35,0.003071,1
+1,111,single,Tabu Search,Synthetic Coffee 120,86.35,0.047552,1
+1,111,single,PSO,Synthetic Coffee 120,86.35,0.027012,1
+1,111,single,Bee Algorithm,Synthetic Coffee 120,86.35,0.037968,1
+1,112,single,Greedy,Synthetic Drink 152,81.88,0.000972,1
+1,112,single,Hill Climbing,Synthetic Drink 152,81.88,0.00415,1
+1,112,single,Simulated Annealing,Synthetic Drink 130,80.75,0.001001,1
+1,112,single,Tabu Search,Synthetic Drink 152,81.88,0.01277,1
+1,112,single,PSO,Synthetic Drink 152,81.88,0.008531,1
+1,112,single,Bee Algorithm,Synthetic Drink 152,81.88,0.018515,1
+1,113,single,Greedy,Synthetic Drink 122,71.44,0.002437,1
+1,113,single,Hill Climbing,Synthetic Drink 143,71.44,0.014084,1
+1,113,single,Simulated Annealing,Synthetic Drink 122,71.44,0.003546,1
+1,113,single,Tabu Search,Synthetic Drink 143,71.44,0.047415,1
+1,113,single,PSO,Synthetic Drink 122,71.44,0.030866,1
+1,113,single,Bee Algorithm,Synthetic Drink 130,71.44,0.050318,1
+1,114,single,Greedy,Synthetic Drink 152,81.88,0.0021,1
+1,114,single,Hill Climbing,Synthetic Drink 152,81.88,0.014332,1
+1,114,single,Simulated Annealing,Synthetic Drink 152,81.88,0.004002,1
+1,114,single,Tabu Search,Synthetic Drink 152,81.88,0.028566,1
+1,114,single,PSO,Synthetic Drink 152,81.88,0.01939,1
+1,114,single,Bee Algorithm,Synthetic Drink 152,81.88,0.021524,1
+1,115,single,Greedy,Synthetic Coffee 157,88.85,0.000999,1
+1,115,single,Hill Climbing,Synthetic Coffee 157,88.85,0.007808,1
+1,115,single,Simulated Annealing,Synthetic Coffee 157,88.85,0.001023,1
+1,115,single,Tabu Search,Synthetic Coffee 157,88.85,0.038084,1
+1,115,single,PSO,Synthetic Coffee 154,87.58,0.018163,1
+1,115,single,Bee Algorithm,Synthetic Coffee 157,88.85,0.022513,1
+1,116,single,Greedy,Synthetic Coffee 157,81.53,0.002,1
+1,116,single,Hill Climbing,Synthetic Coffee 157,81.53,0.009001,1
+1,116,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.001999,1
+1,116,single,Tabu Search,Synthetic Coffee 157,81.53,0.016009,1
+1,116,single,PSO,Synthetic Coffee 157,81.53,0.009992,1
+1,116,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.033792,1
+1,117,single,Greedy,Synthetic Drink 152,76.51,0.00422,1
+1,117,single,Hill Climbing,Synthetic Drink 152,76.51,0.02762,1
+1,117,single,Simulated Annealing,Synthetic Drink 143,75.38,0.005221,1
+1,117,single,Tabu Search,Synthetic Drink 152,76.51,0.051836,1
+1,117,single,PSO,Synthetic Drink 152,76.51,0.029032,1
+1,117,single,Bee Algorithm,Synthetic Drink 152,76.51,0.037042,1
+1,118,single,Greedy,Synthetic Coffee 120,77.1,0.004002,1
+1,118,single,Hill Climbing,Synthetic Coffee 120,77.1,0.013267,1
+1,118,single,Simulated Annealing,Synthetic Drink 152,70.06,0.003082,1
+1,118,single,Tabu Search,Synthetic Coffee 120,77.1,0.031254,1
+1,118,single,PSO,Synthetic Drink 122,70.62,0.012999,1
+1,118,single,Bee Algorithm,Synthetic Coffee 120,77.1,0.019099,1
+1,119,single,Greedy,Synthetic Drink 144,86.21,0.001163,1
+1,119,single,Hill Climbing,Synthetic Drink 144,86.21,0.006461,1
+1,119,single,Simulated Annealing,Synthetic Drink 144,86.21,0.001004,1
+1,119,single,Tabu Search,Synthetic Drink 144,86.21,0.016726,1
+1,119,single,PSO,Synthetic Drink 144,86.21,0.013306,1
+1,119,single,Bee Algorithm,Synthetic Drink 144,86.21,0.02047,1
+1,120,single,Greedy,Synthetic Coffee 120,75.84,0.0,1
+1,120,single,Hill Climbing,Synthetic Coffee 120,75.84,0.005519,1
+1,120,single,Simulated Annealing,Synthetic Coffee 157,75.84,0.001163,1
+1,120,single,Tabu Search,Synthetic Coffee 157,75.84,0.019458,1
+1,120,single,PSO,Synthetic Coffee 157,75.84,0.025141,1
+1,120,single,Bee Algorithm,Synthetic Coffee 120,75.84,0.040688,1
+1,121,single,Greedy,Synthetic Coffee 120,72.77,0.003998,1
+1,121,single,Hill Climbing,Synthetic Coffee 120,72.77,0.02001,1
+1,121,single,Simulated Annealing,Synthetic Coffee 120,72.77,0.003152,1
+1,121,single,Tabu Search,Synthetic Coffee 120,72.77,0.047363,1
+1,121,single,PSO,Synthetic Coffee 120,72.77,0.02499,1
+1,121,single,Bee Algorithm,Synthetic Coffee 120,72.77,0.039124,1
+1,122,single,Greedy,Synthetic Coffee 157,81.53,0.003085,1
+1,122,single,Hill Climbing,Synthetic Coffee 157,81.53,0.013,1
+1,122,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.003999,1
+1,122,single,Tabu Search,Synthetic Coffee 157,81.53,0.028388,1
+1,122,single,PSO,Synthetic Coffee 157,81.53,0.02038,1
+1,122,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.038975,1
+1,123,single,Greedy,Synthetic Coffee 157,81.32,0.002,1
+1,123,single,Hill Climbing,Synthetic Coffee 157,81.32,0.014857,1
+1,123,single,Simulated Annealing,Synthetic Coffee 157,81.32,0.004192,1
+1,123,single,Tabu Search,Synthetic Coffee 157,81.32,0.032179,1
+1,123,single,PSO,Synthetic Coffee 157,81.32,0.02366,1
+1,123,single,Bee Algorithm,Synthetic Coffee 157,81.32,0.026444,1
+1,124,single,Greedy,Synthetic Coffee 157,75.94,0.005386,1
+1,124,single,Hill Climbing,Synthetic Coffee 157,75.94,0.025403,1
+1,124,single,Simulated Annealing,Synthetic Coffee 154,74.65,0.005195,1
+1,124,single,Tabu Search,Synthetic Coffee 157,75.94,0.061561,1
+1,124,single,PSO,Synthetic Coffee 155,73.81,0.033979,1
+1,124,single,Bee Algorithm,Synthetic Coffee 157,75.94,0.050026,1
+1,125,single,Greedy,Synthetic Drink 144,78.61,0.003111,1
+1,125,single,Hill Climbing,Synthetic Drink 144,78.61,0.013766,1
+1,125,single,Simulated Annealing,Synthetic Drink 144,78.61,0.003092,1
+1,125,single,Tabu Search,Synthetic Drink 144,78.61,0.024102,1
+1,125,single,PSO,Synthetic Drink 144,78.61,0.014798,1
+1,125,single,Bee Algorithm,Synthetic Drink 144,78.61,0.043509,1
+1,126,single,Greedy,Synthetic Drink 122,84.02,0.00549,1
+1,126,single,Hill Climbing,Synthetic Drink 122,84.02,0.026743,1
+1,126,single,Simulated Annealing,Synthetic Drink 122,84.02,0.004441,1
+1,126,single,Tabu Search,Synthetic Drink 122,84.02,0.058615,1
+1,126,single,PSO,Synthetic Drink 130,84.02,0.03122,1
+1,126,single,Bee Algorithm,Synthetic Drink 130,84.02,0.046236,1
+1,127,single,Greedy,Synthetic Coffee 157,88.85,0.004078,1
+1,127,single,Hill Climbing,Synthetic Coffee 157,88.85,0.013471,1
+1,127,single,Simulated Annealing,Synthetic Coffee 157,88.85,0.003121,1
+1,127,single,Tabu Search,Synthetic Coffee 157,88.85,0.035259,1
+1,127,single,PSO,Synthetic Coffee 157,88.85,0.020998,1
+1,127,single,Bee Algorithm,Synthetic Coffee 157,88.85,0.037489,1
+1,128,single,Greedy,Synthetic Coffee 157,75.76,0.003141,1
+1,128,single,Hill Climbing,Synthetic Coffee 157,75.76,0.017397,1
+1,128,single,Simulated Annealing,Synthetic Coffee 157,75.76,0.004997,1
+1,128,single,Tabu Search,Synthetic Coffee 157,75.76,0.041002,1
+1,128,single,PSO,Synthetic Coffee 157,75.76,0.032351,1
+1,128,single,Bee Algorithm,Synthetic Coffee 157,75.76,0.05268,1
+1,129,single,Greedy,Synthetic Coffee 120,76.85,0.003983,1
+1,129,single,Hill Climbing,Synthetic Coffee 120,76.85,0.012,1
+1,129,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.002998,1
+1,129,single,Tabu Search,Synthetic Drink 152,76.85,0.030003,1
+1,129,single,PSO,Synthetic Drink 152,76.85,0.015062,1
+1,129,single,Bee Algorithm,Synthetic Drink 152,76.85,0.035,1
+1,130,single,Greedy,Synthetic Drink 152,75.84,0.004001,1
+1,130,single,Hill Climbing,Synthetic Drink 152,75.84,0.013473,1
+1,130,single,Simulated Annealing,Synthetic Drink 152,75.84,0.004102,1
+1,130,single,Tabu Search,Synthetic Coffee 157,75.84,0.034945,1
+1,130,single,PSO,Synthetic Coffee 157,75.84,0.023537,1
+1,130,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.036966,1
+1,131,single,Greedy,Synthetic Coffee 155,77.02,0.004141,1
+1,131,single,Hill Climbing,Synthetic Coffee 155,77.02,0.023468,1
+1,131,single,Simulated Annealing,Synthetic Coffee 155,77.02,0.004164,1
+1,131,single,Tabu Search,Synthetic Coffee 155,77.02,0.050972,1
+1,131,single,PSO,Synthetic Coffee 155,77.02,0.01793,1
+1,131,single,Bee Algorithm,Synthetic Coffee 155,77.02,0.045556,1
+1,132,single,Greedy,Synthetic Coffee 157,81.53,0.003061,1
+1,132,single,Hill Climbing,Synthetic Coffee 157,81.53,0.011622,1
+1,132,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.003081,1
+1,132,single,Tabu Search,Synthetic Coffee 157,81.53,0.032882,1
+1,132,single,PSO,Synthetic Coffee 157,81.53,0.022,1
+1,132,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.033407,1
+1,133,single,Greedy,Synthetic Coffee 157,79.51,0.001997,1
+1,133,single,Hill Climbing,Synthetic Coffee 157,79.51,0.020278,1
+1,133,single,Simulated Annealing,Synthetic Coffee 131,75.66,0.003039,1
+1,133,single,Tabu Search,Synthetic Coffee 157,79.51,0.043417,1
+1,133,single,PSO,Synthetic Coffee 157,79.51,0.0207,1
+1,133,single,Bee Algorithm,Synthetic Coffee 157,79.51,0.04805,1
+1,134,single,Greedy,Synthetic Drink 135,77.7,0.003121,1
+1,134,single,Hill Climbing,Synthetic Drink 135,77.7,0.013004,1
+1,134,single,Simulated Annealing,Synthetic Drink 135,77.7,0.003997,1
+1,134,single,Tabu Search,Synthetic Drink 135,77.7,0.036888,1
+1,134,single,PSO,Synthetic Drink 135,77.7,0.026697,1
+1,134,single,Bee Algorithm,Synthetic Drink 135,77.7,0.045639,1
+1,135,single,Greedy,Synthetic Coffee 155,77.6,0.00323,1
+1,135,single,Hill Climbing,Synthetic Coffee 155,77.6,0.011404,1
+1,135,single,Simulated Annealing,Synthetic Coffee 155,77.6,0.001996,1
+1,135,single,Tabu Search,Synthetic Coffee 155,77.6,0.022664,1
+1,135,single,PSO,Synthetic Coffee 155,77.6,0.021029,1
+1,135,single,Bee Algorithm,Synthetic Coffee 155,77.6,0.034547,1
+1,136,single,Greedy,Synthetic Coffee 157,81.88,0.003276,1
+1,136,single,Hill Climbing,Synthetic Coffee 157,81.88,0.011357,1
+1,136,single,Simulated Annealing,Synthetic Coffee 157,81.88,0.002093,1
+1,136,single,Tabu Search,Synthetic Coffee 157,81.88,0.041169,1
+1,136,single,PSO,Synthetic Coffee 157,81.88,0.028143,1
+1,136,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.03996,1
+1,137,single,Greedy,Synthetic Coffee 120,90.88,0.004847,1
+1,137,single,Hill Climbing,Synthetic Coffee 120,90.88,0.028378,1
+1,137,single,Simulated Annealing,Synthetic Coffee 120,90.88,0.003166,1
+1,137,single,Tabu Search,Synthetic Coffee 120,90.88,0.059781,1
+1,137,single,PSO,Synthetic Drink 130,89.81,0.02251,1
+1,137,single,Bee Algorithm,Synthetic Coffee 120,90.88,0.039888,1
+1,138,single,Greedy,Synthetic Coffee 120,76.46,0.002061,1
+1,138,single,Hill Climbing,Synthetic Coffee 120,76.46,0.013878,1
+1,138,single,Simulated Annealing,Synthetic Coffee 120,76.46,0.002999,1
+1,138,single,Tabu Search,Synthetic Coffee 120,76.46,0.021299,1
+1,138,single,PSO,Synthetic Coffee 120,76.46,0.015363,1
+1,138,single,Bee Algorithm,Synthetic Coffee 120,76.46,0.039599,1
+1,139,single,Greedy,Synthetic Coffee 120,76.2,0.003155,1
+1,139,single,Hill Climbing,Synthetic Coffee 120,76.2,0.018874,1
+1,139,single,Simulated Annealing,Synthetic Coffee 120,76.2,0.003092,1
+1,139,single,Tabu Search,Synthetic Coffee 120,76.2,0.047279,1
+1,139,single,PSO,Synthetic Coffee 120,76.2,0.024035,1
+1,139,single,Bee Algorithm,Synthetic Coffee 120,76.2,0.041474,1
+1,140,single,Greedy,Synthetic Drink 130,73.31,0.003003,1
+1,140,single,Hill Climbing,Synthetic Drink 130,73.31,0.020943,1
+1,140,single,Simulated Annealing,Synthetic Drink 130,73.31,0.003022,1
+1,140,single,Tabu Search,Synthetic Drink 130,73.31,0.037961,1
+1,140,single,PSO,Synthetic Drink 130,73.31,0.034047,1
+1,140,single,Bee Algorithm,Synthetic Drink 130,73.31,0.037885,1
+1,141,single,Greedy,Synthetic Coffee 154,74.49,0.003295,1
+1,141,single,Hill Climbing,Synthetic Coffee 154,74.49,0.01253,1
+1,141,single,Simulated Annealing,Synthetic Coffee 155,73.67,0.004629,1
+1,141,single,Tabu Search,Synthetic Coffee 154,74.49,0.030967,1
+1,141,single,PSO,Synthetic Coffee 154,74.49,0.025058,1
+1,141,single,Bee Algorithm,Synthetic Coffee 154,74.49,0.035578,1
+1,142,single,Greedy,Synthetic Coffee 155,76.37,0.003175,1
+1,142,single,Hill Climbing,Synthetic Coffee 155,76.37,0.01242,1
+1,142,single,Simulated Annealing,Synthetic Coffee 155,76.37,0.002078,1
+1,142,single,Tabu Search,Synthetic Coffee 155,76.37,0.033074,1
+1,142,single,PSO,Synthetic Drink 143,73.03,0.015308,1
+1,142,single,Bee Algorithm,Synthetic Coffee 155,76.37,0.021001,1
+1,143,single,Greedy,Synthetic Coffee 120,81.67,0.001,1
+1,143,single,Hill Climbing,Synthetic Coffee 120,81.67,0.009459,1
+1,143,single,Simulated Annealing,Synthetic Coffee 116,79.14,0.000991,1
+1,143,single,Tabu Search,Synthetic Coffee 133,81.67,0.022707,1
+1,143,single,PSO,Synthetic Coffee 120,81.67,0.013346,1
+1,143,single,Bee Algorithm,Synthetic Coffee 133,81.67,0.017048,1
+1,144,single,Greedy,Synthetic Coffee 157,81.53,0.001999,1
+1,144,single,Hill Climbing,Synthetic Coffee 157,81.53,0.010336,1
+1,144,single,Simulated Annealing,Synthetic Coffee 154,80.19,0.002063,1
+1,144,single,Tabu Search,Synthetic Coffee 157,81.53,0.021661,1
+1,144,single,PSO,Synthetic Coffee 157,81.53,0.014175,1
+1,144,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.019473,1
+1,145,single,Greedy,Synthetic Coffee 120,76.85,0.001003,1
+1,145,single,Hill Climbing,Synthetic Coffee 120,76.85,0.007125,1
+1,145,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.002107,1
+1,145,single,Tabu Search,Synthetic Drink 152,76.85,0.034073,1
+1,145,single,PSO,Synthetic Drink 152,76.85,0.020741,1
+1,145,single,Bee Algorithm,Synthetic Drink 152,76.85,0.033622,1
+1,146,single,Greedy,Synthetic Drink 144,79.02,0.00297,1
+1,146,single,Hill Climbing,Synthetic Drink 144,79.02,0.011035,1
+1,146,single,Simulated Annealing,Synthetic Drink 144,79.02,0.002998,1
+1,146,single,Tabu Search,Synthetic Drink 144,79.02,0.026578,1
+1,146,single,PSO,Synthetic Drink 144,79.02,0.013685,1
+1,146,single,Bee Algorithm,Synthetic Drink 144,79.02,0.022903,1
+1,147,single,Greedy,Synthetic Coffee 120,75.84,0.001001,1
+1,147,single,Hill Climbing,Synthetic Coffee 120,75.84,0.006995,1
+1,147,single,Simulated Annealing,Synthetic Coffee 120,75.84,0.001013,1
+1,147,single,Tabu Search,Synthetic Coffee 120,75.84,0.016306,1
+1,147,single,PSO,Synthetic Drink 152,75.84,0.010185,1
+1,147,single,Bee Algorithm,Synthetic Coffee 120,75.84,0.022053,1
+1,148,single,Greedy,Synthetic Coffee 157,81.53,0.000998,1
+1,148,single,Hill Climbing,Synthetic Coffee 157,81.53,0.004003,1
+1,148,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.001552,1
+1,148,single,Tabu Search,Synthetic Coffee 157,81.53,0.014042,1
+1,148,single,PSO,Synthetic Coffee 157,81.53,0.01127,1
+1,148,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.023876,1
+1,149,single,Greedy,Synthetic Drink 130,76.31,0.00222,1
+1,149,single,Hill Climbing,Synthetic Drink 130,76.31,0.013724,1
+1,149,single,Simulated Annealing,Synthetic Drink 130,76.31,0.002371,1
+1,149,single,Tabu Search,Synthetic Drink 130,76.31,0.018983,1
+1,149,single,PSO,Synthetic Drink 130,76.31,0.013052,1
+1,149,single,Bee Algorithm,Synthetic Drink 130,76.31,0.020615,1
+1,150,single,Greedy,Synthetic Drink 130,79.87,0.002021,1
+1,150,single,Hill Climbing,Synthetic Drink 130,79.87,0.010138,1
+1,150,single,Simulated Annealing,Synthetic Drink 149,78.28,0.002,1
+1,150,single,Tabu Search,Synthetic Drink 130,79.87,0.02654,1
+1,150,single,PSO,Synthetic Drink 130,79.87,0.024203,1
+1,150,single,Bee Algorithm,Synthetic Drink 130,79.87,0.044353,1
+1,151,single,Greedy,Synthetic Drink 122,73.88,0.002964,1
+1,151,single,Hill Climbing,Synthetic Drink 122,73.88,0.01788,1
+1,151,single,Simulated Annealing,Synthetic Drink 130,73.88,0.002327,1
+1,151,single,Tabu Search,Synthetic Drink 143,73.88,0.030297,1
+1,151,single,PSO,Synthetic Drink 122,73.88,0.024127,1
+1,151,single,Bee Algorithm,Synthetic Drink 143,73.88,0.037764,1
+1,152,single,Greedy,Synthetic Coffee 133,79.09,0.002996,1
+1,152,single,Hill Climbing,Synthetic Coffee 133,79.09,0.017106,1
+1,152,single,Simulated Annealing,Synthetic Coffee 133,79.09,0.003224,1
+1,152,single,Tabu Search,Synthetic Coffee 133,79.09,0.050014,1
+1,152,single,PSO,Synthetic Drink 130,74.21,0.021181,1
+1,152,single,Bee Algorithm,Synthetic Coffee 133,79.09,0.038017,1
+1,153,single,Greedy,Synthetic Drink 130,76.31,0.001993,1
+1,153,single,Hill Climbing,Synthetic Drink 130,76.31,0.01127,1
+1,153,single,Simulated Annealing,Synthetic Drink 130,76.31,0.004101,1
+1,153,single,Tabu Search,Synthetic Drink 130,76.31,0.025055,1
+1,153,single,PSO,Synthetic Drink 130,76.31,0.014982,1
+1,153,single,Bee Algorithm,Synthetic Drink 130,76.31,0.037922,1
+1,154,single,Greedy,Synthetic Drink 127,80.75,0.002972,1
+1,154,single,Hill Climbing,Synthetic Drink 127,80.75,0.011886,1
+1,154,single,Simulated Annealing,Synthetic Drink 152,76.51,0.001996,1
+1,154,single,Tabu Search,Synthetic Drink 127,80.75,0.028882,1
+1,154,single,PSO,Synthetic Drink 127,80.75,0.016191,1
+1,154,single,Bee Algorithm,Synthetic Drink 127,80.75,0.032393,1
+1,155,single,Greedy,Synthetic Drink 152,76.51,0.002,1
+1,155,single,Hill Climbing,Synthetic Drink 152,76.51,0.007279,1
+1,155,single,Simulated Annealing,Synthetic Drink 127,75.38,0.002153,1
+1,155,single,Tabu Search,Synthetic Drink 152,76.51,0.016978,1
+1,155,single,PSO,Synthetic Drink 160,75.38,0.010154,1
+1,155,single,Bee Algorithm,Synthetic Drink 152,76.51,0.019196,1
+1,156,single,Greedy,Synthetic Drink 127,80.75,0.002541,1
+1,156,single,Hill Climbing,Synthetic Drink 127,80.75,0.012606,1
+1,156,single,Simulated Annealing,Synthetic Drink 127,80.75,0.003251,1
+1,156,single,Tabu Search,Synthetic Drink 127,80.75,0.027453,1
+1,156,single,PSO,Synthetic Drink 127,80.75,0.020261,1
+1,156,single,Bee Algorithm,Synthetic Drink 127,80.75,0.030547,1
+1,157,single,Greedy,Synthetic Coffee 155,75.42,0.002228,1
+1,157,single,Hill Climbing,Synthetic Coffee 155,75.42,0.012022,1
+1,157,single,Simulated Annealing,Synthetic Drink 143,73.31,0.003112,1
+1,157,single,Tabu Search,Synthetic Coffee 155,75.42,0.048105,1
+1,157,single,PSO,Synthetic Coffee 155,75.42,0.024603,1
+1,157,single,Bee Algorithm,Synthetic Coffee 155,75.42,0.038765,1
+1,158,single,Greedy,Synthetic Drink 152,75.84,0.002228,1
+1,158,single,Hill Climbing,Synthetic Drink 152,75.84,0.014228,1
+1,158,single,Simulated Annealing,Synthetic Drink 152,75.84,0.003089,1
+1,158,single,Tabu Search,Synthetic Drink 152,75.84,0.039922,1
+1,158,single,PSO,Synthetic Drink 152,75.84,0.015244,1
+1,158,single,Bee Algorithm,Synthetic Drink 152,75.84,0.028533,1
+1,159,single,Greedy,Synthetic Coffee 157,79.18,0.002041,1
+1,159,single,Hill Climbing,Synthetic Coffee 157,79.18,0.011989,1
+1,159,single,Simulated Annealing,Synthetic Coffee 157,79.18,0.004011,1
+1,159,single,Tabu Search,Synthetic Coffee 157,79.18,0.020127,1
+1,159,single,PSO,Synthetic Coffee 157,79.18,0.01496,1
+1,159,single,Bee Algorithm,Synthetic Coffee 157,79.18,0.023263,1
+1,160,single,Greedy,Synthetic Drink 152,81.36,0.000999,1
+1,160,single,Hill Climbing,Synthetic Drink 152,81.36,0.005999,1
+1,160,single,Simulated Annealing,Synthetic Drink 130,80.28,0.001,1
+1,160,single,Tabu Search,Synthetic Drink 152,81.36,0.016792,1
+1,160,single,PSO,Synthetic Coffee 157,81.36,0.015134,1
+1,160,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.029539,1
+1,161,single,Greedy,Synthetic Drink 152,81.36,0.001002,1
+1,161,single,Hill Climbing,Synthetic Drink 152,81.36,0.010555,1
+1,161,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.001991,1
+1,161,single,Tabu Search,Synthetic Drink 152,81.36,0.015236,1
+1,161,single,PSO,Synthetic Drink 152,81.36,0.012,1
+1,161,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.019562,1
+1,162,single,Greedy,Synthetic Drink 122,84.84,0.002308,1
+1,162,single,Hill Climbing,Synthetic Drink 122,84.84,0.008551,1
+1,162,single,Simulated Annealing,Synthetic Drink 122,84.84,0.002159,1
+1,162,single,Tabu Search,Synthetic Drink 143,84.84,0.034656,1
+1,162,single,PSO,Synthetic Coffee 136,84.84,0.024187,1
+1,162,single,Bee Algorithm,Synthetic Coffee 136,84.84,0.032207,1
+1,163,single,Greedy,Synthetic Coffee 157,75.76,0.003002,1
+1,163,single,Hill Climbing,Synthetic Coffee 157,75.76,0.017177,1
+1,163,single,Simulated Annealing,Synthetic Coffee 157,75.76,0.003001,1
+1,163,single,Tabu Search,Synthetic Coffee 157,75.76,0.035293,1
+1,163,single,PSO,Synthetic Coffee 157,75.76,0.024001,1
+1,163,single,Bee Algorithm,Synthetic Coffee 157,75.76,0.041196,1
+1,164,single,Greedy,Synthetic Drink 122,75.43,0.002965,1
+1,164,single,Hill Climbing,Synthetic Drink 122,75.43,0.015637,1
+1,164,single,Simulated Annealing,Synthetic Drink 143,75.43,0.00296,1
+1,164,single,Tabu Search,Synthetic Drink 147,75.43,0.030033,1
+1,164,single,PSO,Synthetic Drink 147,75.43,0.011965,1
+1,164,single,Bee Algorithm,Synthetic Drink 143,75.43,0.019384,1
+1,165,single,Greedy,Synthetic Drink 127,80.53,0.002001,1
+1,165,single,Hill Climbing,Synthetic Drink 127,80.53,0.009234,1
+1,165,single,Simulated Annealing,Synthetic Drink 127,80.53,0.001226,1
+1,165,single,Tabu Search,Synthetic Drink 127,80.53,0.022704,1
+1,165,single,PSO,Synthetic Drink 127,80.53,0.020369,1
+1,165,single,Bee Algorithm,Synthetic Drink 127,80.53,0.029266,1
+1,166,single,Greedy,Synthetic Coffee 157,88.85,0.002965,1
+1,166,single,Hill Climbing,Synthetic Coffee 157,88.85,0.011985,1
+1,166,single,Simulated Annealing,Synthetic Coffee 154,87.58,0.0062,1
+1,166,single,Tabu Search,Synthetic Coffee 157,88.85,0.025063,1
+1,166,single,PSO,Synthetic Coffee 154,87.58,0.021974,1
+1,166,single,Bee Algorithm,Synthetic Coffee 157,88.85,0.040956,1
+1,167,single,Greedy,Synthetic Coffee 133,88.73,0.005105,1
+1,167,single,Hill Climbing,Synthetic Coffee 133,88.73,0.02368,1
+1,167,single,Simulated Annealing,Synthetic Coffee 133,88.73,0.003,1
+1,167,single,Tabu Search,Synthetic Coffee 133,88.73,0.041292,1
+1,167,single,PSO,Synthetic Coffee 133,88.73,0.024007,1
+1,167,single,Bee Algorithm,Synthetic Coffee 133,88.73,0.033047,1
+1,168,single,Greedy,Synthetic Coffee 157,81.53,0.002999,1
+1,168,single,Hill Climbing,Synthetic Coffee 157,81.53,0.008571,1
+1,168,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.004,1
+1,168,single,Tabu Search,Synthetic Coffee 157,81.53,0.026451,1
+1,168,single,PSO,Synthetic Coffee 157,81.53,0.017102,1
+1,168,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.0286,1
+1,169,single,Greedy,Synthetic Coffee 120,76.51,0.001017,1
+1,169,single,Hill Climbing,Synthetic Coffee 120,76.51,0.00601,1
+1,169,single,Simulated Annealing,Synthetic Coffee 157,76.51,0.003001,1
+1,169,single,Tabu Search,Synthetic Coffee 157,76.51,0.02409,1
+1,169,single,PSO,Synthetic Coffee 157,76.51,0.02123,1
+1,169,single,Bee Algorithm,Synthetic Coffee 120,76.51,0.029034,1
+1,170,single,Greedy,Synthetic Drink 152,76.85,0.001,1
+1,170,single,Hill Climbing,Synthetic Drink 152,76.85,0.005966,1
+1,170,single,Simulated Annealing,Synthetic Drink 152,76.85,0.003002,1
+1,170,single,Tabu Search,Synthetic Drink 152,76.85,0.017071,1
+1,170,single,PSO,Synthetic Drink 152,76.85,0.015606,1
+1,170,single,Bee Algorithm,Synthetic Drink 152,76.85,0.020696,1
+1,171,single,Greedy,Synthetic Coffee 157,81.53,0.002206,1
+1,171,single,Hill Climbing,Synthetic Coffee 157,81.53,0.006228,1
+1,171,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.004001,1
+1,171,single,Tabu Search,Synthetic Coffee 157,81.53,0.019524,1
+1,171,single,PSO,Synthetic Coffee 157,81.53,0.01716,1
+1,171,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.029327,1
+1,172,single,Greedy,Synthetic Coffee 157,81.88,0.00204,1
+1,172,single,Hill Climbing,Synthetic Coffee 157,81.88,0.009618,1
+1,172,single,Simulated Annealing,Synthetic Coffee 157,81.88,0.005008,1
+1,172,single,Tabu Search,Synthetic Coffee 157,81.88,0.020396,1
+1,172,single,PSO,Synthetic Coffee 157,81.88,0.017725,1
+1,172,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.022567,1
+1,173,single,Greedy,Synthetic Coffee 155,75.08,0.003147,1
+1,173,single,Hill Climbing,Synthetic Coffee 155,75.08,0.015108,1
+1,173,single,Simulated Annealing,Synthetic Drink 140,74.17,0.004009,1
+1,173,single,Tabu Search,Synthetic Coffee 155,75.08,0.026038,1
+1,173,single,PSO,Synthetic Coffee 155,75.08,0.019004,1
+1,173,single,Bee Algorithm,Synthetic Coffee 155,75.08,0.030122,1
+1,174,single,Greedy,Synthetic Coffee 120,81.85,0.002,1
+1,174,single,Hill Climbing,Synthetic Coffee 120,81.85,0.011059,1
+1,174,single,Simulated Annealing,Synthetic Coffee 133,76.58,0.000999,1
+1,174,single,Tabu Search,Synthetic Coffee 120,81.85,0.035589,1
+1,174,single,PSO,Synthetic Coffee 120,81.85,0.019963,1
+1,174,single,Bee Algorithm,Synthetic Coffee 120,81.85,0.031555,1
+1,175,single,Greedy,Synthetic Coffee 120,72.2,0.00299,1
+1,175,single,Hill Climbing,Synthetic Coffee 120,72.2,0.017816,1
+1,175,single,Simulated Annealing,Synthetic Drink 122,71.12,0.004529,1
+1,175,single,Tabu Search,Synthetic Coffee 120,72.2,0.050542,1
+1,175,single,PSO,Synthetic Coffee 120,72.2,0.021566,1
+1,175,single,Bee Algorithm,Synthetic Coffee 120,72.2,0.027767,1
+1,176,single,Greedy,Synthetic Drink 122,84.68,0.002271,1
+1,176,single,Hill Climbing,Synthetic Drink 122,84.68,0.007693,1
+1,176,single,Simulated Annealing,Synthetic Drink 143,84.68,0.00215,1
+1,176,single,Tabu Search,Synthetic Drink 122,84.68,0.031911,1
+1,176,single,PSO,Synthetic Drink 143,84.68,0.024131,1
+1,176,single,Bee Algorithm,Synthetic Drink 143,84.68,0.028231,1
+1,177,single,Greedy,Synthetic Coffee 157,81.36,0.003002,1
+1,177,single,Hill Climbing,Synthetic Coffee 157,81.36,0.009018,1
+1,177,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.001983,1
+1,177,single,Tabu Search,Synthetic Coffee 157,81.36,0.03899,1
+1,177,single,PSO,Synthetic Coffee 157,81.36,0.029135,1
+1,177,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.023664,1
+1,178,single,Greedy,Synthetic Coffee 155,81.84,0.002104,1
+1,178,single,Hill Climbing,Synthetic Coffee 155,81.84,0.008311,1
+1,178,single,Simulated Annealing,Synthetic Coffee 155,81.84,0.002018,1
+1,178,single,Tabu Search,Synthetic Coffee 155,81.84,0.023652,1
+1,178,single,PSO,Synthetic Coffee 155,81.84,0.026002,1
+1,178,single,Bee Algorithm,Synthetic Coffee 155,81.84,0.041682,1
+1,179,single,Greedy,Synthetic Drink 144,78.78,0.00299,1
+1,179,single,Hill Climbing,Synthetic Drink 144,78.78,0.012965,1
+1,179,single,Simulated Annealing,Synthetic Drink 135,77.44,0.001,1
+1,179,single,Tabu Search,Synthetic Drink 144,78.78,0.027418,1
+1,179,single,PSO,Synthetic Drink 144,78.78,0.015464,1
+1,179,single,Bee Algorithm,Synthetic Drink 144,78.78,0.029494,1
+1,180,single,Greedy,Synthetic Coffee 157,81.36,0.002119,1
+1,180,single,Hill Climbing,Synthetic Coffee 157,81.36,0.011586,1
+1,180,single,Simulated Annealing,Synthetic Coffee 155,77.53,0.002994,1
+1,180,single,Tabu Search,Synthetic Coffee 157,81.36,0.025997,1
+1,180,single,PSO,Synthetic Coffee 157,81.36,0.019144,1
+1,180,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.034009,1
+1,181,single,Greedy,Synthetic Drink 144,78.75,0.000998,1
+1,181,single,Hill Climbing,Synthetic Drink 144,78.75,0.008602,1
+1,181,single,Simulated Annealing,Synthetic Drink 144,78.75,0.003102,1
+1,181,single,Tabu Search,Synthetic Drink 144,78.75,0.016787,1
+1,181,single,PSO,Synthetic Drink 144,78.75,0.015884,1
+1,181,single,Bee Algorithm,Synthetic Drink 144,78.75,0.032455,1
+1,182,single,Greedy,Synthetic Coffee 157,89.35,0.002001,1
+1,182,single,Hill Climbing,Synthetic Coffee 157,89.35,0.010986,1
+1,182,single,Simulated Annealing,Synthetic Coffee 157,89.35,0.003046,1
+1,182,single,Tabu Search,Synthetic Coffee 157,89.35,0.020806,1
+1,182,single,PSO,Synthetic Coffee 157,89.35,0.019626,1
+1,182,single,Bee Algorithm,Synthetic Coffee 157,89.35,0.030335,1
+1,183,single,Greedy,Synthetic Drink 152,81.53,0.003096,1
+1,183,single,Hill Climbing,Synthetic Drink 152,81.53,0.015828,1
+1,183,single,Simulated Annealing,Synthetic Drink 152,81.53,0.00299,1
+1,183,single,Tabu Search,Synthetic Drink 152,81.53,0.032596,1
+1,183,single,PSO,Synthetic Drink 152,81.53,0.012215,1
+1,183,single,Bee Algorithm,Synthetic Drink 152,81.53,0.020525,1
+1,184,single,Greedy,Synthetic Coffee 157,81.36,0.001,1
+1,184,single,Hill Climbing,Synthetic Coffee 157,81.36,0.006359,1
+1,184,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.001137,1
+1,184,single,Tabu Search,Synthetic Coffee 157,81.36,0.016152,1
+1,184,single,PSO,Synthetic Coffee 157,81.36,0.011969,1
+1,184,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.030842,1
+1,185,single,Greedy,Synthetic Coffee 154,80.19,0.001021,1
+1,185,single,Hill Climbing,Synthetic Coffee 154,80.19,0.008981,1
+1,185,single,Simulated Annealing,Synthetic Coffee 155,77.65,0.002,1
+1,185,single,Tabu Search,Synthetic Coffee 154,80.19,0.029998,1
+1,185,single,PSO,Synthetic Coffee 154,80.19,0.014036,1
+1,185,single,Bee Algorithm,Synthetic Coffee 154,80.19,0.017572,1
+1,186,single,Greedy,Synthetic Drink 152,75.84,0.001001,1
+1,186,single,Hill Climbing,Synthetic Drink 152,75.84,0.009838,1
+1,186,single,Simulated Annealing,Synthetic Drink 143,74.74,0.003518,1
+1,186,single,Tabu Search,Synthetic Drink 152,75.84,0.031904,1
+1,186,single,PSO,Synthetic Drink 152,75.84,0.015186,1
+1,186,single,Bee Algorithm,Synthetic Drink 152,75.84,0.028161,1
+1,187,single,Greedy,Synthetic Coffee 155,76.62,0.000998,1
+1,187,single,Hill Climbing,Synthetic Coffee 155,76.62,0.010596,1
+1,187,single,Simulated Annealing,Synthetic Coffee 155,76.62,0.003247,1
+1,187,single,Tabu Search,Synthetic Coffee 155,76.62,0.033935,1
+1,187,single,PSO,Synthetic Coffee 155,76.62,0.021198,1
+1,187,single,Bee Algorithm,Synthetic Coffee 155,76.62,0.035517,1
+1,188,single,Greedy,Synthetic Coffee 133,81.32,0.004006,1
+1,188,single,Hill Climbing,Synthetic Coffee 133,81.32,0.010994,1
+1,188,single,Simulated Annealing,Synthetic Coffee 133,81.32,0.000996,1
+1,188,single,Tabu Search,Synthetic Coffee 133,81.32,0.030068,1
+1,188,single,PSO,Synthetic Drink 147,80.21,0.017149,1
+1,188,single,Bee Algorithm,Synthetic Coffee 133,81.32,0.017226,1
+1,189,single,Greedy,Synthetic Coffee 157,81.67,0.002246,1
+1,189,single,Hill Climbing,Synthetic Coffee 157,81.67,0.01291,1
+1,189,single,Simulated Annealing,Synthetic Drink 127,80.53,0.001048,1
+1,189,single,Tabu Search,Synthetic Coffee 157,81.67,0.030154,1
+1,189,single,PSO,Synthetic Coffee 157,81.67,0.019038,1
+1,189,single,Bee Algorithm,Synthetic Coffee 157,81.67,0.017117,1
+1,190,single,Greedy,Synthetic Drink 130,71.7,0.002048,1
+1,190,single,Hill Climbing,Synthetic Drink 130,71.7,0.008307,1
+1,190,single,Simulated Annealing,Synthetic Drink 130,71.7,0.001,1
+1,190,single,Tabu Search,Synthetic Drink 130,71.7,0.019158,1
+1,190,single,PSO,Synthetic Drink 130,71.7,0.012049,1
+1,190,single,Bee Algorithm,Synthetic Drink 130,71.7,0.01954,1
+1,191,single,Greedy,Synthetic Coffee 120,75.52,0.002001,1
+1,191,single,Hill Climbing,Synthetic Coffee 120,75.52,0.009002,1
+1,191,single,Simulated Annealing,Synthetic Coffee 120,75.52,0.001024,1
+1,191,single,Tabu Search,Synthetic Coffee 120,75.52,0.017977,1
+1,191,single,PSO,Synthetic Coffee 120,75.52,0.01,1
+1,191,single,Bee Algorithm,Synthetic Coffee 120,75.52,0.029729,1
+1,192,single,Greedy,Synthetic Coffee 120,81.32,0.002159,1
+1,192,single,Hill Climbing,Synthetic Coffee 120,81.32,0.010501,1
+1,192,single,Simulated Annealing,Synthetic Coffee 120,81.32,0.002145,1
+1,192,single,Tabu Search,Synthetic Coffee 120,81.32,0.027985,1
+1,192,single,PSO,Synthetic Coffee 120,81.32,0.02003,1
+1,192,single,Bee Algorithm,Synthetic Coffee 120,81.32,0.028642,1
+1,193,single,Greedy,Synthetic Coffee 133,79.37,0.001109,1
+1,193,single,Hill Climbing,Synthetic Coffee 133,79.37,0.009143,1
+1,193,single,Simulated Annealing,Synthetic Coffee 133,79.37,0.001046,1
+1,193,single,Tabu Search,Synthetic Coffee 133,79.37,0.031812,1
+1,193,single,PSO,Synthetic Coffee 120,75.88,0.020622,1
+1,193,single,Bee Algorithm,Synthetic Coffee 133,79.37,0.029337,1
+1,194,single,Greedy,Synthetic Drink 144,86.21,0.001993,1
+1,194,single,Hill Climbing,Synthetic Drink 144,86.21,0.008312,1
+1,194,single,Simulated Annealing,Synthetic Drink 144,86.21,0.002001,1
+1,194,single,Tabu Search,Synthetic Drink 144,86.21,0.021051,1
+1,194,single,PSO,Synthetic Drink 144,86.21,0.013501,1
+1,194,single,Bee Algorithm,Synthetic Drink 144,86.21,0.021494,1
+1,195,single,Greedy,Synthetic Coffee 157,75.66,0.001,1
+1,195,single,Hill Climbing,Synthetic Coffee 157,75.66,0.007602,1
+1,195,single,Simulated Annealing,Synthetic Coffee 157,75.66,0.002236,1
+1,195,single,Tabu Search,Synthetic Coffee 157,75.66,0.01861,1
+1,195,single,PSO,Synthetic Coffee 157,75.66,0.013,1
+1,195,single,Bee Algorithm,Synthetic Coffee 157,75.66,0.024369,1
+1,196,single,Greedy,Synthetic Coffee 120,76.23,0.003329,1
+1,196,single,Hill Climbing,Synthetic Coffee 133,76.23,0.009086,1
+1,196,single,Simulated Annealing,Synthetic Coffee 133,76.23,0.002007,1
+1,196,single,Tabu Search,Synthetic Coffee 120,76.23,0.039082,1
+1,196,single,PSO,Synthetic Drink 152,76.23,0.015001,1
+1,196,single,Bee Algorithm,Synthetic Coffee 157,76.23,0.022346,1
+1,197,single,Greedy,Synthetic Coffee 120,76.23,0.001001,1
+1,197,single,Hill Climbing,Synthetic Coffee 120,76.23,0.005002,1
+1,197,single,Simulated Annealing,Synthetic Coffee 157,76.23,0.002006,1
+1,197,single,Tabu Search,Synthetic Coffee 157,76.23,0.014275,1
+1,197,single,PSO,Synthetic Coffee 157,76.23,0.01001,1
+1,197,single,Bee Algorithm,Synthetic Coffee 120,76.23,0.016549,1
+1,198,single,Greedy,Synthetic Coffee 142,77.23,0.000999,1
+1,198,single,Hill Climbing,Synthetic Coffee 142,77.23,0.012204,1
+1,198,single,Simulated Annealing,Synthetic Coffee 142,77.23,0.002005,1
+1,198,single,Tabu Search,Synthetic Coffee 142,77.23,0.033562,1
+1,198,single,PSO,Synthetic Coffee 113,76.68,0.011822,1
+1,198,single,Bee Algorithm,Synthetic Coffee 142,77.23,0.043446,1
+1,199,single,Greedy,Synthetic Coffee 155,82.0,0.000999,1
+1,199,single,Hill Climbing,Synthetic Coffee 155,82.0,0.00701,1
+1,199,single,Simulated Annealing,Synthetic Coffee 155,82.0,0.003027,1
+1,199,single,Tabu Search,Synthetic Coffee 155,82.0,0.018003,1
+1,199,single,PSO,Synthetic Coffee 155,82.0,0.020363,1
+1,199,single,Bee Algorithm,Synthetic Coffee 155,82.0,0.022625,1
+1,200,single,Greedy,Synthetic Drink 152,76.85,0.001194,1
+1,200,single,Hill Climbing,Synthetic Drink 152,76.85,0.009216,1
+1,200,single,Simulated Annealing,Synthetic Drink 152,76.85,0.002391,1
+1,200,single,Tabu Search,Synthetic Coffee 157,76.85,0.029314,1
+1,200,single,PSO,Synthetic Drink 152,76.85,0.020041,1
+1,200,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.033708,1
+1,201,single,Greedy,Synthetic Drink 127,80.92,0.002186,1
+1,201,single,Hill Climbing,Synthetic Drink 127,80.92,0.007478,1
+1,201,single,Simulated Annealing,Synthetic Drink 127,80.92,0.00206,1
+1,201,single,Tabu Search,Synthetic Drink 127,80.92,0.013359,1
+1,201,single,PSO,Synthetic Drink 127,80.92,0.015183,1
+1,201,single,Bee Algorithm,Synthetic Drink 127,80.92,0.018627,1
+1,202,single,Greedy,Synthetic Coffee 157,79.59,0.002469,1
+1,202,single,Hill Climbing,Synthetic Coffee 157,79.59,0.010424,1
+1,202,single,Simulated Annealing,Synthetic Coffee 155,77.46,0.003155,1
+1,202,single,Tabu Search,Synthetic Coffee 157,79.59,0.02848,1
+1,202,single,PSO,Synthetic Coffee 157,79.59,0.015343,1
+1,202,single,Bee Algorithm,Synthetic Coffee 157,79.59,0.031439,1
+1,203,single,Greedy,Synthetic Drink 144,73.12,0.001999,1
+1,203,single,Hill Climbing,Synthetic Drink 144,73.12,0.010001,1
+1,203,single,Simulated Annealing,Synthetic Drink 144,73.12,0.000999,1
+1,203,single,Tabu Search,Synthetic Drink 144,73.12,0.030278,1
+1,203,single,PSO,Synthetic Drink 144,73.12,0.024,1
+1,203,single,Bee Algorithm,Synthetic Drink 144,73.12,0.035984,1
+1,204,single,Greedy,Synthetic Coffee 120,81.01,0.005422,1
+1,204,single,Hill Climbing,Synthetic Coffee 120,81.01,0.020423,1
+1,204,single,Simulated Annealing,Synthetic Coffee 133,79.37,0.004213,1
+1,204,single,Tabu Search,Synthetic Coffee 120,81.01,0.039005,1
+1,204,single,PSO,Synthetic Drink 130,79.94,0.016034,1
+1,204,single,Bee Algorithm,Synthetic Coffee 120,81.01,0.023289,1
+1,205,single,Greedy,Synthetic Coffee 120,72.2,0.002003,1
+1,205,single,Hill Climbing,Synthetic Coffee 120,72.2,0.008356,1
+1,205,single,Simulated Annealing,Synthetic Coffee 136,71.12,0.001969,1
+1,205,single,Tabu Search,Synthetic Coffee 120,72.2,0.020289,1
+1,205,single,PSO,Synthetic Coffee 120,72.2,0.013078,1
+1,205,single,Bee Algorithm,Synthetic Coffee 120,72.2,0.036279,1
+1,206,single,Greedy,Synthetic Coffee 157,75.76,0.003372,1
+1,206,single,Hill Climbing,Synthetic Coffee 157,75.76,0.017042,1
+1,206,single,Simulated Annealing,Synthetic Coffee 157,75.76,0.00297,1
+1,206,single,Tabu Search,Synthetic Coffee 157,75.76,0.027526,1
+1,206,single,PSO,Synthetic Coffee 157,75.76,0.015038,1
+1,206,single,Bee Algorithm,Synthetic Coffee 157,75.76,0.023551,1
+1,207,single,Greedy,Synthetic Coffee 155,76.37,0.001999,1
+1,207,single,Hill Climbing,Synthetic Coffee 155,76.37,0.021176,1
+1,207,single,Simulated Annealing,Synthetic Coffee 136,73.03,0.003033,1
+1,207,single,Tabu Search,Synthetic Coffee 155,76.37,0.053339,1
+1,207,single,PSO,Synthetic Coffee 155,76.37,0.014989,1
+1,207,single,Bee Algorithm,Synthetic Coffee 155,76.37,0.026664,1
+1,208,single,Greedy,Synthetic Coffee 157,75.94,0.002247,1
+1,208,single,Hill Climbing,Synthetic Coffee 157,75.94,0.005331,1
+1,208,single,Simulated Annealing,Synthetic Coffee 155,73.81,0.002002,1
+1,208,single,Tabu Search,Synthetic Coffee 157,75.94,0.014031,1
+1,208,single,PSO,Synthetic Coffee 157,75.94,0.019481,1
+1,208,single,Bee Algorithm,Synthetic Coffee 157,75.94,0.026151,1
+1,209,single,Greedy,Synthetic Coffee 120,77.1,0.002457,1
+1,209,single,Hill Climbing,Synthetic Coffee 120,77.1,0.010872,1
+1,209,single,Simulated Annealing,Synthetic Drink 139,71.79,0.001974,1
+1,209,single,Tabu Search,Synthetic Coffee 120,77.1,0.031147,1
+1,209,single,PSO,Synthetic Coffee 120,77.1,0.012192,1
+1,209,single,Bee Algorithm,Synthetic Coffee 120,77.1,0.027943,1
+1,210,single,Greedy,Synthetic Coffee 155,75.42,0.000998,1
+1,210,single,Hill Climbing,Synthetic Coffee 155,75.42,0.007143,1
+1,210,single,Simulated Annealing,Synthetic Drink 140,74.24,0.002228,1
+1,210,single,Tabu Search,Synthetic Coffee 155,75.42,0.019625,1
+1,210,single,PSO,Synthetic Coffee 155,75.42,0.023031,1
+1,210,single,Bee Algorithm,Synthetic Coffee 155,75.42,0.035463,1
+1,211,single,Greedy,Synthetic Coffee 157,79.09,0.002001,1
+1,211,single,Hill Climbing,Synthetic Coffee 157,79.09,0.010158,1
+1,211,single,Simulated Annealing,Synthetic Drink 144,76.43,0.001998,1
+1,211,single,Tabu Search,Synthetic Coffee 157,79.09,0.025788,1
+1,211,single,PSO,Synthetic Coffee 157,79.09,0.012259,1
+1,211,single,Bee Algorithm,Synthetic Coffee 157,79.09,0.025798,1
+1,212,single,Greedy,Synthetic Coffee 120,76.23,0.003249,1
+1,212,single,Hill Climbing,Synthetic Coffee 120,76.23,0.008583,1
+1,212,single,Simulated Annealing,Synthetic Coffee 120,76.23,0.002946,1
+1,212,single,Tabu Search,Synthetic Coffee 157,76.23,0.037874,1
+1,212,single,PSO,Synthetic Drink 152,76.23,0.015203,1
+1,212,single,Bee Algorithm,Synthetic Drink 152,76.23,0.019028,1
+1,213,single,Greedy,Synthetic Coffee 157,81.53,0.000999,1
+1,213,single,Hill Climbing,Synthetic Coffee 157,81.53,0.006006,1
+1,213,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.003017,1
+1,213,single,Tabu Search,Synthetic Coffee 157,81.53,0.016577,1
+1,213,single,PSO,Synthetic Coffee 157,81.53,0.011327,1
+1,213,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.020952,1
+1,214,single,Greedy,Synthetic Drink 130,74.17,0.002033,1
+1,214,single,Hill Climbing,Synthetic Drink 130,74.17,0.008179,1
+1,214,single,Simulated Annealing,Synthetic Drink 130,74.17,0.002033,1
+1,214,single,Tabu Search,Synthetic Drink 130,74.17,0.022001,1
+1,214,single,PSO,Synthetic Drink 130,74.17,0.017011,1
+1,214,single,Bee Algorithm,Synthetic Drink 130,74.17,0.027377,1
+1,215,single,Greedy,Synthetic Coffee 120,75.84,0.002035,1
+1,215,single,Hill Climbing,Synthetic Coffee 120,75.84,0.007996,1
+1,215,single,Simulated Annealing,Synthetic Coffee 157,75.84,0.000999,1
+1,215,single,Tabu Search,Synthetic Coffee 120,75.84,0.016001,1
+1,215,single,PSO,Synthetic Coffee 120,75.84,0.010966,1
+1,215,single,Bee Algorithm,Synthetic Drink 152,75.84,0.019191,1
+1,216,single,Greedy,Synthetic Coffee 155,76.37,0.002011,1
+1,216,single,Hill Climbing,Synthetic Coffee 155,76.37,0.012227,1
+1,216,single,Simulated Annealing,Synthetic Coffee 155,76.37,0.002031,1
+1,216,single,Tabu Search,Synthetic Coffee 155,76.37,0.032127,1
+1,216,single,PSO,Synthetic Coffee 155,76.37,0.01176,1
+1,216,single,Bee Algorithm,Synthetic Coffee 155,76.37,0.022318,1
+1,217,single,Greedy,Synthetic Coffee 120,79.51,0.002001,1
+1,217,single,Hill Climbing,Synthetic Coffee 120,79.51,0.01499,1
+1,217,single,Simulated Annealing,Synthetic Coffee 120,79.51,0.002966,1
+1,217,single,Tabu Search,Synthetic Coffee 120,79.51,0.05192,1
+1,217,single,PSO,Synthetic Coffee 120,79.51,0.020706,1
+1,217,single,Bee Algorithm,Synthetic Coffee 120,79.51,0.036794,1
+1,218,single,Greedy,Synthetic Coffee 120,76.23,0.004303,1
+1,218,single,Hill Climbing,Synthetic Coffee 120,76.23,0.016693,1
+1,218,single,Simulated Annealing,Synthetic Drink 152,76.23,0.002554,1
+1,218,single,Tabu Search,Synthetic Drink 152,76.23,0.030949,1
+1,218,single,PSO,Synthetic Coffee 120,76.23,0.009937,1
+1,218,single,Bee Algorithm,Synthetic Coffee 120,76.23,0.018305,1
+1,219,single,Greedy,Synthetic Drink 135,83.02,0.00219,1
+1,219,single,Hill Climbing,Synthetic Drink 135,83.02,0.014843,1
+1,219,single,Simulated Annealing,Synthetic Drink 140,82.91,0.002004,1
+1,219,single,Tabu Search,Synthetic Drink 135,83.02,0.029625,1
+1,219,single,PSO,Synthetic Drink 135,83.02,0.01499,1
+1,219,single,Bee Algorithm,Synthetic Drink 135,83.02,0.024522,1
+1,220,single,Greedy,Synthetic Coffee 133,76.23,0.002121,1
+1,220,single,Hill Climbing,Synthetic Coffee 133,76.23,0.008011,1
+1,220,single,Simulated Annealing,Synthetic Coffee 133,76.23,0.001,1
+1,220,single,Tabu Search,Synthetic Coffee 133,76.23,0.026961,1
+1,220,single,PSO,Synthetic Drink 152,76.23,0.010999,1
+1,220,single,Bee Algorithm,Synthetic Drink 152,76.23,0.018624,1
+1,221,single,Greedy,Synthetic Drink 122,71.39,0.001998,1
+1,221,single,Hill Climbing,Synthetic Drink 122,71.39,0.014274,1
+1,221,single,Simulated Annealing,Synthetic Drink 122,71.39,0.001988,1
+1,221,single,Tabu Search,Synthetic Drink 122,71.39,0.049365,1
+1,221,single,PSO,Synthetic Drink 143,71.39,0.014201,1
+1,221,single,Bee Algorithm,Synthetic Drink 122,71.39,0.020364,1
+1,222,single,Greedy,Synthetic Coffee 157,81.36,0.000998,1
+1,222,single,Hill Climbing,Synthetic Coffee 157,81.36,0.006366,1
+1,222,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.001995,1
+1,222,single,Tabu Search,Synthetic Coffee 157,81.36,0.014176,1
+1,222,single,PSO,Synthetic Coffee 157,81.36,0.012995,1
+1,222,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.019996,1
+1,223,single,Greedy,Synthetic Drink 152,75.84,0.001995,1
+1,223,single,Hill Climbing,Synthetic Drink 152,75.84,0.009045,1
+1,223,single,Simulated Annealing,Synthetic Coffee 157,75.84,0.002012,1
+1,223,single,Tabu Search,Synthetic Coffee 157,75.84,0.020371,1
+1,223,single,PSO,Synthetic Coffee 157,75.84,0.013605,1
+1,223,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.019525,1
+1,224,single,Greedy,Synthetic Coffee 157,76.85,0.0,1
+1,224,single,Hill Climbing,Synthetic Coffee 157,76.85,0.005989,1
+1,224,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.001168,1
+1,224,single,Tabu Search,Synthetic Coffee 157,76.85,0.010998,1
+1,224,single,PSO,Synthetic Coffee 157,76.85,0.011496,1
+1,224,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.019636,1
+1,225,single,Greedy,Synthetic Drink 152,75.84,0.001224,1
+1,225,single,Hill Climbing,Synthetic Drink 152,75.84,0.009883,1
+1,225,single,Simulated Annealing,Synthetic Coffee 157,75.84,0.001006,1
+1,225,single,Tabu Search,Synthetic Coffee 157,75.84,0.030875,1
+1,225,single,PSO,Synthetic Coffee 157,75.84,0.01072,1
+1,225,single,Bee Algorithm,Synthetic Drink 152,75.84,0.022445,1
+1,226,single,Greedy,Synthetic Coffee 120,77.1,0.003999,1
+1,226,single,Hill Climbing,Synthetic Coffee 120,77.1,0.018837,1
+1,226,single,Simulated Annealing,Synthetic Coffee 120,77.1,0.003105,1
+1,226,single,Tabu Search,Synthetic Coffee 120,77.1,0.037991,1
+1,226,single,PSO,Synthetic Coffee 120,77.1,0.012627,1
+1,226,single,Bee Algorithm,Synthetic Coffee 120,77.1,0.021631,1
+1,227,single,Greedy,Synthetic Drink 122,70.93,0.002141,1
+1,227,single,Hill Climbing,Synthetic Drink 122,70.93,0.008008,1
+1,227,single,Simulated Annealing,Synthetic Drink 143,70.93,0.001992,1
+1,227,single,Tabu Search,Synthetic Drink 130,70.93,0.026628,1
+1,227,single,PSO,Synthetic Coffee 136,70.93,0.013996,1
+1,227,single,Bee Algorithm,Synthetic Coffee 136,70.93,0.026005,1
+1,228,single,Greedy,Synthetic Coffee 157,81.88,0.003008,1
+1,228,single,Hill Climbing,Synthetic Coffee 157,81.88,0.015657,1
+1,228,single,Simulated Annealing,Synthetic Coffee 157,81.88,0.003029,1
+1,228,single,Tabu Search,Synthetic Coffee 157,81.88,0.037271,1
+1,228,single,PSO,Synthetic Coffee 157,81.88,0.019681,1
+1,228,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.027125,1
+1,229,single,Greedy,Synthetic Coffee 157,79.31,0.001966,1
+1,229,single,Hill Climbing,Synthetic Coffee 157,79.31,0.006492,1
+1,229,single,Simulated Annealing,Synthetic Coffee 157,79.31,0.001,1
+1,229,single,Tabu Search,Synthetic Coffee 157,79.31,0.018155,1
+1,229,single,PSO,Synthetic Coffee 157,79.31,0.014106,1
+1,229,single,Bee Algorithm,Synthetic Coffee 157,79.31,0.019093,1
+1,230,single,Greedy,Synthetic Coffee 120,80.7,0.001981,1
+1,230,single,Hill Climbing,Synthetic Coffee 120,80.7,0.010901,1
+1,230,single,Simulated Annealing,Synthetic Drink 122,74.21,0.002,1
+1,230,single,Tabu Search,Synthetic Coffee 120,80.7,0.028183,1
+1,230,single,PSO,Synthetic Coffee 120,80.7,0.012806,1
+1,230,single,Bee Algorithm,Synthetic Coffee 120,80.7,0.018936,1
+1,231,single,Greedy,Synthetic Drink 127,74.45,0.002042,1
+1,231,single,Hill Climbing,Synthetic Drink 127,74.45,0.015562,1
+1,231,single,Simulated Annealing,Synthetic Coffee 142,73.39,0.000994,1
+1,231,single,Tabu Search,Synthetic Drink 127,74.45,0.039392,1
+1,231,single,PSO,Synthetic Drink 127,74.45,0.018964,1
+1,231,single,Bee Algorithm,Synthetic Drink 127,74.45,0.025632,1
+1,232,single,Greedy,Synthetic Drink 144,78.61,0.001047,1
+1,232,single,Hill Climbing,Synthetic Drink 144,78.61,0.005001,1
+1,232,single,Simulated Annealing,Synthetic Drink 144,78.61,0.001952,1
+1,232,single,Tabu Search,Synthetic Drink 144,78.61,0.012621,1
+1,232,single,PSO,Synthetic Drink 144,78.61,0.013227,1
+1,232,single,Bee Algorithm,Synthetic Drink 144,78.61,0.019327,1
+1,233,single,Greedy,Synthetic Drink 130,78.69,0.00119,1
+1,233,single,Hill Climbing,Synthetic Drink 130,78.69,0.009898,1
+1,233,single,Simulated Annealing,Synthetic Coffee 116,75.84,0.002117,1
+1,233,single,Tabu Search,Synthetic Drink 130,78.69,0.019606,1
+1,233,single,PSO,Synthetic Drink 130,78.69,0.017344,1
+1,233,single,Bee Algorithm,Synthetic Drink 130,78.69,0.023807,1
+1,234,single,Greedy,Synthetic Drink 152,76.51,0.002,1
+1,234,single,Hill Climbing,Synthetic Drink 152,76.51,0.007998,1
+1,234,single,Simulated Annealing,Synthetic Coffee 157,76.51,0.001,1
+1,234,single,Tabu Search,Synthetic Coffee 157,76.51,0.023036,1
+1,234,single,PSO,Synthetic Drink 152,76.51,0.009997,1
+1,234,single,Bee Algorithm,Synthetic Drink 152,76.51,0.021967,1
+1,235,single,Greedy,Synthetic Drink 152,76.85,0.002033,1
+1,235,single,Hill Climbing,Synthetic Drink 152,76.85,0.008049,1
+1,235,single,Simulated Annealing,Synthetic Drink 152,76.85,0.002529,1
+1,235,single,Tabu Search,Synthetic Coffee 157,76.85,0.020792,1
+1,235,single,PSO,Synthetic Coffee 157,76.85,0.011173,1
+1,235,single,Bee Algorithm,Synthetic Drink 152,76.85,0.026345,1
+1,236,single,Greedy,Synthetic Coffee 120,76.85,0.001176,1
+1,236,single,Hill Climbing,Synthetic Coffee 120,76.85,0.011295,1
+1,236,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.003132,1
+1,236,single,Tabu Search,Synthetic Drink 152,76.85,0.023628,1
+1,236,single,PSO,Synthetic Drink 152,76.85,0.013375,1
+1,236,single,Bee Algorithm,Synthetic Drink 152,76.85,0.018965,1
+1,237,single,Greedy,Synthetic Drink 152,81.36,0.002035,1
+1,237,single,Hill Climbing,Synthetic Drink 152,81.36,0.011003,1
+1,237,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.00296,1
+1,237,single,Tabu Search,Synthetic Coffee 157,81.36,0.016581,1
+1,237,single,PSO,Synthetic Drink 152,81.36,0.013044,1
+1,237,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.018358,1
+1,238,single,Greedy,Synthetic Coffee 157,75.76,0.002001,1
+1,238,single,Hill Climbing,Synthetic Coffee 157,75.76,0.006999,1
+1,238,single,Simulated Annealing,Synthetic Coffee 157,75.76,0.00246,1
+1,238,single,Tabu Search,Synthetic Coffee 157,75.76,0.015623,1
+1,238,single,PSO,Synthetic Coffee 157,75.76,0.014722,1
+1,238,single,Bee Algorithm,Synthetic Coffee 157,75.76,0.026868,1
+1,239,single,Greedy,Synthetic Coffee 157,81.88,0.001228,1
+1,239,single,Hill Climbing,Synthetic Coffee 157,81.88,0.008668,1
+1,239,single,Simulated Annealing,Synthetic Coffee 157,81.88,0.001163,1
+1,239,single,Tabu Search,Synthetic Coffee 157,81.88,0.016413,1
+1,239,single,PSO,Synthetic Coffee 157,81.88,0.019469,1
+1,239,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.022456,1
+1,240,single,Greedy,Synthetic Coffee 133,76.58,0.001202,1
+1,240,single,Hill Climbing,Synthetic Coffee 133,76.58,0.014891,1
+1,240,single,Simulated Annealing,Synthetic Coffee 157,76.58,0.002986,1
+1,240,single,Tabu Search,Synthetic Coffee 157,76.58,0.045033,1
+1,240,single,PSO,Synthetic Coffee 157,76.58,0.016809,1
+1,240,single,Bee Algorithm,Synthetic Coffee 133,76.58,0.021967,1
+1,241,single,Greedy,Synthetic Coffee 155,81.84,0.00202,1
+1,241,single,Hill Climbing,Synthetic Coffee 155,81.84,0.006015,1
+1,241,single,Simulated Annealing,Synthetic Coffee 155,81.84,0.002007,1
+1,241,single,Tabu Search,Synthetic Coffee 155,81.84,0.017992,1
+1,241,single,PSO,Synthetic Coffee 155,81.84,0.023199,1
+1,241,single,Bee Algorithm,Synthetic Coffee 155,81.84,0.022225,1
+1,242,single,Greedy,Synthetic Coffee 155,75.08,0.001212,1
+1,242,single,Hill Climbing,Synthetic Coffee 155,75.08,0.013528,1
+1,242,single,Simulated Annealing,Synthetic Coffee 155,75.08,0.003116,1
+1,242,single,Tabu Search,Synthetic Coffee 155,75.08,0.022431,1
+1,242,single,PSO,Synthetic Coffee 155,75.08,0.022647,1
+1,242,single,Bee Algorithm,Synthetic Coffee 155,75.08,0.028037,1
+1,243,single,Greedy,Synthetic Drink 122,71.44,0.002972,1
+1,243,single,Hill Climbing,Synthetic Drink 122,71.44,0.011626,1
+1,243,single,Simulated Annealing,Synthetic Drink 143,71.44,0.000991,1
+1,243,single,Tabu Search,Synthetic Drink 130,71.44,0.027323,1
+1,243,single,PSO,Synthetic Drink 130,71.44,0.016189,1
+1,243,single,Bee Algorithm,Synthetic Drink 122,71.44,0.044977,1
+1,244,single,Greedy,Synthetic Coffee 157,81.36,0.0021,1
+1,244,single,Hill Climbing,Synthetic Coffee 157,81.36,0.010334,1
+1,244,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.00536,1
+1,244,single,Tabu Search,Synthetic Coffee 157,81.36,0.022463,1
+1,244,single,PSO,Synthetic Coffee 157,81.36,0.019117,1
+1,244,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.024589,1
+1,245,single,Greedy,Synthetic Coffee 157,79.31,0.001998,1
+1,245,single,Hill Climbing,Synthetic Coffee 157,79.31,0.009044,1
+1,245,single,Simulated Annealing,Synthetic Coffee 157,79.31,0.001,1
+1,245,single,Tabu Search,Synthetic Coffee 157,79.31,0.022013,1
+1,245,single,PSO,Synthetic Coffee 157,79.31,0.011973,1
+1,245,single,Bee Algorithm,Synthetic Coffee 157,79.31,0.025715,1
+1,246,single,Greedy,Synthetic Coffee 155,77.35,0.001999,1
+1,246,single,Hill Climbing,Synthetic Coffee 155,77.35,0.019116,1
+1,246,single,Simulated Annealing,Synthetic Drink 143,73.88,0.003999,1
+1,246,single,Tabu Search,Synthetic Coffee 155,77.35,0.052192,1
+1,246,single,PSO,Synthetic Coffee 155,77.35,0.011,1
+1,246,single,Bee Algorithm,Synthetic Coffee 155,77.35,0.022174,1
+1,247,single,Greedy,Synthetic Coffee 155,82.15,0.001999,1
+1,247,single,Hill Climbing,Synthetic Coffee 155,82.15,0.013237,1
+1,247,single,Simulated Annealing,Synthetic Drink 140,74.11,0.004129,1
+1,247,single,Tabu Search,Synthetic Coffee 155,82.15,0.032301,1
+1,247,single,PSO,Synthetic Coffee 120,74.67,0.012844,1
+1,247,single,Bee Algorithm,Synthetic Coffee 155,82.15,0.031558,1
+1,248,single,Greedy,Synthetic Coffee 120,75.84,0.000995,1
+1,248,single,Hill Climbing,Synthetic Coffee 120,75.84,0.006976,1
+1,248,single,Simulated Annealing,Synthetic Coffee 120,75.84,0.002028,1
+1,248,single,Tabu Search,Synthetic Coffee 120,75.84,0.017832,1
+1,248,single,PSO,Synthetic Drink 152,75.84,0.016533,1
+1,248,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.026184,1
+1,249,single,Greedy,Synthetic Drink 152,75.84,0.001529,1
+1,249,single,Hill Climbing,Synthetic Drink 152,75.84,0.005064,1
+1,249,single,Simulated Annealing,Synthetic Drink 152,75.84,0.002115,1
+1,249,single,Tabu Search,Synthetic Coffee 157,75.84,0.015955,1
+1,249,single,PSO,Synthetic Coffee 157,75.84,0.010499,1
+1,249,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.017313,1
+1,250,single,Greedy,Synthetic Coffee 142,87.22,0.002164,1
+1,250,single,Hill Climbing,Synthetic Coffee 142,87.22,0.011314,1
+1,250,single,Simulated Annealing,Synthetic Coffee 142,87.22,0.001,1
+1,250,single,Tabu Search,Synthetic Coffee 142,87.22,0.023587,1
+1,250,single,PSO,Synthetic Coffee 142,87.22,0.013999,1
+1,250,single,Bee Algorithm,Synthetic Coffee 142,87.22,0.022302,1
+1,251,single,Greedy,Synthetic Coffee 120,76.85,0.001246,1
+1,251,single,Hill Climbing,Synthetic Coffee 120,76.85,0.007393,1
+1,251,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.002453,1
+1,251,single,Tabu Search,Synthetic Drink 152,76.85,0.015965,1
+1,251,single,PSO,Synthetic Coffee 120,76.85,0.011999,1
+1,251,single,Bee Algorithm,Synthetic Coffee 120,76.85,0.02082,1
+1,252,single,Greedy,Synthetic Coffee 157,81.53,0.000998,1
+1,252,single,Hill Climbing,Synthetic Coffee 157,81.53,0.005337,1
+1,252,single,Simulated Annealing,Synthetic Coffee 154,80.19,0.002,1
+1,252,single,Tabu Search,Synthetic Coffee 157,81.53,0.016119,1
+1,252,single,PSO,Synthetic Coffee 157,81.53,0.012356,1
+1,252,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.031353,1
+1,253,single,Greedy,Synthetic Coffee 157,81.53,0.001991,1
+1,253,single,Hill Climbing,Synthetic Coffee 157,81.53,0.011169,1
+1,253,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.003002,1
+1,253,single,Tabu Search,Synthetic Coffee 157,81.53,0.023539,1
+1,253,single,PSO,Synthetic Coffee 157,81.53,0.020036,1
+1,253,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.030001,1
+1,254,single,Greedy,Synthetic Drink 152,81.88,0.003222,1
+1,254,single,Hill Climbing,Synthetic Drink 152,81.88,0.011656,1
+1,254,single,Simulated Annealing,Synthetic Drink 152,81.88,0.00217,1
+1,254,single,Tabu Search,Synthetic Coffee 157,81.88,0.023574,1
+1,254,single,PSO,Synthetic Coffee 157,81.88,0.010988,1
+1,254,single,Bee Algorithm,Synthetic Drink 152,81.88,0.032279,1
+1,255,single,Greedy,Synthetic Coffee 157,75.94,0.002986,1
+1,255,single,Hill Climbing,Synthetic Coffee 157,75.94,0.012242,1
+1,255,single,Simulated Annealing,Synthetic Coffee 157,75.94,0.00419,1
+1,255,single,Tabu Search,Synthetic Coffee 157,75.94,0.029709,1
+1,255,single,PSO,Synthetic Coffee 157,75.94,0.02209,1
+1,255,single,Bee Algorithm,Synthetic Coffee 157,75.94,0.029793,1
+1,256,single,Greedy,Synthetic Coffee 120,81.53,0.00227,1
+1,256,single,Hill Climbing,Synthetic Coffee 120,81.53,0.004302,1
+1,256,single,Simulated Annealing,Synthetic Coffee 120,81.53,0.00115,1
+1,256,single,Tabu Search,Synthetic Coffee 120,81.53,0.016998,1
+1,256,single,PSO,Synthetic Coffee 120,81.53,0.01095,1
+1,256,single,Bee Algorithm,Synthetic Coffee 120,81.53,0.016075,1
+1,257,single,Greedy,Synthetic Drink 152,76.51,0.002041,1
+1,257,single,Hill Climbing,Synthetic Drink 152,76.51,0.007993,1
+1,257,single,Simulated Annealing,Synthetic Drink 152,76.51,0.000997,1
+1,257,single,Tabu Search,Synthetic Coffee 157,76.51,0.021633,1
+1,257,single,PSO,Synthetic Drink 152,76.51,0.01001,1
+1,257,single,Bee Algorithm,Synthetic Drink 152,76.51,0.018,1
+1,258,single,Greedy,Synthetic Drink 122,73.88,0.002012,1
+1,258,single,Hill Climbing,Synthetic Drink 122,73.88,0.015005,1
+1,258,single,Simulated Annealing,Synthetic Drink 122,73.88,0.002162,1
+1,258,single,Tabu Search,Synthetic Drink 122,73.88,0.048352,1
+1,258,single,PSO,Synthetic Drink 143,73.88,0.021437,1
+1,258,single,Bee Algorithm,Synthetic Drink 130,73.88,0.026181,1
+1,259,single,Greedy,Synthetic Coffee 157,79.31,0.000999,1
+1,259,single,Hill Climbing,Synthetic Coffee 157,79.31,0.007603,1
+1,259,single,Simulated Annealing,Synthetic Coffee 157,79.31,0.002176,1
+1,259,single,Tabu Search,Synthetic Coffee 157,79.31,0.021844,1
+1,259,single,PSO,Synthetic Coffee 157,79.31,0.015365,1
+1,259,single,Bee Algorithm,Synthetic Coffee 157,79.31,0.030972,1
+1,260,single,Greedy,Synthetic Coffee 120,81.53,0.001,1
+1,260,single,Hill Climbing,Synthetic Coffee 120,81.53,0.005999,1
+1,260,single,Simulated Annealing,Synthetic Drink 152,75.84,0.002,1
+1,260,single,Tabu Search,Synthetic Coffee 120,81.53,0.019863,1
+1,260,single,PSO,Synthetic Coffee 120,81.53,0.018146,1
+1,260,single,Bee Algorithm,Synthetic Coffee 120,81.53,0.01815,1
+1,261,single,Greedy,Synthetic Drink 144,78.61,0.003173,1
+1,261,single,Hill Climbing,Synthetic Drink 144,78.61,0.009978,1
+1,261,single,Simulated Annealing,Synthetic Drink 144,78.61,0.001999,1
+1,261,single,Tabu Search,Synthetic Drink 144,78.61,0.034772,1
+1,261,single,PSO,Synthetic Drink 144,78.61,0.015225,1
+1,261,single,Bee Algorithm,Synthetic Drink 144,78.61,0.045243,1
+1,262,single,Greedy,Synthetic Coffee 157,81.36,0.003,1
+1,262,single,Hill Climbing,Synthetic Coffee 157,81.36,0.016,1
+1,262,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.003998,1
+1,262,single,Tabu Search,Synthetic Coffee 157,81.36,0.041954,1
+1,262,single,PSO,Synthetic Coffee 157,81.36,0.026481,1
+1,262,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.038964,1
+1,263,single,Greedy,Synthetic Coffee 157,81.53,0.003001,1
+1,263,single,Hill Climbing,Synthetic Coffee 157,81.53,0.013285,1
+1,263,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.004009,1
+1,263,single,Tabu Search,Synthetic Coffee 157,81.53,0.033478,1
+1,263,single,PSO,Synthetic Coffee 157,81.53,0.02158,1
+1,263,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.037064,1
+1,264,single,Greedy,Synthetic Drink 127,80.21,0.004212,1
+1,264,single,Hill Climbing,Synthetic Drink 127,80.21,0.019532,1
+1,264,single,Simulated Annealing,Synthetic Drink 152,75.57,0.003001,1
+1,264,single,Tabu Search,Synthetic Drink 127,80.21,0.053003,1
+1,264,single,PSO,Synthetic Drink 139,77.4,0.018998,1
+1,264,single,Bee Algorithm,Synthetic Drink 127,80.21,0.033433,1
+1,265,single,Greedy,Synthetic Drink 152,76.51,0.003,1
+1,265,single,Hill Climbing,Synthetic Drink 152,76.51,0.010086,1
+1,265,single,Simulated Annealing,Synthetic Coffee 157,76.51,0.002099,1
+1,265,single,Tabu Search,Synthetic Drink 152,76.51,0.023206,1
+1,265,single,PSO,Synthetic Coffee 157,76.51,0.020895,1
+1,265,single,Bee Algorithm,Synthetic Drink 152,76.51,0.030692,1
+1,266,single,Greedy,Synthetic Coffee 157,75.76,0.002974,1
+1,266,single,Hill Climbing,Synthetic Coffee 157,75.76,0.013155,1
+1,266,single,Simulated Annealing,Synthetic Coffee 157,75.76,0.005001,1
+1,266,single,Tabu Search,Synthetic Coffee 157,75.76,0.033897,1
+1,266,single,PSO,Synthetic Coffee 157,75.76,0.021113,1
+1,266,single,Bee Algorithm,Synthetic Coffee 157,75.76,0.037578,1
+1,267,single,Greedy,Synthetic Coffee 120,76.85,0.001151,1
+1,267,single,Hill Climbing,Synthetic Coffee 120,76.85,0.008724,1
+1,267,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.002999,1
+1,267,single,Tabu Search,Synthetic Coffee 120,76.85,0.018055,1
+1,267,single,PSO,Synthetic Coffee 157,76.85,0.012029,1
+1,267,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.030853,1
+1,268,single,Greedy,Synthetic Drink 139,85.81,0.004243,1
+1,268,single,Hill Climbing,Synthetic Drink 139,85.81,0.015608,1
+1,268,single,Simulated Annealing,Synthetic Drink 130,85.27,0.002003,1
+1,268,single,Tabu Search,Synthetic Drink 139,85.81,0.04302,1
+1,268,single,PSO,Synthetic Drink 139,85.81,0.027621,1
+1,268,single,Bee Algorithm,Synthetic Drink 139,85.81,0.028561,1
+1,269,single,Greedy,Synthetic Drink 144,78.75,0.002001,1
+1,269,single,Hill Climbing,Synthetic Drink 144,78.75,0.010968,1
+1,269,single,Simulated Annealing,Synthetic Drink 144,78.75,0.002998,1
+1,269,single,Tabu Search,Synthetic Drink 144,78.75,0.023031,1
+1,269,single,PSO,Synthetic Drink 144,78.75,0.015999,1
+1,269,single,Bee Algorithm,Synthetic Drink 144,78.75,0.021366,1
+1,270,single,Greedy,Synthetic Coffee 120,75.84,0.001973,1
+1,270,single,Hill Climbing,Synthetic Coffee 120,75.84,0.007019,1
+1,270,single,Simulated Annealing,Synthetic Coffee 157,75.84,0.001004,1
+1,270,single,Tabu Search,Synthetic Coffee 157,75.84,0.026583,1
+1,270,single,PSO,Synthetic Coffee 120,75.84,0.017,1
+1,270,single,Bee Algorithm,Synthetic Drink 152,75.84,0.021964,1
+1,271,single,Greedy,Synthetic Coffee 157,89.24,0.004002,1
+1,271,single,Hill Climbing,Synthetic Coffee 157,89.24,0.024708,1
+1,271,single,Simulated Annealing,Synthetic Coffee 157,89.24,0.001966,1
+1,271,single,Tabu Search,Synthetic Coffee 157,89.24,0.048371,1
+1,271,single,PSO,Synthetic Coffee 157,89.24,0.022294,1
+1,271,single,Bee Algorithm,Synthetic Coffee 157,89.24,0.037094,1
+1,272,single,Greedy,Synthetic Coffee 157,81.88,0.002,1
+1,272,single,Hill Climbing,Synthetic Coffee 157,81.88,0.008642,1
+1,272,single,Simulated Annealing,Synthetic Coffee 157,81.88,0.001146,1
+1,272,single,Tabu Search,Synthetic Coffee 157,81.88,0.017875,1
+1,272,single,PSO,Synthetic Coffee 157,81.88,0.011312,1
+1,272,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.026281,1
+1,273,single,Greedy,Synthetic Coffee 157,81.53,0.001001,1
+1,273,single,Hill Climbing,Synthetic Coffee 157,81.53,0.012011,1
+1,273,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.003968,1
+1,273,single,Tabu Search,Synthetic Coffee 157,81.53,0.025462,1
+1,273,single,PSO,Synthetic Coffee 157,81.53,0.01123,1
+1,273,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.026714,1
+1,274,single,Greedy,Synthetic Drink 130,85.27,0.002001,1
+1,274,single,Hill Climbing,Synthetic Drink 130,85.27,0.015045,1
+1,274,single,Simulated Annealing,Synthetic Drink 130,85.27,0.002156,1
+1,274,single,Tabu Search,Synthetic Drink 130,85.27,0.030536,1
+1,274,single,PSO,Synthetic Drink 130,85.27,0.015593,1
+1,274,single,Bee Algorithm,Synthetic Drink 130,85.27,0.037112,1
+1,275,single,Greedy,Synthetic Drink 122,85.27,0.00397,1
+1,275,single,Hill Climbing,Synthetic Drink 122,85.27,0.017206,1
+1,275,single,Simulated Annealing,Synthetic Coffee 136,85.27,0.004512,1
+1,275,single,Tabu Search,Synthetic Drink 122,85.27,0.049073,1
+1,275,single,PSO,Synthetic Drink 130,85.27,0.020448,1
+1,275,single,Bee Algorithm,Synthetic Drink 122,85.27,0.024695,1
+1,276,single,Greedy,Synthetic Coffee 120,75.84,0.001997,1
+1,276,single,Hill Climbing,Synthetic Coffee 120,75.84,0.006,1
+1,276,single,Simulated Annealing,Synthetic Coffee 157,75.84,0.001001,1
+1,276,single,Tabu Search,Synthetic Coffee 120,75.84,0.018045,1
+1,276,single,PSO,Synthetic Coffee 157,75.84,0.01158,1
+1,276,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.019127,1
+1,277,single,Greedy,Synthetic Drink 152,76.85,0.002011,1
+1,277,single,Hill Climbing,Synthetic Drink 152,76.85,0.008002,1
+1,277,single,Simulated Annealing,Synthetic Drink 152,76.85,0.002002,1
+1,277,single,Tabu Search,Synthetic Coffee 157,76.85,0.024709,1
+1,277,single,PSO,Synthetic Drink 152,76.85,0.016243,1
+1,277,single,Bee Algorithm,Synthetic Drink 152,76.85,0.018965,1
+1,278,single,Greedy,Synthetic Drink 122,84.84,0.003217,1
+1,278,single,Hill Climbing,Synthetic Drink 122,84.84,0.018648,1
+1,278,single,Simulated Annealing,Synthetic Drink 143,84.84,0.002043,1
+1,278,single,Tabu Search,Synthetic Drink 143,84.84,0.042438,1
+1,278,single,PSO,Synthetic Drink 122,84.84,0.023076,1
+1,278,single,Bee Algorithm,Synthetic Drink 122,84.84,0.035352,1
+1,279,single,Greedy,Synthetic Coffee 120,76.85,0.002995,1
+1,279,single,Hill Climbing,Synthetic Coffee 120,76.85,0.011997,1
+1,279,single,Simulated Annealing,Synthetic Coffee 120,76.85,0.002003,1
+1,279,single,Tabu Search,Synthetic Coffee 120,76.85,0.020029,1
+1,279,single,PSO,Synthetic Coffee 157,76.85,0.011277,1
+1,279,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.031671,1
+1,280,single,Greedy,Synthetic Coffee 157,81.36,0.00125,1
+1,280,single,Hill Climbing,Synthetic Coffee 157,81.36,0.006,1
+1,280,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.000999,1
+1,280,single,Tabu Search,Synthetic Coffee 157,81.36,0.017,1
+1,280,single,PSO,Synthetic Coffee 157,81.36,0.015968,1
+1,280,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.019032,1
+1,281,single,Greedy,Synthetic Coffee 155,77.6,0.002997,1
+1,281,single,Hill Climbing,Synthetic Coffee 155,77.6,0.019028,1
+1,281,single,Simulated Annealing,Synthetic Drink 130,74.17,0.001225,1
+1,281,single,Tabu Search,Synthetic Coffee 155,77.6,0.041813,1
+1,281,single,PSO,Synthetic Coffee 155,77.6,0.016988,1
+1,281,single,Bee Algorithm,Synthetic Coffee 155,77.6,0.048032,1
+1,282,single,Greedy,Synthetic Coffee 157,76.04,0.002514,1
+1,282,single,Hill Climbing,Synthetic Coffee 157,76.04,0.014146,1
+1,282,single,Simulated Annealing,Synthetic Coffee 157,76.04,0.004216,1
+1,282,single,Tabu Search,Synthetic Coffee 157,76.04,0.020395,1
+1,282,single,PSO,Synthetic Coffee 157,76.04,0.011939,1
+1,282,single,Bee Algorithm,Synthetic Coffee 157,76.04,0.022505,1
+1,283,single,Greedy,Synthetic Drink 139,72.18,0.001986,1
+1,283,single,Hill Climbing,Synthetic Drink 139,72.18,0.010009,1
+1,283,single,Simulated Annealing,Synthetic Drink 139,72.18,0.005043,1
+1,283,single,Tabu Search,Synthetic Drink 139,72.18,0.043709,1
+1,283,single,PSO,Synthetic Drink 139,72.18,0.022832,1
+1,283,single,Bee Algorithm,Synthetic Drink 139,72.18,0.027879,1
+1,284,single,Greedy,Synthetic Coffee 155,82.0,0.003043,1
+1,284,single,Hill Climbing,Synthetic Coffee 155,82.0,0.013673,1
+1,284,single,Simulated Annealing,Synthetic Coffee 155,82.0,0.003003,1
+1,284,single,Tabu Search,Synthetic Coffee 155,82.0,0.030197,1
+1,284,single,PSO,Synthetic Coffee 155,82.0,0.016565,1
+1,284,single,Bee Algorithm,Synthetic Coffee 155,82.0,0.023973,1
+1,285,single,Greedy,Synthetic Drink 122,71.44,0.002999,1
+1,285,single,Hill Climbing,Synthetic Coffee 136,71.44,0.008986,1
+1,285,single,Simulated Annealing,Synthetic Coffee 136,71.44,0.002026,1
+1,285,single,Tabu Search,Synthetic Coffee 136,71.44,0.029558,1
+1,285,single,PSO,Synthetic Drink 143,71.44,0.023028,1
+1,285,single,Bee Algorithm,Synthetic Drink 143,71.44,0.03601,1
+1,286,single,Greedy,Synthetic Coffee 120,76.23,0.003,1
+1,286,single,Hill Climbing,Synthetic Coffee 120,76.23,0.010343,1
+1,286,single,Simulated Annealing,Synthetic Drink 152,76.23,0.003165,1
+1,286,single,Tabu Search,Synthetic Coffee 120,76.23,0.027467,1
+1,286,single,PSO,Synthetic Coffee 157,76.23,0.01346,1
+1,286,single,Bee Algorithm,Synthetic Coffee 120,76.23,0.021678,1
+1,287,single,Greedy,Synthetic Coffee 113,79.02,0.001998,1
+1,287,single,Hill Climbing,Synthetic Coffee 113,79.02,0.011397,1
+1,287,single,Simulated Annealing,Synthetic Coffee 128,77.9,0.001248,1
+1,287,single,Tabu Search,Synthetic Coffee 113,79.02,0.021721,1
+1,287,single,PSO,Synthetic Coffee 113,79.02,0.01876,1
+1,287,single,Bee Algorithm,Synthetic Coffee 113,79.02,0.02268,1
+1,288,single,Greedy,Synthetic Drink 152,76.51,0.002454,1
+1,288,single,Hill Climbing,Synthetic Drink 152,76.51,0.005372,1
+1,288,single,Simulated Annealing,Synthetic Drink 130,75.38,0.001001,1
+1,288,single,Tabu Search,Synthetic Coffee 157,76.51,0.014932,1
+1,288,single,PSO,Synthetic Drink 152,76.51,0.010968,1
+1,288,single,Bee Algorithm,Synthetic Drink 152,76.51,0.018289,1
+1,289,single,Greedy,Synthetic Drink 152,75.84,0.000999,1
+1,289,single,Hill Climbing,Synthetic Drink 152,75.84,0.006565,1
+1,289,single,Simulated Annealing,Synthetic Coffee 157,75.84,0.001007,1
+1,289,single,Tabu Search,Synthetic Coffee 157,75.84,0.026932,1
+1,289,single,PSO,Synthetic Coffee 157,75.84,0.020498,1
+1,289,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.025935,1
+1,290,single,Greedy,Synthetic Coffee 155,81.84,0.001027,1
+1,290,single,Hill Climbing,Synthetic Coffee 155,81.84,0.007003,1
+1,290,single,Simulated Annealing,Synthetic Drink 140,74.17,0.004008,1
+1,290,single,Tabu Search,Synthetic Coffee 155,81.84,0.030497,1
+1,290,single,PSO,Synthetic Coffee 155,81.84,0.024998,1
+1,290,single,Bee Algorithm,Synthetic Coffee 155,81.84,0.038333,1
+1,291,single,Greedy,Synthetic Drink 152,76.51,0.0021,1
+1,291,single,Hill Climbing,Synthetic Drink 152,76.51,0.010564,1
+1,291,single,Simulated Annealing,Synthetic Drink 152,76.51,0.002233,1
+1,291,single,Tabu Search,Synthetic Drink 152,76.51,0.025725,1
+1,291,single,PSO,Synthetic Drink 152,76.51,0.020969,1
+1,291,single,Bee Algorithm,Synthetic Drink 152,76.51,0.025026,1
+1,292,single,Greedy,Synthetic Drink 122,73.88,0.002011,1
+1,292,single,Hill Climbing,Synthetic Drink 122,73.88,0.020637,1
+1,292,single,Simulated Annealing,Synthetic Drink 143,73.88,0.004062,1
+1,292,single,Tabu Search,Synthetic Drink 122,73.88,0.049037,1
+1,292,single,PSO,Synthetic Drink 130,73.88,0.015469,1
+1,292,single,Bee Algorithm,Synthetic Drink 130,73.88,0.030012,1
+1,293,single,Greedy,Synthetic Drink 152,76.85,0.001999,1
+1,293,single,Hill Climbing,Synthetic Coffee 157,76.85,0.007011,1
+1,293,single,Simulated Annealing,Synthetic Drink 152,76.85,0.002033,1
+1,293,single,Tabu Search,Synthetic Coffee 157,76.85,0.020998,1
+1,293,single,PSO,Synthetic Drink 152,76.85,0.012793,1
+1,293,single,Bee Algorithm,Synthetic Drink 152,76.85,0.0182,1
+1,294,single,Greedy,Synthetic Drink 152,81.88,0.001222,1
+1,294,single,Hill Climbing,Synthetic Drink 152,81.88,0.007355,1
+1,294,single,Simulated Annealing,Synthetic Drink 152,81.88,0.001997,1
+1,294,single,Tabu Search,Synthetic Drink 152,81.88,0.01925,1
+1,294,single,PSO,Synthetic Drink 152,81.88,0.010875,1
+1,294,single,Bee Algorithm,Synthetic Drink 152,81.88,0.019459,1
+1,295,single,Greedy,Synthetic Coffee 120,87.22,0.000994,1
+1,295,single,Hill Climbing,Synthetic Coffee 120,87.22,0.005363,1
+1,295,single,Simulated Annealing,Synthetic Coffee 120,87.22,0.001998,1
+1,295,single,Tabu Search,Synthetic Coffee 120,87.22,0.017814,1
+1,295,single,PSO,Synthetic Coffee 120,87.22,0.011257,1
+1,295,single,Bee Algorithm,Synthetic Coffee 120,87.22,0.019325,1
+1,296,single,Greedy,Synthetic Coffee 113,75.42,0.001001,1
+1,296,single,Hill Climbing,Synthetic Coffee 113,75.42,0.00847,1
+1,296,single,Simulated Annealing,Synthetic Drink 144,75.42,0.001987,1
+1,296,single,Tabu Search,Synthetic Drink 144,75.42,0.022741,1
+1,296,single,PSO,Synthetic Coffee 113,75.42,0.014709,1
+1,296,single,Bee Algorithm,Synthetic Coffee 113,75.42,0.023943,1
+1,297,single,Greedy,Synthetic Coffee 155,82.52,0.002066,1
+1,297,single,Hill Climbing,Synthetic Coffee 155,82.52,0.010161,1
+1,297,single,Simulated Annealing,Synthetic Drink 144,75.78,0.001998,1
+1,297,single,Tabu Search,Synthetic Coffee 155,82.52,0.037683,1
+1,297,single,PSO,Synthetic Coffee 155,82.52,0.012222,1
+1,297,single,Bee Algorithm,Synthetic Coffee 155,82.52,0.027464,1
+1,298,single,Greedy,Synthetic Coffee 157,81.36,0.001,1
+1,298,single,Hill Climbing,Synthetic Coffee 157,81.36,0.008971,1
+1,298,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.003031,1
+1,298,single,Tabu Search,Synthetic Coffee 157,81.36,0.020005,1
+1,298,single,PSO,Synthetic Coffee 157,81.36,0.012995,1
+1,298,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.031584,1
+1,299,single,Greedy,Synthetic Coffee 120,76.23,0.003,1
+1,299,single,Hill Climbing,Synthetic Coffee 120,76.23,0.011115,1
+1,299,single,Simulated Annealing,Synthetic Coffee 133,76.23,0.001141,1
+1,299,single,Tabu Search,Synthetic Drink 152,76.23,0.045978,1
+1,299,single,PSO,Synthetic Coffee 120,76.23,0.023196,1
+1,299,single,Bee Algorithm,Synthetic Coffee 157,76.23,0.016375,1
+1,300,single,Greedy,Synthetic Coffee 120,84.9,0.001222,1
+1,300,single,Hill Climbing,Synthetic Coffee 120,84.9,0.011107,1
+1,300,single,Simulated Annealing,Synthetic Drink 122,83.85,0.003036,1
+1,300,single,Tabu Search,Synthetic Coffee 120,84.9,0.030588,1
+1,300,single,PSO,Synthetic Coffee 120,84.9,0.010592,1
+1,300,single,Bee Algorithm,Synthetic Coffee 120,84.9,0.019229,1
+1,301,single,Greedy,Synthetic Coffee 113,78.75,0.000999,1
+1,301,single,Hill Climbing,Synthetic Coffee 113,78.75,0.01069,1
+1,301,single,Simulated Annealing,Synthetic Coffee 113,78.75,0.001,1
+1,301,single,Tabu Search,Synthetic Coffee 113,78.75,0.02313,1
+1,301,single,PSO,Synthetic Coffee 113,78.75,0.017003,1
+1,301,single,Bee Algorithm,Synthetic Coffee 113,78.75,0.033617,1
+1,302,single,Greedy,Synthetic Drink 152,75.84,0.00219,1
+1,302,single,Hill Climbing,Synthetic Drink 152,75.84,0.008935,1
+1,302,single,Simulated Annealing,Synthetic Coffee 157,75.84,0.002199,1
+1,302,single,Tabu Search,Synthetic Coffee 157,75.84,0.026959,1
+1,302,single,PSO,Synthetic Drink 152,75.84,0.020011,1
+1,302,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.032451,1
+1,303,single,Greedy,Synthetic Drink 152,76.85,0.002001,1
+1,303,single,Hill Climbing,Synthetic Drink 152,76.85,0.011008,1
+1,303,single,Simulated Annealing,Synthetic Drink 152,76.85,0.003232,1
+1,303,single,Tabu Search,Synthetic Drink 152,76.85,0.019258,1
+1,303,single,PSO,Synthetic Drink 152,76.85,0.011583,1
+1,303,single,Bee Algorithm,Synthetic Drink 152,76.85,0.017997,1
+1,304,single,Greedy,Synthetic Drink 130,84.02,0.001001,1
+1,304,single,Hill Climbing,Synthetic Drink 130,84.02,0.008965,1
+1,304,single,Simulated Annealing,Synthetic Drink 130,84.02,0.003032,1
+1,304,single,Tabu Search,Synthetic Drink 130,84.02,0.028002,1
+1,304,single,PSO,Synthetic Coffee 136,84.02,0.012148,1
+1,304,single,Bee Algorithm,Synthetic Coffee 136,84.02,0.024754,1
+1,305,single,Greedy,Synthetic Drink 152,76.85,0.001,1
+1,305,single,Hill Climbing,Synthetic Drink 152,76.85,0.009927,1
+1,305,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.001225,1
+1,305,single,Tabu Search,Synthetic Coffee 157,76.85,0.041435,1
+1,305,single,PSO,Synthetic Drink 152,76.85,0.010408,1
+1,305,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.023405,1
+1,306,single,Greedy,Synthetic Coffee 157,79.18,0.001033,1
+1,306,single,Hill Climbing,Synthetic Coffee 157,79.18,0.007277,1
+1,306,single,Simulated Annealing,Synthetic Coffee 157,79.18,0.005239,1
+1,306,single,Tabu Search,Synthetic Coffee 157,79.18,0.036475,1
+1,306,single,PSO,Synthetic Coffee 157,79.18,0.028262,1
+1,306,single,Bee Algorithm,Synthetic Coffee 157,79.18,0.038539,1
+1,307,single,Greedy,Synthetic Coffee 113,78.75,0.002084,1
+1,307,single,Hill Climbing,Synthetic Coffee 113,78.75,0.01141,1
+1,307,single,Simulated Annealing,Synthetic Coffee 113,78.75,0.000998,1
+1,307,single,Tabu Search,Synthetic Coffee 113,78.75,0.023001,1
+1,307,single,PSO,Synthetic Coffee 113,78.75,0.01038,1
+1,307,single,Bee Algorithm,Synthetic Coffee 113,78.75,0.017835,1
+1,308,single,Greedy,Synthetic Coffee 120,81.32,0.001988,1
+1,308,single,Hill Climbing,Synthetic Coffee 120,81.32,0.008972,1
+1,308,single,Simulated Annealing,Synthetic Coffee 120,81.32,0.001151,1
+1,308,single,Tabu Search,Synthetic Drink 152,81.32,0.037472,1
+1,308,single,PSO,Synthetic Coffee 133,81.32,0.01072,1
+1,308,single,Bee Algorithm,Synthetic Coffee 120,81.32,0.018455,1
+1,309,single,Greedy,Synthetic Drink 135,77.45,0.002007,1
+1,309,single,Hill Climbing,Synthetic Drink 135,77.45,0.005432,1
+1,309,single,Simulated Annealing,Synthetic Drink 135,77.45,0.001221,1
+1,309,single,Tabu Search,Synthetic Drink 135,77.45,0.014969,1
+1,309,single,PSO,Synthetic Drink 135,77.45,0.011978,1
+1,309,single,Bee Algorithm,Synthetic Drink 135,77.45,0.020708,1
+1,310,single,Greedy,Synthetic Coffee 157,76.04,0.001151,1
+1,310,single,Hill Climbing,Synthetic Coffee 157,76.04,0.009657,1
+1,310,single,Simulated Annealing,Synthetic Coffee 154,74.73,0.002,1
+1,310,single,Tabu Search,Synthetic Coffee 157,76.04,0.02201,1
+1,310,single,PSO,Synthetic Coffee 157,76.04,0.019398,1
+1,310,single,Bee Algorithm,Synthetic Coffee 157,76.04,0.025006,1
+1,311,single,Greedy,Synthetic Coffee 155,77.27,0.002036,1
+1,311,single,Hill Climbing,Synthetic Coffee 155,77.27,0.009001,1
+1,311,single,Simulated Annealing,Synthetic Drink 143,73.88,0.003509,1
+1,311,single,Tabu Search,Synthetic Coffee 155,77.27,0.024324,1
+1,311,single,PSO,Synthetic Coffee 155,77.27,0.015291,1
+1,311,single,Bee Algorithm,Synthetic Coffee 155,77.27,0.023038,1
+1,312,single,Greedy,Synthetic Drink 122,84.02,0.002073,1
+1,312,single,Hill Climbing,Synthetic Drink 122,84.02,0.013704,1
+1,312,single,Simulated Annealing,Synthetic Coffee 136,84.02,0.004955,1
+1,312,single,Tabu Search,Synthetic Coffee 136,84.02,0.040635,1
+1,312,single,PSO,Synthetic Coffee 136,84.02,0.017082,1
+1,312,single,Bee Algorithm,Synthetic Drink 143,84.02,0.032923,1
+1,313,single,Greedy,Synthetic Drink 122,71.7,0.001998,1
+1,313,single,Hill Climbing,Synthetic Drink 122,71.7,0.016769,1
+1,313,single,Simulated Annealing,Synthetic Drink 122,71.7,0.004111,1
+1,313,single,Tabu Search,Synthetic Drink 143,71.7,0.044024,1
+1,313,single,PSO,Synthetic Drink 122,71.7,0.013003,1
+1,313,single,Bee Algorithm,Synthetic Drink 122,71.7,0.020169,1
+1,314,single,Greedy,Synthetic Coffee 157,88.6,0.000999,1
+1,314,single,Hill Climbing,Synthetic Coffee 157,88.6,0.005447,1
+1,314,single,Simulated Annealing,Synthetic Coffee 157,88.6,0.002141,1
+1,314,single,Tabu Search,Synthetic Coffee 157,88.6,0.017101,1
+1,314,single,PSO,Synthetic Coffee 157,88.6,0.010911,1
+1,314,single,Bee Algorithm,Synthetic Coffee 157,88.6,0.021306,1
+1,315,single,Greedy,Synthetic Coffee 157,81.32,0.001219,1
+1,315,single,Hill Climbing,Synthetic Coffee 157,81.32,0.008494,1
+1,315,single,Simulated Annealing,Synthetic Coffee 157,81.32,0.001224,1
+1,315,single,Tabu Search,Synthetic Coffee 157,81.32,0.028888,1
+1,315,single,PSO,Synthetic Coffee 157,81.32,0.017982,1
+1,315,single,Bee Algorithm,Synthetic Coffee 157,81.32,0.023201,1
+1,316,single,Greedy,Synthetic Coffee 113,79.17,0.002977,1
+1,316,single,Hill Climbing,Synthetic Coffee 113,79.17,0.013916,1
+1,316,single,Simulated Annealing,Synthetic Coffee 113,79.17,0.003999,1
+1,316,single,Tabu Search,Synthetic Coffee 113,79.17,0.034801,1
+1,316,single,PSO,Synthetic Coffee 113,79.17,0.021702,1
+1,316,single,Bee Algorithm,Synthetic Coffee 113,79.17,0.03565,1
+1,317,single,Greedy,Synthetic Drink 122,85.11,0.004003,1
+1,317,single,Hill Climbing,Synthetic Drink 122,85.11,0.025269,1
+1,317,single,Simulated Annealing,Synthetic Drink 122,85.11,0.002001,1
+1,317,single,Tabu Search,Synthetic Drink 143,85.11,0.059886,1
+1,317,single,PSO,Synthetic Drink 130,85.11,0.027389,1
+1,317,single,Bee Algorithm,Synthetic Drink 122,85.11,0.045152,1
+1,318,single,Greedy,Synthetic Coffee 155,82.0,0.002003,1
+1,318,single,Hill Climbing,Synthetic Coffee 155,82.0,0.010953,1
+1,318,single,Simulated Annealing,Synthetic Coffee 155,82.0,0.004063,1
+1,318,single,Tabu Search,Synthetic Coffee 155,82.0,0.028683,1
+1,318,single,PSO,Synthetic Coffee 155,82.0,0.024997,1
+1,318,single,Bee Algorithm,Synthetic Coffee 155,82.0,0.042817,1
+1,319,single,Greedy,Synthetic Coffee 157,81.36,0.00315,1
+1,319,single,Hill Climbing,Synthetic Coffee 157,81.36,0.014946,1
+1,319,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.003189,1
+1,319,single,Tabu Search,Synthetic Coffee 157,81.36,0.033176,1
+1,319,single,PSO,Synthetic Coffee 157,81.36,0.019704,1
+1,319,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.039319,1
+1,320,single,Greedy,Synthetic Drink 122,74.49,0.002344,1
+1,320,single,Hill Climbing,Synthetic Drink 122,74.49,0.020214,1
+1,320,single,Simulated Annealing,Synthetic Drink 143,74.49,0.004103,1
+1,320,single,Tabu Search,Synthetic Coffee 136,74.49,0.048457,1
+1,320,single,PSO,Synthetic Drink 122,74.49,0.027257,1
+1,320,single,Bee Algorithm,Synthetic Drink 122,74.49,0.042987,1
+1,321,single,Greedy,Synthetic Coffee 120,76.46,0.005,1
+1,321,single,Hill Climbing,Synthetic Coffee 120,76.46,0.016277,1
+1,321,single,Simulated Annealing,Synthetic Drink 130,75.39,0.004202,1
+1,321,single,Tabu Search,Synthetic Coffee 120,76.46,0.022542,1
+1,321,single,PSO,Synthetic Coffee 120,76.46,0.014217,1
+1,321,single,Bee Algorithm,Synthetic Coffee 120,76.46,0.024717,1
+1,322,single,Greedy,Synthetic Coffee 157,81.88,0.002004,1
+1,322,single,Hill Climbing,Synthetic Coffee 157,81.88,0.011178,1
+1,322,single,Simulated Annealing,Synthetic Coffee 157,81.88,0.004928,1
+1,322,single,Tabu Search,Synthetic Coffee 157,81.88,0.034018,1
+1,322,single,PSO,Synthetic Coffee 157,81.88,0.023272,1
+1,322,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.036608,1
+1,323,single,Greedy,Synthetic Coffee 157,81.88,0.00213,1
+1,323,single,Hill Climbing,Synthetic Coffee 157,81.88,0.00969,1
+1,323,single,Simulated Annealing,Synthetic Coffee 157,81.88,0.003088,1
+1,323,single,Tabu Search,Synthetic Coffee 157,81.88,0.028836,1
+1,323,single,PSO,Synthetic Coffee 157,81.88,0.01433,1
+1,323,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.029548,1
+1,324,single,Greedy,Synthetic Coffee 157,81.53,0.002032,1
+1,324,single,Hill Climbing,Synthetic Coffee 157,81.53,0.00977,1
+1,324,single,Simulated Annealing,Synthetic Coffee 131,77.65,0.002162,1
+1,324,single,Tabu Search,Synthetic Coffee 157,81.53,0.0226,1
+1,324,single,PSO,Synthetic Coffee 157,81.53,0.011328,1
+1,324,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.028857,1
+1,325,single,Greedy,Synthetic Drink 152,76.51,0.001,1
+1,325,single,Hill Climbing,Synthetic Drink 152,76.51,0.008301,1
+1,325,single,Simulated Annealing,Synthetic Coffee 157,76.51,0.001,1
+1,325,single,Tabu Search,Synthetic Coffee 157,76.51,0.018002,1
+1,325,single,PSO,Synthetic Drink 152,76.51,0.012007,1
+1,325,single,Bee Algorithm,Synthetic Coffee 157,76.51,0.02701,1
+1,326,single,Greedy,Synthetic Coffee 157,81.36,0.001999,1
+1,326,single,Hill Climbing,Synthetic Coffee 157,81.36,0.011508,1
+1,326,single,Simulated Annealing,Synthetic Coffee 154,80.04,0.003579,1
+1,326,single,Tabu Search,Synthetic Coffee 157,81.36,0.019311,1
+1,326,single,PSO,Synthetic Coffee 157,81.36,0.019818,1
+1,326,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.034668,1
+1,327,single,Greedy,Synthetic Coffee 120,76.23,0.003042,1
+1,327,single,Hill Climbing,Synthetic Coffee 120,76.23,0.018561,1
+1,327,single,Simulated Annealing,Synthetic Coffee 133,76.23,0.004265,1
+1,327,single,Tabu Search,Synthetic Coffee 133,76.23,0.04531,1
+1,327,single,PSO,Synthetic Coffee 133,76.23,0.024384,1
+1,327,single,Bee Algorithm,Synthetic Coffee 157,76.23,0.032688,1
+1,328,single,Greedy,Synthetic Coffee 155,76.62,0.004176,1
+1,328,single,Hill Climbing,Synthetic Coffee 155,76.62,0.014341,1
+1,328,single,Simulated Annealing,Synthetic Coffee 155,76.62,0.00416,1
+1,328,single,Tabu Search,Synthetic Coffee 155,76.62,0.041782,1
+1,328,single,PSO,Synthetic Coffee 155,76.62,0.026424,1
+1,328,single,Bee Algorithm,Synthetic Coffee 155,76.62,0.042953,1
+1,329,single,Greedy,Synthetic Drink 144,75.42,0.003005,1
+1,329,single,Hill Climbing,Synthetic Drink 144,75.42,0.015403,1
+1,329,single,Simulated Annealing,Synthetic Drink 144,75.42,0.004303,1
+1,329,single,Tabu Search,Synthetic Drink 144,75.42,0.038324,1
+1,329,single,PSO,Synthetic Drink 144,75.42,0.029417,1
+1,329,single,Bee Algorithm,Synthetic Drink 144,75.42,0.047376,1
+1,330,single,Greedy,Synthetic Coffee 120,85.75,0.002981,1
+1,330,single,Hill Climbing,Synthetic Coffee 120,85.75,0.019318,1
+1,330,single,Simulated Annealing,Synthetic Drink 143,84.68,0.003958,1
+1,330,single,Tabu Search,Synthetic Coffee 120,85.75,0.042201,1
+1,330,single,PSO,Synthetic Coffee 120,85.75,0.020994,1
+1,330,single,Bee Algorithm,Synthetic Coffee 120,85.75,0.034468,1
+1,331,single,Greedy,Synthetic Coffee 157,81.14,0.002225,1
+1,331,single,Hill Climbing,Synthetic Coffee 157,81.14,0.012176,1
+1,331,single,Simulated Annealing,Synthetic Coffee 154,79.87,0.002249,1
+1,331,single,Tabu Search,Synthetic Coffee 157,81.14,0.026219,1
+1,331,single,PSO,Synthetic Coffee 157,81.14,0.024377,1
+1,331,single,Bee Algorithm,Synthetic Coffee 157,81.14,0.041336,1
+1,332,single,Greedy,Synthetic Coffee 157,82.06,0.004433,1
+1,332,single,Hill Climbing,Synthetic Coffee 157,82.06,0.017242,1
+1,332,single,Simulated Annealing,Synthetic Coffee 157,82.06,0.004104,1
+1,332,single,Tabu Search,Synthetic Coffee 157,82.06,0.042925,1
+1,332,single,PSO,Synthetic Coffee 157,82.06,0.022874,1
+1,332,single,Bee Algorithm,Synthetic Coffee 157,82.06,0.04254,1
+1,333,single,Greedy,Synthetic Drink 135,75.35,0.003187,1
+1,333,single,Hill Climbing,Synthetic Drink 135,75.35,0.011315,1
+1,333,single,Simulated Annealing,Synthetic Drink 143,74.2,0.003997,1
+1,333,single,Tabu Search,Synthetic Drink 135,75.35,0.036216,1
+1,333,single,PSO,Synthetic Drink 135,75.35,0.021975,1
+1,333,single,Bee Algorithm,Synthetic Drink 135,75.35,0.035576,1
+1,334,single,Greedy,Synthetic Coffee 157,88.85,0.003008,1
+1,334,single,Hill Climbing,Synthetic Coffee 157,88.85,0.011995,1
+1,334,single,Simulated Annealing,Synthetic Coffee 154,87.58,0.001992,1
+1,334,single,Tabu Search,Synthetic Coffee 157,88.85,0.031865,1
+1,334,single,PSO,Synthetic Coffee 157,88.85,0.027893,1
+1,334,single,Bee Algorithm,Synthetic Coffee 157,88.85,0.041202,1
+1,335,single,Greedy,Synthetic Drink 152,76.85,0.003977,1
+1,335,single,Hill Climbing,Synthetic Drink 152,76.85,0.012169,1
+1,335,single,Simulated Annealing,Synthetic Drink 122,75.71,0.003998,1
+1,335,single,Tabu Search,Synthetic Drink 152,76.85,0.041743,1
+1,335,single,PSO,Synthetic Drink 152,76.85,0.023507,1
+1,335,single,Bee Algorithm,Synthetic Drink 152,76.85,0.029426,1
+1,336,single,Greedy,Synthetic Drink 130,71.7,0.00402,1
+1,336,single,Hill Climbing,Synthetic Coffee 136,71.7,0.011501,1
+1,336,single,Simulated Annealing,Synthetic Drink 130,71.7,0.004002,1
+1,336,single,Tabu Search,Synthetic Coffee 136,71.7,0.039737,1
+1,336,single,PSO,Synthetic Drink 130,71.7,0.028852,1
+1,336,single,Bee Algorithm,Synthetic Coffee 136,71.7,0.038409,1
+1,337,single,Greedy,Synthetic Drink 122,71.44,0.003003,1
+1,337,single,Hill Climbing,Synthetic Drink 122,71.44,0.015426,1
+1,337,single,Simulated Annealing,Synthetic Drink 143,71.44,0.002079,1
+1,337,single,Tabu Search,Synthetic Drink 130,71.44,0.039681,1
+1,337,single,PSO,Synthetic Drink 143,71.44,0.014449,1
+1,337,single,Bee Algorithm,Synthetic Drink 122,71.44,0.023223,1
+1,338,single,Greedy,Synthetic Coffee 120,81.67,0.002,1
+1,338,single,Hill Climbing,Synthetic Coffee 120,81.67,0.010003,1
+1,338,single,Simulated Annealing,Synthetic Coffee 120,81.67,0.001999,1
+1,338,single,Tabu Search,Synthetic Coffee 133,81.67,0.027687,1
+1,338,single,PSO,Synthetic Coffee 120,81.67,0.01232,1
+1,338,single,Bee Algorithm,Synthetic Coffee 133,81.67,0.017042,1
+1,339,single,Greedy,Synthetic Drink 135,75.35,0.000999,1
+1,339,single,Hill Climbing,Synthetic Drink 135,75.35,0.007165,1
+1,339,single,Simulated Annealing,Synthetic Drink 135,75.35,0.002,1
+1,339,single,Tabu Search,Synthetic Drink 135,75.35,0.017601,1
+1,339,single,PSO,Synthetic Drink 135,75.35,0.013968,1
+1,339,single,Bee Algorithm,Synthetic Drink 135,75.35,0.024554,1
+1,340,single,Greedy,Synthetic Coffee 120,81.88,0.001219,1
+1,340,single,Hill Climbing,Synthetic Coffee 120,81.88,0.010396,1
+1,340,single,Simulated Annealing,Synthetic Coffee 120,81.88,0.003,1
+1,340,single,Tabu Search,Synthetic Coffee 120,81.88,0.029264,1
+1,340,single,PSO,Synthetic Coffee 120,81.88,0.010816,1
+1,340,single,Bee Algorithm,Synthetic Coffee 120,81.88,0.019813,1
+1,341,single,Greedy,Synthetic Drink 122,75.08,0.002001,1
+1,341,single,Hill Climbing,Synthetic Drink 122,75.08,0.01126,1
+1,341,single,Simulated Annealing,Synthetic Drink 152,74.52,0.001967,1
+1,341,single,Tabu Search,Synthetic Drink 143,75.08,0.029253,1
+1,341,single,PSO,Synthetic Drink 143,75.08,0.014192,1
+1,341,single,Bee Algorithm,Synthetic Drink 130,75.08,0.034012,1
+1,342,single,Greedy,Synthetic Coffee 113,79.02,0.00311,1
+1,342,single,Hill Climbing,Synthetic Coffee 113,79.02,0.015304,1
+1,342,single,Simulated Annealing,Synthetic Coffee 113,79.02,0.003966,1
+1,342,single,Tabu Search,Synthetic Coffee 113,79.02,0.041677,1
+1,342,single,PSO,Synthetic Coffee 113,79.02,0.012809,1
+1,342,single,Bee Algorithm,Synthetic Coffee 113,79.02,0.017597,1
+1,343,single,Greedy,Synthetic Coffee 120,75.84,0.001,1
+1,343,single,Hill Climbing,Synthetic Coffee 120,75.84,0.004999,1
+1,343,single,Simulated Annealing,Synthetic Drink 152,75.84,0.001002,1
+1,343,single,Tabu Search,Synthetic Coffee 120,75.84,0.014879,1
+1,343,single,PSO,Synthetic Coffee 157,75.84,0.012434,1
+1,343,single,Bee Algorithm,Synthetic Coffee 120,75.84,0.017,1
+1,344,single,Greedy,Synthetic Coffee 155,81.84,0.001001,1
+1,344,single,Hill Climbing,Synthetic Coffee 155,81.84,0.00621,1
+1,344,single,Simulated Annealing,Synthetic Coffee 155,81.84,0.003204,1
+1,344,single,Tabu Search,Synthetic Coffee 155,81.84,0.016225,1
+1,344,single,PSO,Synthetic Coffee 155,81.84,0.015382,1
+1,344,single,Bee Algorithm,Synthetic Coffee 155,81.84,0.02315,1
+1,345,single,Greedy,Synthetic Drink 152,76.85,0.001001,1
+1,345,single,Hill Climbing,Synthetic Drink 152,76.85,0.008767,1
+1,345,single,Simulated Annealing,Synthetic Drink 152,76.85,0.003136,1
+1,345,single,Tabu Search,Synthetic Coffee 157,76.85,0.020075,1
+1,345,single,PSO,Synthetic Drink 152,76.85,0.012016,1
+1,345,single,Bee Algorithm,Synthetic Drink 152,76.85,0.024761,1
+1,346,single,Greedy,Synthetic Coffee 157,88.73,0.003007,1
+1,346,single,Hill Climbing,Synthetic Coffee 157,88.73,0.013997,1
+1,346,single,Simulated Annealing,Synthetic Coffee 157,88.73,0.001998,1
+1,346,single,Tabu Search,Synthetic Coffee 157,88.73,0.031871,1
+1,346,single,PSO,Synthetic Coffee 157,88.73,0.016429,1
+1,346,single,Bee Algorithm,Synthetic Coffee 157,88.73,0.031504,1
+1,347,single,Greedy,Synthetic Coffee 157,88.6,0.002115,1
+1,347,single,Hill Climbing,Synthetic Coffee 157,88.6,0.009524,1
+1,347,single,Simulated Annealing,Synthetic Coffee 157,88.6,0.003211,1
+1,347,single,Tabu Search,Synthetic Coffee 157,88.6,0.026201,1
+1,347,single,PSO,Synthetic Coffee 157,88.6,0.023034,1
+1,347,single,Bee Algorithm,Synthetic Coffee 157,88.6,0.042647,1
+1,348,single,Greedy,Synthetic Coffee 157,82.06,0.001001,1
+1,348,single,Hill Climbing,Synthetic Coffee 157,82.06,0.008866,1
+1,348,single,Simulated Annealing,Synthetic Coffee 157,82.06,0.002109,1
+1,348,single,Tabu Search,Synthetic Coffee 157,82.06,0.031569,1
+1,348,single,PSO,Synthetic Coffee 157,82.06,0.018555,1
+1,348,single,Bee Algorithm,Synthetic Coffee 157,82.06,0.025326,1
+1,349,single,Greedy,Synthetic Coffee 120,76.85,0.002998,1
+1,349,single,Hill Climbing,Synthetic Coffee 157,76.85,0.008589,1
+1,349,single,Simulated Annealing,Synthetic Drink 152,76.85,0.003283,1
+1,349,single,Tabu Search,Synthetic Coffee 157,76.85,0.023999,1
+1,349,single,PSO,Synthetic Coffee 157,76.85,0.018971,1
+1,349,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.029584,1
+1,350,single,Greedy,Synthetic Drink 130,79.87,0.003065,1
+1,350,single,Hill Climbing,Synthetic Drink 130,79.87,0.017254,1
+1,350,single,Simulated Annealing,Synthetic Drink 130,79.87,0.002985,1
+1,350,single,Tabu Search,Synthetic Drink 130,79.87,0.024857,1
+1,350,single,PSO,Synthetic Drink 130,79.87,0.014395,1
+1,350,single,Bee Algorithm,Synthetic Drink 130,79.87,0.020492,1
+1,351,single,Greedy,Synthetic Drink 127,80.75,0.002199,1
+1,351,single,Hill Climbing,Synthetic Drink 127,80.75,0.006001,1
+1,351,single,Simulated Annealing,Synthetic Drink 127,80.75,0.000999,1
+1,351,single,Tabu Search,Synthetic Drink 127,80.75,0.0163,1
+1,351,single,PSO,Synthetic Drink 127,80.75,0.012872,1
+1,351,single,Bee Algorithm,Synthetic Drink 127,80.75,0.018009,1
+1,352,single,Greedy,Synthetic Coffee 113,73.12,0.001004,1
+1,352,single,Hill Climbing,Synthetic Coffee 113,73.12,0.00899,1
+1,352,single,Simulated Annealing,Synthetic Coffee 113,73.12,0.001999,1
+1,352,single,Tabu Search,Synthetic Coffee 113,73.12,0.019413,1
+1,352,single,PSO,Synthetic Coffee 113,73.12,0.012705,1
+1,352,single,Bee Algorithm,Synthetic Coffee 113,73.12,0.030042,1
+1,353,single,Greedy,Synthetic Drink 122,73.31,0.004013,1
+1,353,single,Hill Climbing,Synthetic Drink 122,73.31,0.02026,1
+1,353,single,Simulated Annealing,Synthetic Drink 130,73.31,0.003005,1
+1,353,single,Tabu Search,Synthetic Drink 143,73.31,0.029181,1
+1,353,single,PSO,Synthetic Drink 130,73.31,0.014093,1
+1,353,single,Bee Algorithm,Synthetic Drink 143,73.31,0.024437,1
+1,354,single,Greedy,Synthetic Coffee 154,80.19,0.003006,1
+1,354,single,Hill Climbing,Synthetic Coffee 154,80.19,0.005028,1
+1,354,single,Simulated Annealing,Synthetic Coffee 154,80.19,0.000996,1
+1,354,single,Tabu Search,Synthetic Coffee 154,80.19,0.015716,1
+1,354,single,PSO,Synthetic Coffee 154,80.19,0.011971,1
+1,354,single,Bee Algorithm,Synthetic Coffee 154,80.19,0.019149,1
+1,355,single,Greedy,Synthetic Drink 122,75.08,0.002001,1
+1,355,single,Hill Climbing,Synthetic Drink 122,75.08,0.005378,1
+1,355,single,Simulated Annealing,Synthetic Drink 143,75.08,0.002503,1
+1,355,single,Tabu Search,Synthetic Drink 122,75.08,0.022329,1
+1,355,single,PSO,Synthetic Drink 130,75.08,0.012219,1
+1,355,single,Bee Algorithm,Synthetic Drink 122,75.08,0.033578,1
+1,356,single,Greedy,Synthetic Coffee 155,82.34,0.001969,1
+1,356,single,Hill Climbing,Synthetic Coffee 155,82.34,0.008033,1
+1,356,single,Simulated Annealing,Synthetic Coffee 155,82.34,0.002001,1
+1,356,single,Tabu Search,Synthetic Coffee 155,82.34,0.031652,1
+1,356,single,PSO,Synthetic Coffee 155,82.34,0.026196,1
+1,356,single,Bee Algorithm,Synthetic Coffee 155,82.34,0.042464,1
+1,357,single,Greedy,Synthetic Drink 135,77.34,0.002003,1
+1,357,single,Hill Climbing,Synthetic Drink 135,77.34,0.011997,1
+1,357,single,Simulated Annealing,Synthetic Drink 135,77.34,0.003001,1
+1,357,single,Tabu Search,Synthetic Drink 135,77.34,0.03176,1
+1,357,single,PSO,Synthetic Drink 135,77.34,0.023735,1
+1,357,single,Bee Algorithm,Synthetic Drink 135,77.34,0.032572,1
+1,358,single,Greedy,Synthetic Coffee 120,76.85,0.002998,1
+1,358,single,Hill Climbing,Synthetic Coffee 120,76.85,0.014,1
+1,358,single,Simulated Annealing,Synthetic Coffee 120,76.85,0.003,1
+1,358,single,Tabu Search,Synthetic Coffee 120,76.85,0.019283,1
+1,358,single,PSO,Synthetic Drink 152,76.85,0.0175,1
+1,358,single,Bee Algorithm,Synthetic Coffee 157,76.85,0.026453,1
+1,359,single,Greedy,Synthetic Coffee 157,81.88,0.003,1
+1,359,single,Hill Climbing,Synthetic Coffee 157,81.88,0.016348,1
+1,359,single,Simulated Annealing,Synthetic Coffee 157,81.88,0.00404,1
+1,359,single,Tabu Search,Synthetic Coffee 157,81.88,0.043595,1
+1,359,single,PSO,Synthetic Coffee 157,81.88,0.012211,1
+1,359,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.025608,1
+1,360,single,Greedy,Synthetic Coffee 120,80.01,0.00211,1
+1,360,single,Hill Climbing,Synthetic Coffee 120,80.01,0.009641,1
+1,360,single,Simulated Annealing,Synthetic Coffee 120,80.01,0.004221,1
+1,360,single,Tabu Search,Synthetic Coffee 120,80.01,0.027016,1
+1,360,single,PSO,Synthetic Coffee 120,80.01,0.013963,1
+1,360,single,Bee Algorithm,Synthetic Coffee 120,80.01,0.021688,1
+1,361,single,Greedy,Synthetic Coffee 157,81.88,0.002263,1
+1,361,single,Hill Climbing,Synthetic Coffee 157,81.88,0.010146,1
+1,361,single,Simulated Annealing,Synthetic Drink 135,77.7,0.001001,1
+1,361,single,Tabu Search,Synthetic Coffee 157,81.88,0.032398,1
+1,361,single,PSO,Synthetic Coffee 157,81.88,0.012808,1
+1,361,single,Bee Algorithm,Synthetic Coffee 157,81.88,0.018306,1
+1,362,single,Greedy,Synthetic Coffee 155,76.37,0.000998,1
+1,362,single,Hill Climbing,Synthetic Coffee 155,76.37,0.010914,1
+1,362,single,Simulated Annealing,Synthetic Drink 130,73.03,0.002222,1
+1,362,single,Tabu Search,Synthetic Coffee 155,76.37,0.027136,1
+1,362,single,PSO,Synthetic Coffee 136,73.03,0.011646,1
+1,362,single,Bee Algorithm,Synthetic Coffee 155,76.37,0.019582,1
+1,363,single,Greedy,Synthetic Coffee 120,75.84,0.002106,1
+1,363,single,Hill Climbing,Synthetic Coffee 120,75.84,0.005456,1
+1,363,single,Simulated Annealing,Synthetic Coffee 120,75.84,0.001,1
+1,363,single,Tabu Search,Synthetic Coffee 120,75.84,0.015969,1
+1,363,single,PSO,Synthetic Drink 152,75.84,0.013676,1
+1,363,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.017595,1
+1,364,single,Greedy,Synthetic Coffee 133,81.67,0.001213,1
+1,364,single,Hill Climbing,Synthetic Coffee 133,81.67,0.010192,1
+1,364,single,Simulated Annealing,Synthetic Coffee 157,76.23,0.002032,1
+1,364,single,Tabu Search,Synthetic Coffee 133,81.67,0.043192,1
+1,364,single,PSO,Synthetic Coffee 133,81.67,0.019191,1
+1,364,single,Bee Algorithm,Synthetic Coffee 133,81.67,0.029265,1
+1,365,single,Greedy,Synthetic Drink 130,76.31,0.002201,1
+1,365,single,Hill Climbing,Synthetic Drink 130,76.31,0.01473,1
+1,365,single,Simulated Annealing,Synthetic Drink 149,74.72,0.003003,1
+1,365,single,Tabu Search,Synthetic Drink 130,76.31,0.037613,1
+1,365,single,PSO,Synthetic Drink 130,76.31,0.014044,1
+1,365,single,Bee Algorithm,Synthetic Drink 130,76.31,0.03265,1
+1,366,single,Greedy,Synthetic Drink 144,76.68,0.001006,1
+1,366,single,Hill Climbing,Synthetic Drink 144,76.68,0.009362,1
+1,366,single,Simulated Annealing,Synthetic Drink 144,76.68,0.001217,1
+1,366,single,Tabu Search,Synthetic Drink 144,76.68,0.027342,1
+1,366,single,PSO,Synthetic Drink 144,76.68,0.025633,1
+1,366,single,Bee Algorithm,Synthetic Drink 144,76.68,0.02505,1
+1,367,single,Greedy,Synthetic Drink 130,76.31,0.001,1
+1,367,single,Hill Climbing,Synthetic Drink 130,76.31,0.007892,1
+1,367,single,Simulated Annealing,Synthetic Drink 130,76.31,0.002001,1
+1,367,single,Tabu Search,Synthetic Drink 130,76.31,0.020237,1
+1,367,single,PSO,Synthetic Drink 130,76.31,0.01431,1
+1,367,single,Bee Algorithm,Synthetic Drink 130,76.31,0.024579,1
+1,368,single,Greedy,Synthetic Drink 149,80.92,0.001,1
+1,368,single,Hill Climbing,Synthetic Drink 149,80.92,0.007874,1
+1,368,single,Simulated Annealing,Synthetic Drink 149,80.92,0.003018,1
+1,368,single,Tabu Search,Synthetic Drink 149,80.92,0.019671,1
+1,368,single,PSO,Synthetic Drink 149,80.92,0.016471,1
+1,368,single,Bee Algorithm,Synthetic Drink 149,80.92,0.01706,1
+1,369,single,Greedy,Synthetic Drink 152,76.85,0.001001,1
+1,369,single,Hill Climbing,Synthetic Drink 152,76.85,0.007906,1
+1,369,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.001958,1
+1,369,single,Tabu Search,Synthetic Drink 152,76.85,0.021321,1
+1,369,single,PSO,Synthetic Drink 152,76.85,0.012798,1
+1,369,single,Bee Algorithm,Synthetic Drink 152,76.85,0.016423,1
+1,370,single,Greedy,Synthetic Coffee 120,71.96,0.00129,1
+1,370,single,Hill Climbing,Synthetic Coffee 120,71.96,0.006989,1
+1,370,single,Simulated Annealing,Synthetic Coffee 120,71.96,0.002001,1
+1,370,single,Tabu Search,Synthetic Coffee 120,71.96,0.019919,1
+1,370,single,PSO,Synthetic Coffee 120,71.96,0.017375,1
+1,370,single,Bee Algorithm,Synthetic Coffee 120,71.96,0.024867,1
+1,371,single,Greedy,Synthetic Coffee 155,77.02,0.004039,1
+1,371,single,Hill Climbing,Synthetic Coffee 155,77.02,0.022591,1
+1,371,single,Simulated Annealing,Synthetic Drink 143,73.59,0.004026,1
+1,371,single,Tabu Search,Synthetic Coffee 155,77.02,0.043137,1
+1,371,single,PSO,Synthetic Coffee 155,77.02,0.021273,1
+1,371,single,Bee Algorithm,Synthetic Coffee 155,77.02,0.040613,1
+1,372,single,Greedy,Synthetic Drink 152,81.36,0.002143,1
+1,372,single,Hill Climbing,Synthetic Drink 152,81.36,0.011516,1
+1,372,single,Simulated Annealing,Synthetic Drink 152,81.36,0.002999,1
+1,372,single,Tabu Search,Synthetic Drink 152,81.36,0.016757,1
+1,372,single,PSO,Synthetic Coffee 157,81.36,0.021781,1
+1,372,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.037324,1
+1,373,single,Greedy,Synthetic Coffee 133,76.23,0.003222,1
+1,373,single,Hill Climbing,Synthetic Coffee 133,76.23,0.016581,1
+1,373,single,Simulated Annealing,Synthetic Coffee 133,76.23,0.002129,1
+1,373,single,Tabu Search,Synthetic Drink 152,76.23,0.035361,1
+1,373,single,PSO,Synthetic Drink 152,76.23,0.019581,1
+1,373,single,Bee Algorithm,Synthetic Coffee 157,76.23,0.024092,1
+1,374,single,Greedy,Synthetic Drink 152,76.85,0.002031,1
+1,374,single,Hill Climbing,Synthetic Drink 152,76.85,0.008297,1
+1,374,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.002,1
+1,374,single,Tabu Search,Synthetic Drink 152,76.85,0.027469,1
+1,374,single,PSO,Synthetic Coffee 157,76.85,0.011911,1
+1,374,single,Bee Algorithm,Synthetic Drink 152,76.85,0.02465,1
+1,375,single,Greedy,Synthetic Drink 130,79.73,0.002115,1
+1,375,single,Hill Climbing,Synthetic Drink 130,79.73,0.011585,1
+1,375,single,Simulated Annealing,Synthetic Drink 130,79.73,0.003624,1
+1,375,single,Tabu Search,Synthetic Drink 130,79.73,0.026065,1
+1,375,single,PSO,Synthetic Drink 130,79.73,0.020968,1
+1,375,single,Bee Algorithm,Synthetic Drink 130,79.73,0.034131,1
+1,376,single,Greedy,Synthetic Drink 152,81.36,0.001003,1
+1,376,single,Hill Climbing,Synthetic Drink 152,81.36,0.010519,1
+1,376,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.003489,1
+1,376,single,Tabu Search,Synthetic Coffee 157,81.36,0.033228,1
+1,376,single,PSO,Synthetic Drink 152,81.36,0.02439,1
+1,376,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.02195,1
+1,377,single,Greedy,Synthetic Coffee 157,76.51,0.002159,1
+1,377,single,Hill Climbing,Synthetic Coffee 157,76.51,0.013242,1
+1,377,single,Simulated Annealing,Synthetic Coffee 157,76.51,0.003,1
+1,377,single,Tabu Search,Synthetic Coffee 157,76.51,0.022459,1
+1,377,single,PSO,Synthetic Coffee 157,76.51,0.023795,1
+1,377,single,Bee Algorithm,Synthetic Coffee 157,76.51,0.03119,1
+1,378,single,Greedy,Synthetic Drink 122,84.84,0.004122,1
+1,378,single,Hill Climbing,Synthetic Drink 122,84.84,0.01894,1
+1,378,single,Simulated Annealing,Synthetic Coffee 136,84.84,0.003213,1
+1,378,single,Tabu Search,Synthetic Drink 143,84.84,0.047498,1
+1,378,single,PSO,Synthetic Drink 130,84.84,0.025036,1
+1,378,single,Bee Algorithm,Synthetic Drink 122,84.84,0.037575,1
+1,379,single,Greedy,Synthetic Drink 127,80.92,0.002143,1
+1,379,single,Hill Climbing,Synthetic Drink 127,80.92,0.011441,1
+1,379,single,Simulated Annealing,Synthetic Drink 127,80.92,0.001,1
+1,379,single,Tabu Search,Synthetic Drink 127,80.92,0.024476,1
+1,379,single,PSO,Synthetic Coffee 113,79.17,0.018955,1
+1,379,single,Bee Algorithm,Synthetic Drink 127,80.92,0.024257,1
+1,380,single,Greedy,Synthetic Drink 152,81.53,0.001128,1
+1,380,single,Hill Climbing,Synthetic Coffee 157,81.53,0.006408,1
+1,380,single,Simulated Annealing,Synthetic Coffee 157,81.53,0.001541,1
+1,380,single,Tabu Search,Synthetic Coffee 157,81.53,0.01713,1
+1,380,single,PSO,Synthetic Coffee 157,81.53,0.020985,1
+1,380,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.033674,1
+1,381,single,Greedy,Synthetic Drink 122,70.62,0.004206,1
+1,381,single,Hill Climbing,Synthetic Drink 122,70.62,0.026326,1
+1,381,single,Simulated Annealing,Synthetic Drink 122,70.62,0.0056,1
+1,381,single,Tabu Search,Synthetic Drink 130,70.62,0.038076,1
+1,381,single,PSO,Synthetic Drink 143,70.62,0.013925,1
+1,381,single,Bee Algorithm,Synthetic Drink 143,70.62,0.024309,1
+1,382,single,Greedy,Synthetic Coffee 120,71.96,0.002052,1
+1,382,single,Hill Climbing,Synthetic Coffee 120,71.96,0.012991,1
+1,382,single,Simulated Annealing,Synthetic Coffee 120,71.96,0.002397,1
+1,382,single,Tabu Search,Synthetic Coffee 120,71.96,0.024163,1
+1,382,single,PSO,Synthetic Coffee 120,71.96,0.013516,1
+1,382,single,Bee Algorithm,Synthetic Coffee 120,71.96,0.027129,1
+1,383,single,Greedy,Synthetic Drink 130,79.73,0.001225,1
+1,383,single,Hill Climbing,Synthetic Drink 130,79.73,0.008439,1
+1,383,single,Simulated Annealing,Synthetic Drink 130,79.73,0.004269,1
+1,383,single,Tabu Search,Synthetic Drink 130,79.73,0.024734,1
+1,383,single,PSO,Synthetic Drink 130,79.73,0.012748,1
+1,383,single,Bee Algorithm,Synthetic Drink 130,79.73,0.022476,1
+1,384,single,Greedy,Synthetic Coffee 120,76.85,0.001202,1
+1,384,single,Hill Climbing,Synthetic Coffee 120,76.85,0.005441,1
+1,384,single,Simulated Annealing,Synthetic Coffee 157,76.85,0.002,1
+1,384,single,Tabu Search,Synthetic Coffee 120,76.85,0.019137,1
+1,384,single,PSO,Synthetic Drink 152,76.85,0.016804,1
+1,384,single,Bee Algorithm,Synthetic Drink 152,76.85,0.02827,1
+1,385,single,Greedy,Synthetic Coffee 157,75.84,0.002001,1
+1,385,single,Hill Climbing,Synthetic Coffee 157,75.84,0.014012,1
+1,385,single,Simulated Annealing,Synthetic Drink 143,74.74,0.002212,1
+1,385,single,Tabu Search,Synthetic Coffee 157,75.84,0.030077,1
+1,385,single,PSO,Synthetic Coffee 157,75.84,0.011997,1
+1,385,single,Bee Algorithm,Synthetic Coffee 157,75.84,0.023184,1
+1,386,single,Greedy,Synthetic Coffee 133,75.68,0.005129,1
+1,386,single,Hill Climbing,Synthetic Coffee 133,75.68,0.008551,1
+1,386,single,Simulated Annealing,Synthetic Coffee 133,75.68,0.00219,1
+1,386,single,Tabu Search,Synthetic Coffee 157,75.68,0.032522,1
+1,386,single,PSO,Synthetic Coffee 157,75.68,0.020999,1
+1,386,single,Bee Algorithm,Synthetic Coffee 157,75.68,0.041458,1
+1,387,single,Greedy,Synthetic Coffee 157,75.94,0.000966,1
+1,387,single,Hill Climbing,Synthetic Coffee 157,75.94,0.009844,1
+1,387,single,Simulated Annealing,Synthetic Coffee 154,74.65,0.004248,1
+1,387,single,Tabu Search,Synthetic Coffee 157,75.94,0.021396,1
+1,387,single,PSO,Synthetic Coffee 157,75.94,0.012999,1
+1,387,single,Bee Algorithm,Synthetic Coffee 157,75.94,0.020015,1
+1,388,single,Greedy,Synthetic Coffee 157,79.37,0.001998,1
+1,388,single,Hill Climbing,Synthetic Coffee 157,79.37,0.012997,1
+1,388,single,Simulated Annealing,Synthetic Coffee 157,79.37,0.001,1
+1,388,single,Tabu Search,Synthetic Coffee 157,79.37,0.030942,1
+1,388,single,PSO,Synthetic Coffee 157,79.37,0.013713,1
+1,388,single,Bee Algorithm,Synthetic Coffee 157,79.37,0.02632,1
+1,389,single,Greedy,Synthetic Coffee 120,76.14,0.002002,1
+1,389,single,Hill Climbing,Synthetic Coffee 120,76.14,0.016059,1
+1,389,single,Simulated Annealing,Synthetic Coffee 120,76.14,0.002001,1
+1,389,single,Tabu Search,Synthetic Coffee 120,76.14,0.027472,1
+1,389,single,PSO,Synthetic Coffee 120,76.14,0.019696,1
+1,389,single,Bee Algorithm,Synthetic Coffee 120,76.14,0.03562,1
+1,390,single,Greedy,Synthetic Drink 152,76.51,0.00439,1
+1,390,single,Hill Climbing,Synthetic Drink 152,76.51,0.018601,1
+1,390,single,Simulated Annealing,Synthetic Drink 152,76.51,0.003156,1
+1,390,single,Tabu Search,Synthetic Drink 152,76.51,0.040606,1
+1,390,single,PSO,Synthetic Drink 152,76.51,0.021779,1
+1,390,single,Bee Algorithm,Synthetic Drink 152,76.51,0.033363,1
+1,391,single,Greedy,Synthetic Coffee 120,76.51,0.001034,1
+1,391,single,Hill Climbing,Synthetic Coffee 120,76.51,0.008209,1
+1,391,single,Simulated Annealing,Synthetic Drink 152,76.51,0.002001,1
+1,391,single,Tabu Search,Synthetic Coffee 157,76.51,0.020589,1
+1,391,single,PSO,Synthetic Coffee 120,76.51,0.014996,1
+1,391,single,Bee Algorithm,Synthetic Coffee 157,76.51,0.017974,1
+1,392,single,Greedy,Synthetic Coffee 155,75.42,0.002025,1
+1,392,single,Hill Climbing,Synthetic Coffee 155,75.42,0.007998,1
+1,392,single,Simulated Annealing,Synthetic Drink 140,74.24,0.002001,1
+1,392,single,Tabu Search,Synthetic Coffee 155,75.42,0.028056,1
+1,392,single,PSO,Synthetic Coffee 155,75.42,0.020565,1
+1,392,single,Bee Algorithm,Synthetic Coffee 155,75.42,0.033726,1
+1,393,single,Greedy,Synthetic Coffee 157,81.36,0.001999,1
+1,393,single,Hill Climbing,Synthetic Coffee 157,81.36,0.009927,1
+1,393,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.003426,1
+1,393,single,Tabu Search,Synthetic Coffee 157,81.36,0.022267,1
+1,393,single,PSO,Synthetic Coffee 157,81.36,0.023385,1
+1,393,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.02856,1
+1,394,single,Greedy,Synthetic Coffee 155,82.15,0.003281,1
+1,394,single,Hill Climbing,Synthetic Coffee 155,82.15,0.020251,1
+1,394,single,Simulated Annealing,Synthetic Coffee 155,82.15,0.002001,1
+1,394,single,Tabu Search,Synthetic Coffee 155,82.15,0.041672,1
+1,394,single,PSO,Synthetic Coffee 155,82.15,0.020844,1
+1,394,single,Bee Algorithm,Synthetic Coffee 155,82.15,0.0358,1
+1,395,single,Greedy,Synthetic Coffee 155,81.84,0.001108,1
+1,395,single,Hill Climbing,Synthetic Coffee 155,81.84,0.007437,1
+1,395,single,Simulated Annealing,Synthetic Coffee 155,81.84,0.002344,1
+1,395,single,Tabu Search,Synthetic Coffee 155,81.84,0.018309,1
+1,395,single,PSO,Synthetic Coffee 155,81.84,0.02128,1
+1,395,single,Bee Algorithm,Synthetic Coffee 155,81.84,0.045258,1
+1,396,single,Greedy,Synthetic Coffee 157,81.36,0.003178,1
+1,396,single,Hill Climbing,Synthetic Coffee 157,81.36,0.016089,1
+1,396,single,Simulated Annealing,Synthetic Coffee 157,81.36,0.001226,1
+1,396,single,Tabu Search,Synthetic Coffee 157,81.36,0.03509,1
+1,396,single,PSO,Synthetic Coffee 157,81.36,0.015036,1
+1,396,single,Bee Algorithm,Synthetic Coffee 157,81.36,0.021996,1
+1,397,single,Greedy,Synthetic Coffee 157,81.53,0.000997,1
+1,397,single,Hill Climbing,Synthetic Coffee 157,81.53,0.007182,1
+1,397,single,Simulated Annealing,Synthetic Drink 135,77.45,0.001,1
+1,397,single,Tabu Search,Synthetic Coffee 157,81.53,0.016514,1
+1,397,single,PSO,Synthetic Coffee 157,81.53,0.016109,1
+1,397,single,Bee Algorithm,Synthetic Coffee 157,81.53,0.034283,1
+1,398,single,Greedy,Synthetic Coffee 120,90.44,0.002124,1
+1,398,single,Hill Climbing,Synthetic Coffee 120,90.44,0.011349,1
+1,398,single,Simulated Annealing,Synthetic Coffee 120,90.44,0.004358,1
+1,398,single,Tabu Search,Synthetic Coffee 120,90.44,0.028847,1
+1,398,single,PSO,Synthetic Coffee 120,90.44,0.01601,1
+1,398,single,Bee Algorithm,Synthetic Coffee 120,90.44,0.020533,1
+1,399,single,Greedy,Synthetic Drink 130,79.94,0.00216,1
+1,399,single,Hill Climbing,Synthetic Drink 130,79.94,0.012316,1
+1,399,single,Simulated Annealing,Synthetic Drink 152,79.37,0.002,1
+1,399,single,Tabu Search,Synthetic Drink 130,79.94,0.033352,1
+1,399,single,PSO,Synthetic Drink 130,79.94,0.010843,1
+1,399,single,Bee Algorithm,Synthetic Drink 130,79.94,0.021775,1
+1,400,single,Greedy,Synthetic Coffee 120,75.57,0.001997,1
+1,400,single,Hill Climbing,Synthetic Coffee 120,75.57,0.010565,1
+1,400,single,Simulated Annealing,Synthetic Coffee 120,75.57,0.002002,1
+1,400,single,Tabu Search,Synthetic Coffee 133,75.57,0.02455,1
+1,400,single,PSO,Synthetic Drink 152,75.57,0.010359,1
+1,400,single,Bee Algorithm,Synthetic Coffee 133,75.57,0.0228,1

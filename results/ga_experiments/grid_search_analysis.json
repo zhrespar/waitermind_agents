@@ -1,0 +1,13 @@
+{
+  "n_combinations": 81,
+  "fitness_mean": 78.6203,
+  "fitness_std_across_grid": 0.0375,
+  "fitness_min": 78.4553,
+  "fitness_max": 78.642,
+  "unique_fitness_values": 7,
+  "flat_landscape": true,
+  "interpretation": [
+    "Grid boyunca fitness std < 0.5: parametreler aras\u0131 fark k\u00fc\u00e7\u00fck. GA \u00e7o\u011fu konfig\u00fcrasyonda benzer kaliteli \u00e7\u00f6z\u00fcme yak\u0131ns\u0131yor.",
+    "Tie-break: avg_best_fitness e\u015fitse d\u00fc\u015f\u00fck population\u00d7generations tercih edilir."
+  ]
+}

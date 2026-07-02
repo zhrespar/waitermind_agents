@@ -1,0 +1,9 @@
+model,evaluation_type,cv_strategy,n_features,accuracy,precision,recall,f1_score,roc_auc,train_f1,overfit_gap,overfit_warning,accuracy_std,f1_std
+MLP Neural Network,reference_engineered,stratified_kfold,15,0.9729,0.9661,0.9538,0.9599,0.9869,0.9601,0.0002,0,0.0007,0.001
+KNN,reference_engineered,stratified_kfold,15,0.9565,0.9443,0.9267,0.9354,0.9684,0.9753,0.0399,0,0.0002,0.0003
+Logistic Regression,reference_engineered,stratified_kfold,15,0.9514,0.9004,0.9638,0.931,0.987,0.931,-0.0,0,0.0009,0.0013
+LightGBM,reference_engineered,stratified_kfold,15,0.9431,0.8849,0.9573,0.9197,0.9847,0.9248,0.0051,0,0.0018,0.0025
+XGBoost,reference_engineered,stratified_kfold,15,0.938,0.873,0.957,0.9131,0.9839,0.9159,0.0028,0,0.0024,0.0032
+Random Forest,reference_engineered,stratified_kfold,15,0.9231,0.8503,0.9391,0.8925,0.9782,0.8974,0.0049,0,0.0018,0.0021
+Gradient Boosting,reference_engineered,stratified_kfold,15,0.9282,0.9261,0.8572,0.8903,0.9771,0.8919,0.0016,0,0.0006,0.0008
+Decision Tree,reference_engineered,stratified_kfold,15,0.8873,0.7974,0.8971,0.8441,0.9515,0.849,0.0049,0,0.0044,0.0045

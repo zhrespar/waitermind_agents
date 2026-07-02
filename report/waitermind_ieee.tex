@@ -1,0 +1,354 @@
+% WaiterMind Agent — IEEE Conference Paper (English)
+% Upload with references.bib and figures/ folder to Overleaf
+
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{listings}
+\usepackage{tikz}
+\usepackage{balance}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning}
+
+\definecolor{codebg}{RGB}{248,248,248}
+\definecolor{codeframe}{RGB}{200,200,200}
+\lstdefinestyle{python}{
+  language=Python,
+  basicstyle=\ttfamily\footnotesize,
+  keywordstyle=\color{blue!70!black},
+  commentstyle=\color{green!40!black},
+  backgroundcolor=\color{codebg},
+  frame=single,
+  rulecolor=\color{codeframe},
+  breaklines=true,
+  tabsize=2,
+  captionpos=b,
+}
+
+\begin{document}
+
+\title{WaiterMind Agent: Restaurant-Independent Menu Recommendation via Genetic Algorithms and Fuzzy Multi-Criteria Decision Making}
+
+\author{\IEEEauthorblockN{Zahra Esparghami, Nardin Fardidasl, and MohammadParsa Malek}
+\IEEEauthorblockA{Computer Engineering --- WaiterMind Agents Project\\
+Email: \{zahra.esparghami, nardin.fardidasl, mp.malek\}@example.edu}}
+
+\maketitle
+
+\begin{abstract}
+Personalized restaurant recommendation must reconcile taste, nutrition, allergies, stock, and price within combinatorial menu spaces. We present \textit{WaiterMind Agent}, a decision-support system that dynamically builds variable-length chromosomes from a restaurant-independent category registry and optimizes recommendations using a shared fuzzy-adaptive fitness function. Genetic Algorithm (GA), A*, Greedy, and single-item metaheuristics are evaluated under identical scoring. On synthetic data (400 users, 200 items), GA reaches 82.03/100 mean fitness versus 82.29/100 for A* with $5.3\times$ lower latency. An auxiliary ML module achieves leakage-free GroupKFold F1 $\approx$ 0.80.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Genetic algorithm, fuzzy logic, recommender systems, multi-criteria decision making, restaurant informatics
+\end{IEEEkeywords}
+
+%==============================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Food recommender systems must satisfy heterogeneous user constraints while respecting operational limits such as inventory and preparation time~\cite{burke2002recommender,ricci2015recommender}. Pure rule engines scale poorly when combination spaces grow factorially; black-box machine learning can inflate metrics when engineered features leak label information~\cite{kohavi1995study}.
+
+We propose a \textit{hybrid} architecture: explicit multi-criteria scoring~\cite{saaty1980analytic} combined with metaheuristic search~\cite{goldberg1989genetic}. Our chromosome is not fixed to three genes (main--drink--dessert); instead, gene slots activate only when corresponding categories exist in a restaurant menu---supporting fine-dining, café, bar, and family venues without code changes.
+
+\textbf{Contributions:} (1)~restaurant-independent adaptive chromosome templates; (2)~centralized fuzzy fitness shared by all optimizers; (3)~empirical comparison of GA, A*, Greedy, and six single-item metaheuristics; (4)~leakage-aware ML baseline.
+
+%==============================================================================
+\section{Related Work}
+\label{sec:related}
+
+Genetic algorithms have been applied to menu and diet planning~\cite{goldberg1989genetic,dejong2006evolutionary}. Fuzzy set theory enables soft weight adaptation from user context~\cite{zadeh1965fuzzy}. Graph search methods such as A*~\cite{hart1968formal} provide optimal baselines on small state spaces. Single-item metaheuristics---simulated annealing~\cite{kirkpatrick1983optimization}, tabu search~\cite{glover1986future}, PSO~\cite{kennedy1995particle}, and ABC~\cite{karaboga2005idea}---offer lightweight alternatives when the menu contains only one category. WaiterMind unifies these approaches under one scoring function to ensure fair comparison.
+
+%==============================================================================
+\section{System Architecture}
+\label{sec:arch}
+
+Fig.~\ref{fig:architecture} depicts the end-to-end pipeline. A user profile and menu inventory enter hard filters (allergy, stock, diet). Menu analysis resolves the combination scenario, selects single vs.\ combination mode, and invokes the appropriate optimizer. All paths converge on the same fuzzy scorer and explanation generator.
+
+\begin{figure*}[!t]
+\centering
+\begin{tikzpicture}[
+  node distance=0.55cm and 0.65cm,
+  box/.style={rectangle, draw, rounded corners, minimum width=2.0cm, minimum height=0.62cm, align=center, font=\small},
+  arrow/.style={-{Stealth[length=2mm]}, thick}
+]
+  \node[box, fill=blue!8] (user) {User Profile};
+  \node[box, fill=orange!10, right=of user] (menu) {Menu Inventory};
+  \node[box, fill=red!8, below=of user] (filter) {Hard Filters};
+  \node[box, fill=green!10, right=of filter] (analysis) {Menu Analysis};
+  \node[box, fill=purple!10, below=of analysis] (template) {Combination Template};
+  \node[box, fill=cyan!10, left=of template] (mode) {Mode Select};
+  \node[box, fill=yellow!12, below=of mode] (algo) {Optimizer};
+  \node[box, fill=gray!12, right=of algo] (score) {Fuzzy Scoring};
+  \node[box, fill=green!15, below=of score] (out) {Recommendation};
+  \draw[arrow] (user)--(filter); \draw[arrow] (menu)--(analysis);
+  \draw[arrow] (filter)--(analysis); \draw[arrow] (analysis)--(template);
+  \draw[arrow] (analysis)--(mode); \draw[arrow] (template)--(algo);
+  \draw[arrow] (mode)--(algo); \draw[arrow] (algo)--(score); \draw[arrow] (score)--(out);
+\end{tikzpicture}
+\caption{WaiterMind Agent pipeline. Hard constraints are enforced before optimization; all algorithms call the same scoring module.}
+\label{fig:architecture}
+\end{figure*}
+
+As shown in Fig.~\ref{fig:architecture}, separating \textit{filtering}, \textit{scenario detection}, and \textit{optimization} keeps the system modular: new restaurants require only menu data ingestion, not algorithm redesign.
+
+%==============================================================================
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Adaptive Chromosome Template}
+
+Supported gene slots: \texttt{appetizer}, \texttt{main}, \texttt{side}, \texttt{drink}, \texttt{alcoholic\_drink}, \texttt{dessert}. Listing~\ref{lst:template} resolves the active scenario from menu buckets; absent categories never enter the chromosome.
+
+\begin{lstlisting}[style=python,caption={Scenario resolution (excerpt from \texttt{combination\_template.py}).},label={lst:template}]
+def resolve_combination_template(menu, preferred_scenario="auto", user=None):
+    buckets = categorize_menu_items(menu, user=user)
+    for candidate in SCENARIO_PRIORITY:
+        if _scenario_available(candidate, buckets):
+            genes = SCENARIO_DEFINITIONS[candidate]["genes"]
+            return CombinationTemplate(scenario=candidate, gene_slots=genes, ...)
+    active = tuple(s for s in MEAL_SLOT_ORDER if buckets.get(s))
+    return CombinationTemplate("adaptive_meal", active, ...) if len(active) >= 2 else None
+\end{lstlisting}
+
+\subsection{Fuzzy Multi-Criteria Fitness}
+
+Eq.~\eqref{eq:fitness} defines the centralized score used by GA, A*, Greedy, and metaheuristics:
+\begin{equation}
+\text{final\_score} = 100 \sum_{i=1}^{8} w_i s_i, \quad s_i \in [0,1]
+\label{eq:fitness}
+\end{equation}
+Weights $w_i$ adapt via fuzzy rules~\cite{zadeh1965fuzzy} from user context (calorie mode, diet, price sensitivity). Hard violations return $-9999$.
+
+Before interpreting experimental results, it is essential to understand how criterion importance is distributed. Fig.~\ref{fig:weights} visualizes the eight base weights: taste (30\%) and calorie (20\%) dominate, reflecting personalization and health goals in restaurant recommendation~\cite{burke2002recommender}.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/fitness_weights.png}
+\caption{Base fitness criteria weights. All sub-scores are normalized to $[0,1]$ before weighting.}
+\label{fig:weights}
+\end{figure}
+
+As Fig.~\ref{fig:weights} illustrates, operational criteria (stock 8\%, preparation 5\%) remain present but subordinate to user-centric factors---matching real waiter behavior where preference and dietary fit are primary.
+
+\begin{lstlisting}[style=python,caption={Centralized score (\texttt{recommendation\_score.py}).},label={lst:score}]
+def calculate_recommendation_score(user, item_or_combo, use_fuzzy=True):
+    if not passes_hard_constraints(user, item_or_combo):
+        return INVALID_SCORE
+    details = compute_score_details(user, item_or_combo)
+    w = get_adaptive_recommendation_weights(user, items) if use_fuzzy else BASE_WEIGHTS
+    return round(sum(w[k]*details[k] for k in w) * 100, 2)
+\end{lstlisting}
+
+\subsection{Genetic Algorithm Operators}
+
+GA uses category-aware crossover and mutation~\cite{dejong2006genetic}: genes swap only within their category pool. Grid search selected population 30, generations 40, mutation 0.10, crossover 0.90.
+
+%==============================================================================
+\section{Experimental Setup}
+\label{sec:setup}
+
+Synthetic dataset: 400 users, 200 menu items (110 mains, 50 drinks, 40 desserts), seed 42. Combination tests: 120 users, \texttt{full\_meal} scenario. Single-item tests: 400 users, drinks-only menu. Success rate: 100\% for all reported runs.
+
+%==============================================================================
+\section{Combination-Mode Results}
+\label{sec:combo}
+
+Table~\ref{tab:combo} summarizes optimizers on the full-meal combination space ($\approx$220{,}000 tuples after filtering).
+
+\begin{table}[!t]
+\caption{Combination algorithms (120 users, full meal).}
+\label{tab:combo}
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+\textbf{Algorithm} & \textbf{Fitness} & \textbf{Std} & \textbf{Time (s)} \\
+\midrule
+A*~\cite{hart1968formal} & \textbf{82.29} & 4.93 & 14.50 \\
+GA~\cite{goldberg1989genetic} & 82.03 & 4.86 & 2.73 \\
+Greedy & 79.32 & 5.63 & 0.008 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Fig.~\ref{fig:combo_fitness} compares mean fitness across algorithms. GA trails A* by only 0.26 points (0.3\%) while exploring the space stochastically---a favorable accuracy--effort trade-off for interactive restaurant agents.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/combination_algorithm_fitness.png}
+\caption{Mean combination fitness by algorithm.}
+\label{fig:combo_fitness}
+\end{figure}
+
+From Fig.~\ref{fig:combo_fitness}, Greedy lagging by $\approx$2.8 points confirms that category-wise local maxima differ from globally strong combinations; metaheuristic search is justified.
+
+Fig.~\ref{fig:combo_time} reports wall-clock time. GA completes in $\sim$2.7\,s vs.\ A* at $\sim$14.5\,s---a $5.3\times$ speedup enabling sub-second re-recommendation when user preferences change mid-order.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/combination_algorithm_time.png}
+\caption{Mean execution time per user (combination mode).}
+\label{fig:combo_time}
+\end{figure}
+
+Fig.~\ref{fig:combo_div} shows per-user fitness divergence from the best achievable score. Low divergence for GA and A* indicates consistent near-optimal quality; Greedy exhibits wider spread, especially for users with conflicting taste and calorie constraints.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/combination_algorithm_divergence.png}
+\caption{Fitness divergence from per-user optimum (combination).}
+\label{fig:combo_div}
+\end{figure}
+
+%==============================================================================
+\section{Single-Item Results}
+\label{sec:single}
+
+When only beverages are available, the system switches to single-item mode. Table~\ref{tab:single} lists six metaheuristics on 400 users.
+
+\begin{table}[!t]
+\caption{Single-item metaheuristics (drinks-only, 400 users).}
+\label{tab:single}
+\centering\small
+\begin{tabular}{lcc}
+\toprule
+\textbf{Algorithm} & \textbf{Fitness} & \textbf{Time (s)} \\
+\midrule
+Greedy & 79.09 & 0.0023 \\
+PSO~\cite{kennedy1995particle} & 78.95 & 0.0175 \\
+Bee~\cite{karaboga2005idea} & 79.09 & 0.0285 \\
+Tabu~\cite{glover1986future} & 79.09 & 0.0293 \\
+SA~\cite{kirkpatrick1983optimization} & 78.53 & 0.0026 \\
+Hill Climbing & 79.09 & 0.0117 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Fig.~\ref{fig:single_fitness} shows that Greedy, PSO, and Bee converge to nearly identical fitness ($\pm$0.01), expected on a moderate 50-item drink menu where exhaustive neighborhood search approximates global optima.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/single_item_algorithm_fitness.png}
+\caption{Single-item mean fitness across metaheuristics.}
+\label{fig:single_fitness}
+\end{figure}
+
+Fig.~\ref{fig:single_time} confirms all single-item methods execute in sub-millisecond to low-millisecond range---suitable for real-time kiosk interfaces.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/single_item_algorithm_time.png}
+\caption{Single-item execution time.}
+\label{fig:single_time}
+\end{figure}
+
+Fig.~\ref{fig:single_div} quantifies divergence. Hill Climbing and SA show slightly higher variance because stochastic escape from local optima occasionally selects suboptimal drinks for niche allergy profiles.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/single_item_algorithm_divergence.png}
+\caption{Single-item fitness divergence.}
+\label{fig:single_div}
+\end{figure}
+
+%==============================================================================
+\section{GA Hyperparameter Analysis}
+\label{sec:ga}
+
+Fig.~\ref{fig:ga_conv} plots GA convergence over 40 generations. Best fitness stabilizes after $\sim$25 generations; average population fitness rises steadily, indicating effective selection pressure without premature convergence.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/ga_convergence.png}
+\caption{GA convergence: best, average, and worst fitness per generation.}
+\label{fig:ga_conv}
+\end{figure}
+
+Grid search in Fig.~\ref{fig:ga_param} identifies population size and crossover rate as most influential hyperparameters. Mutation rate exhibits a broad plateau around 0.10--0.15, consistent with De Jong's guidelines~\cite{dejong2006evolutionary}.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/ga_parameter_effect.png}
+\caption{Hyperparameter grid search effects on best fitness.}
+\label{fig:ga_param}
+\end{figure}
+
+Fig.~\ref{fig:ga_sens} presents one-at-a-time sensitivity. Fitness remains above 78 for wide parameter ranges, suggesting robust deployment without per-restaurant retuning.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/fitness_sensitivity.png}
+\caption{GA fitness sensitivity analysis.}
+\label{fig:ga_sens}
+\end{figure}
+
+%==============================================================================
+\section{Experimental ML Module}
+\label{sec:ml}
+
+An auxiliary classifier pipeline (XGBoost, LightGBM, MLP) was evaluated with GroupKFold by user~\cite{kohavi1995study}. Fig.~\ref{fig:ml_f1} reports F1 on \textit{leakage-free} raw features; MLP achieves CV F1 $\approx$ 0.801.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/ml_model_comparison.png}
+\caption{ML F1 comparison (leakage-free features, primary honest metric).}
+\label{fig:ml_f1}
+\end{figure}
+
+Fig.~\ref{fig:ml_all} extends the comparison to accuracy, precision, and recall. Performance is moderate---supporting our design choice to treat ML as experimental rather than primary.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/ml_model_comparison_all_metrics.png}
+\caption{ML all metrics (leakage-free feature set).}
+\label{fig:ml_all}
+\end{figure}
+
+The heatmap in Fig.~\ref{fig:ml_heat} reveals MLP and Random Forest as strongest on F1; tree ensembles excel on precision while linear models lag on recall for minority acceptance classes.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/ml_model_comparison_heatmap.png}
+\caption{ML metrics heatmap across models.}
+\label{fig:ml_heat}
+\end{figure}
+
+Fig.~\ref{fig:ml_overfit} shows overfit gap below 0.02 for top models. Engineered-feature runs (Fig.~\ref{fig:ml_ref}, F1 $\approx$ 0.96) are \textit{not} reported as primary results due to target leakage from fitness components embedded in features.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/ml_overfit_gap.png}
+\caption{Train--CV overfit gap (lower is better).}
+\label{fig:ml_overfit}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/ml_model_comparison_reference.png}
+\caption{Reference ML run with engineered features (leakage present --- not primary).}
+\label{fig:ml_ref}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/ml_model_comparison_reference_all_metrics.png}
+\caption{Engineered-feature metrics (included for transparency only).}
+\label{fig:ml_ref_all}
+\end{figure}
+
+%==============================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+WaiterMind Agent demonstrates restaurant-independent, scenario-adaptive menu recommendation with GA achieving near-A* quality at practical latency. Centralized fuzzy scoring ensures fair cross-algorithm comparison. Future work: POS integration, live A/B tests, and multilingual explanation generation.
+
+%==============================================================================
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

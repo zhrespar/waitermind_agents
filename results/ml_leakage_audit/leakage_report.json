@@ -1,0 +1,27 @@
+{
+  "leakage_detected": true,
+  "leakage_type": "target_leakage \u2014 label is deterministic function of features in X",
+  "selection_score_in_features": false,
+  "label_components_in_features": [
+    "preference_match_score",
+    "goal_alignment_score",
+    "macro_compatibility_score",
+    "calorie_target_deviation",
+    "allergy_compatibility",
+    "price_compatibility",
+    "activity_level_effect",
+    "stock_score"
+  ],
+  "duplicate_features": {
+    "preference_score": "preference_match_score",
+    "calorie_health_score": "goal_alignment_score",
+    "price_score": "price_compatibility"
+  },
+  "rule_based_f1": 0.9335047680274295,
+  "leaky_cv_f1": 0.9336,
+  "leaky_holdout_f1": 0.9608,
+  "leakage_free_cv_f1": 0.5592,
+  "leakage_free_holdout_f1": 0.5718,
+  "f1_drop_cv": 0.3744,
+  "conclusion": "F1=0.92 largely reflects target leakage, not generalization. Leakage-free holdout F1=0.5718."
+}

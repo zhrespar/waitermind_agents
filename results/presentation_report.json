@@ -1,0 +1,146 @@
+{
+  "title": "WaiterMind — Algoritma Karşılaştırma Sonuçları",
+  "dataset": {
+    "users_total": 400,
+    "menu_items": 200,
+    "combination_users_evaluated": 120,
+    "single_item_users_evaluated": 400,
+    "single_item_menu": "Yalnızca içecekler (drink/coffee) — tek ürün senaryosu",
+    "combination_menu": "Tam menü [main + drink + dessert]"
+  },
+  "fitness_formula": "final_score = 100 × Σ(ağırlık_i × alt_skor_i), her alt_skor ∈ [0, 1]. Ağırlıklar fuzzy logic ile kullanıcı/ürün bağlamına göre adaptif ayarlanır (get_adaptive_recommendation_weights). Alerji/stok/beslenme ihlali → -9999 (geçersiz). Tüm algoritmalar aynı formülü kullanır.",
+  "weighting_mode": "fuzzy_adaptive (varsayılan) — core/fuzzy_weights.py",
+  "fuzzy_rules": [
+    "Çok tercih kategorisi → taste_score ağırlığı artar",
+    "Kalori modu açık → calorie_score + goal_score artar",
+    "Fiyat hassasiyeti yüksek → price_score artar",
+    "Düşük stok → stock_score artar",
+    "Vegan/vejetaryen → diet_score artar"
+  ],
+  "fitness_weights": {
+    "taste_score": {
+      "weight": 0.3,
+      "name": "Tat / tercih uyumu"
+    },
+    "calorie_score": {
+      "weight": 0.2,
+      "name": "Kalori uyumu"
+    },
+    "macro_score": {
+      "weight": 0.12,
+      "name": "Makro besin dengesi"
+    },
+    "goal_score": {
+      "weight": 0.1,
+      "name": "Sağlık hedefi"
+    },
+    "diet_score": {
+      "weight": 0.08,
+      "name": "Beslenme tipi"
+    },
+    "stock_score": {
+      "weight": 0.08,
+      "name": "Stok durumu"
+    },
+    "price_score": {
+      "weight": 0.07,
+      "name": "Fiyat uyumu"
+    },
+    "preparation_time_score": {
+      "weight": 0.05,
+      "name": "Hazırlık süresi"
+    }
+  },
+  "combination_results": [
+    {
+      "algorithm_name": "astar",
+      "avg_fitness": 82.29258333333334,
+      "std_fitness": 4.934889762475661,
+      "min_fitness": 73.3,
+      "max_fitness": 90.94,
+      "avg_time": 14.501938958333334,
+      "success_rate": 1.0,
+      "n_users": 120
+    },
+    {
+      "algorithm_name": "genetic_algorithm",
+      "avg_fitness": 82.03366666666668,
+      "std_fitness": 4.86137701094834,
+      "min_fitness": 72.87,
+      "max_fitness": 90.94,
+      "avg_time": 2.7320960666666663,
+      "success_rate": 1.0,
+      "n_users": 120
+    },
+    {
+      "algorithm_name": "greedy_combination",
+      "avg_fitness": 79.315,
+      "std_fitness": 5.632627788015049,
+      "min_fitness": 62.66,
+      "max_fitness": 90.94,
+      "avg_time": 0.008130916666666667,
+      "success_rate": 1.0,
+      "n_users": 120
+    }
+  ],
+  "single_item_results": [
+    {
+      "algorithm": "Bee Algorithm",
+      "avg_fitness": 79.08825,
+      "std_fitness": 4.03085206357117,
+      "avg_time": 0.02846137,
+      "success_rate": 1.0,
+      "n_runs": 400
+    },
+    {
+      "algorithm": "Greedy",
+      "avg_fitness": 79.08825,
+      "std_fitness": 4.03085206357117,
+      "avg_time": 0.0022689175000000002,
+      "success_rate": 1.0,
+      "n_runs": 400
+    },
+    {
+      "algorithm": "Hill Climbing",
+      "avg_fitness": 79.08825,
+      "std_fitness": 4.03085206357117,
+      "avg_time": 0.0116525075,
+      "success_rate": 1.0,
+      "n_runs": 400
+    },
+    {
+      "algorithm": "Tabu Search",
+      "avg_fitness": 79.08825,
+      "std_fitness": 4.03085206357117,
+      "avg_time": 0.0292865875,
+      "success_rate": 1.0,
+      "n_runs": 400
+    },
+    {
+      "algorithm": "PSO",
+      "avg_fitness": 78.954675,
+      "std_fitness": 4.07496272343299,
+      "avg_time": 0.0174852675,
+      "success_rate": 1.0,
+      "n_runs": 400
+    },
+    {
+      "algorithm": "Simulated Annealing",
+      "avg_fitness": 78.5328,
+      "std_fitness": 4.162021590441144,
+      "avg_time": 0.00261549,
+      "success_rate": 1.0,
+      "n_runs": 400
+    }
+  ],
+  "plots_for_presentation": {
+    "fitness_weights": "results/plots/fitness_weights.png",
+    "combination_fitness": "results/plots/combination_algorithm_fitness.png",
+    "combination_time": "results/plots/combination_algorithm_time.png",
+    "combination_divergence": "results/plots/combination_algorithm_divergence.png",
+    "single_item_fitness": "results/plots/single_item_algorithm_fitness.png",
+    "single_item_time": "results/plots/single_item_algorithm_time.png",
+    "single_item_divergence": "results/plots/single_item_algorithm_divergence.png"
+  },
+  "elapsed_seconds": 2375.4
+}

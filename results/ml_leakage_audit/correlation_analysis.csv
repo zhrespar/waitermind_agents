@@ -1,0 +1,16 @@
+feature,corr_with_selection_score,corr_with_label,in_selection_formula,is_duplicate_of_label_component
+menu_ranking_score,0.4912,0.3323,False,False
+calorie_health_score,0.4353,0.3102,True,True
+goal_alignment_score,0.4353,0.3102,True,False
+activity_level_effect,0.405,0.3029,True,False
+preference_score,0.3587,0.2433,True,True
+preference_match_score,0.3587,0.2433,True,False
+stock_score,0.3247,0.2184,True,False
+macro_compatibility_score,0.3178,0.2381,True,False
+waste_score,0.3104,0.2147,False,False
+protein_ratio,0.3042,0.2127,False,False
+price_score,0.2704,0.1716,True,True
+price_compatibility,0.2704,0.1716,True,False
+stock_price_ratio,0.2575,0.1956,False,False
+calorie_target_deviation,-0.675,-0.5849,True,False
+allergy_compatibility,,,True,False

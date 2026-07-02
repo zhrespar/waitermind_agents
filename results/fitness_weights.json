@@ -1,0 +1,106 @@
+{
+  "formula": "final_score = 100 × Σ(ağırlık_i × alt_skor_i), her alt_skor ∈ [0, 1]. Ağırlıklar fuzzy logic ile kullanıcı/ürün bağlamına göre adaptif ayarlanır (get_adaptive_recommendation_weights). Alerji/stok/beslenme ihlali → -9999 (geçersiz). Tüm algoritmalar aynı formülü kullanır.",
+  "weighting_mode": "fuzzy_adaptive (varsayılan) — core/fuzzy_weights.py",
+  "fuzzy_rules": [
+    "Çok tercih kategorisi → taste_score ağırlığı artar",
+    "Kalori modu açık → calorie_score + goal_score artar",
+    "Fiyat hassasiyeti yüksek → price_score artar",
+    "Düşük stok → stock_score artar",
+    "Vegan/vejetaryen → diet_score artar"
+  ],
+  "base_weights": {
+    "taste_score": {
+      "weight": 0.3,
+      "turkish": "Tat / tercih uyumu",
+      "rationale": "Kişiselleştirilmiş önerinin temelidir. Kullanıcının sevdiği/sevmediği kategoriler ve ürün etiketleriyle eşleşme. En yüksek ağırlık."
+    },
+    "calorie_score": {
+      "weight": 0.2,
+      "turkish": "Kalori uyumu",
+      "rationale": "Kullanıcının kalori modu ve günlük hedefiyle ürün/kombinasyon kalorisi karşılaştırılır. Sağlık odaklı öneri için ikinci öncelik."
+    },
+    "macro_score": {
+      "weight": 0.12,
+      "turkish": "Makro besin dengesi",
+      "rationale": "Protein/karbonhidrat/yağ oranının dengeli olması (protein %20–40 ideal)."
+    },
+    "goal_score": {
+      "weight": 0.1,
+      "turkish": "Sağlık hedefi",
+      "rationale": "Kilo verme, kas kazanma, sağlıklı beslenme hedeflerine göre kalori ve protein uyumu."
+    },
+    "diet_score": {
+      "weight": 0.08,
+      "turkish": "Beslenme tipi",
+      "rationale": "Vegan, vejetaryen, glutensiz uyumluluk (sert kural ön filtresinden sonra yumuşak skor)."
+    },
+    "stock_score": {
+      "weight": 0.08,
+      "turkish": "Stok durumu",
+      "rationale": "Stokta olmayan ürün zaten filtrelenir; kalan ürünlerde stok miktarı tercih edilir."
+    },
+    "price_score": {
+      "weight": 0.07,
+      "turkish": "Fiyat uyumu",
+      "rationale": "Kullanıcının fiyat hassasiyeti ve toplam kombinasyon fiyatına göre."
+    },
+    "preparation_time_score": {
+      "weight": 0.05,
+      "turkish": "Hazırlık süresi",
+      "rationale": "Mutfak operasyonu — kısa hazırlık süresi daha yüksek skor."
+    }
+  },
+  "score_range": {
+    "min": 0.0,
+    "max": 100.0,
+    "invalid": -9999
+  },
+  "weights_sum": 1.0,
+  "weights": {
+    "taste_score": {
+      "weight": 0.3,
+      "turkish": "Tat / tercih uyumu",
+      "rationale": "Kişiselleştirilmiş önerinin temelidir. Kullanıcının sevdiği/sevmediği kategoriler ve ürün etiketleriyle eşleşme. En yüksek ağırlık."
+    },
+    "calorie_score": {
+      "weight": 0.2,
+      "turkish": "Kalori uyumu",
+      "rationale": "Kullanıcının kalori modu ve günlük hedefiyle ürün/kombinasyon kalorisi karşılaştırılır. Sağlık odaklı öneri için ikinci öncelik."
+    },
+    "macro_score": {
+      "weight": 0.12,
+      "turkish": "Makro besin dengesi",
+      "rationale": "Protein/karbonhidrat/yağ oranının dengeli olması (protein %20–40 ideal)."
+    },
+    "goal_score": {
+      "weight": 0.1,
+      "turkish": "Sağlık hedefi",
+      "rationale": "Kilo verme, kas kazanma, sağlıklı beslenme hedeflerine göre kalori ve protein uyumu."
+    },
+    "diet_score": {
+      "weight": 0.08,
+      "turkish": "Beslenme tipi",
+      "rationale": "Vegan, vejetaryen, glutensiz uyumluluk (sert kural ön filtresinden sonra yumuşak skor)."
+    },
+    "stock_score": {
+      "weight": 0.08,
+      "turkish": "Stok durumu",
+      "rationale": "Stokta olmayan ürün zaten filtrelenir; kalan ürünlerde stok miktarı tercih edilir."
+    },
+    "price_score": {
+      "weight": 0.07,
+      "turkish": "Fiyat uyumu",
+      "rationale": "Kullanıcının fiyat hassasiyeti ve toplam kombinasyon fiyatına göre."
+    },
+    "preparation_time_score": {
+      "weight": 0.05,
+      "turkish": "Hazırlık süresi",
+      "rationale": "Mutfak operasyonu — kısa hazırlık süresi daha yüksek skor."
+    }
+  },
+  "hard_constraints": [
+    "Alerji çakışması → önerilmez",
+    "Stok yok → önerilmez",
+    "Beslenme tipi uyumsuz → önerilmez"
+  ]
+}

@@ -1,0 +1,5 @@
+setup,stage,f1_mean,f1_std,precision_mean,recall_mean,roc_auc_mean,accuracy_mean,threshold,train_f1,overfit_gap
+leaky (13 derived features),cv,0.9336,0.0009,0.9057,0.9632,0.987,0.9534,,,
+leaky (13 derived features),holdout,0.9608,,0.9653,0.9564,0.9867,,0.63,0.9602,-0.0006
+leakage-free (13 raw features),cv,0.5592,0.0028,0.4914,0.6487,0.7094,0.6522,,,
+leakage-free (13 raw features),holdout,0.5718,,0.4452,0.7988,0.7059,,0.42,0.5776,0.0059

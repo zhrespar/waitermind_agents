@@ -1,0 +1,1 @@
+"""WaiterMind recommendation algorithms."""

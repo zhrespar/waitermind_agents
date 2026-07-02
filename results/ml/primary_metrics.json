@@ -1,0 +1,10 @@
+{
+  "metric_type": "primary_honest",
+  "cv_strategy": "group_kfold_by_user",
+  "feature_set": "raw_leakage_free",
+  "best_model": "MLP Neural Network",
+  "cv_f1": 0.8006,
+  "overfit_gap": 0.0112,
+  "note": "Engineered feature F1~0.96 target leakage'dır, overfitting değil. Sunumda bu birincil tabloyu kullanın.",
+  "reference_engineered_f1": 0.9599
+}

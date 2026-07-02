@@ -1,0 +1,170 @@
+{
+  "dataset": {
+    "users": 400,
+    "menu_items": 200,
+    "interactions": 68767,
+    "class_distribution": {
+      "0": 0.6599386333561156,
+      "1": 0.3400613666438844
+    },
+    "seed": 42
+  },
+  "ml_best_model": {
+    "model": "MLP Neural Network",
+    "accuracy": 0.9735,
+    "precision": 0.9645,
+    "recall": 0.9573,
+    "f1_score": 0.9609,
+    "roc_auc": 0.9865,
+    "accuracy_std": 0.0009,
+    "precision_std": 0.0034,
+    "recall_std": 0.0025,
+    "f1_std": 0.0013,
+    "roc_auc_std": 0.0005
+  },
+  "ml_all_models": [
+    {
+      "model": "MLP Neural Network",
+      "accuracy": 0.9735,
+      "precision": 0.9645,
+      "recall": 0.9573,
+      "f1_score": 0.9609,
+      "roc_auc": 0.9865,
+      "accuracy_std": 0.0009,
+      "precision_std": 0.0034,
+      "recall_std": 0.0025,
+      "f1_std": 0.0013,
+      "roc_auc_std": 0.0005
+    },
+    {
+      "model": "LightGBM",
+      "accuracy": 0.9633,
+      "precision": 0.9381,
+      "recall": 0.9551,
+      "f1_score": 0.9465,
+      "roc_auc": 0.9861,
+      "accuracy_std": 0.0008,
+      "precision_std": 0.0015,
+      "recall_std": 0.0015,
+      "f1_std": 0.0012,
+      "roc_auc_std": 0.0004
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.958,
+      "precision": 0.9396,
+      "recall": 0.9368,
+      "f1_score": 0.9382,
+      "roc_auc": 0.9799,
+      "accuracy_std": 0.001,
+      "precision_std": 0.0036,
+      "recall_std": 0.0024,
+      "f1_std": 0.0014,
+      "roc_auc_std": 0.0008
+    },
+    {
+      "model": "XGBoost",
+      "accuracy": 0.9539,
+      "precision": 0.9126,
+      "recall": 0.9561,
+      "f1_score": 0.9338,
+      "roc_auc": 0.985,
+      "accuracy_std": 0.0012,
+      "precision_std": 0.0017,
+      "recall_std": 0.0024,
+      "f1_std": 0.0017,
+      "roc_auc_std": 0.0005
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9534,
+      "precision": 0.9057,
+      "recall": 0.9632,
+      "f1_score": 0.9336,
+      "roc_auc": 0.987,
+      "accuracy_std": 0.0006,
+      "precision_std": 0.001,
+      "recall_std": 0.001,
+      "f1_std": 0.0009,
+      "roc_auc_std": 0.0002
+    },
+    {
+      "model": "KNN",
+      "accuracy": 0.9493,
+      "precision": 0.912,
+      "recall": 0.9419,
+      "f1_score": 0.9267,
+      "roc_auc": 0.9704,
+      "accuracy_std": 0.0008,
+      "precision_std": 0.0022,
+      "recall_std": 0.0019,
+      "f1_std": 0.0011,
+      "roc_auc_std": 0.0006
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.948,
+      "precision": 0.929,
+      "recall": 0.917,
+      "f1_score": 0.923,
+      "roc_auc": 0.9476,
+      "accuracy_std": 0.0007,
+      "precision_std": 0.0021,
+      "recall_std": 0.0037,
+      "f1_std": 0.0012,
+      "roc_auc_std": 0.001
+    },
+    {
+      "model": "Gradient Boosting",
+      "accuracy": 0.9422,
+      "precision": 0.8842,
+      "recall": 0.955,
+      "f1_score": 0.9183,
+      "roc_auc": 0.9844,
+      "accuracy_std": 0.0013,
+      "precision_std": 0.0028,
+      "recall_std": 0.0029,
+      "f1_std": 0.0018,
+      "roc_auc_std": 0.0005
+    }
+  ],
+  "algorithm_summary": [
+    {
+      "algorithm_name": "astar",
+      "avg_fitness": 81.94916666666667,
+      "std_fitness": 4.854708289591746,
+      "min_fitness": 73.05,
+      "max_fitness": 90.4,
+      "avg_time": 4.9119506,
+      "success_rate": 1.0,
+      "n_users": 120
+    },
+    {
+      "algorithm_name": "genetic_algorithm",
+      "avg_fitness": 81.68125,
+      "std_fitness": 4.838987595084136,
+      "min_fitness": 72.8,
+      "max_fitness": 90.4,
+      "avg_time": 1.0296349083333334,
+      "success_rate": 1.0,
+      "n_users": 120
+    },
+    {
+      "algorithm_name": "greedy_combination",
+      "avg_fitness": 79.09833333333333,
+      "std_fitness": 5.338220100139651,
+      "min_fitness": 65.7,
+      "max_fitness": 90.4,
+      "avg_time": 0.0019949833333333332,
+      "success_rate": 1.0,
+      "n_users": 120
+    }
+  ],
+  "elapsed_seconds": 845.2,
+  "ml_primary_metrics": {
+    "metric_type": "leakage_free_primary",
+    "cv_f1": 0.5592,
+    "holdout_f1": 0.5718,
+    "note": "Ana proje iddiası değil — GA tabanlı öneri sistemi."
+  }
+}
